@@ -7,18 +7,33 @@ with open(filepath, 'r', encoding='utf-8') as f:
     nouns = json.load(f)
 
 for i, noun in enumerate(nouns):
-    # Fix category
-    if noun.get('category') == 'Person':
+    # Fix category keys
+    if 'Type' in noun:
+        noun['category'] = noun.pop('Type')
+    if 'type' in noun:
+        noun['category'] = noun.pop('type')
+        
+    # Translate category values
+    cat = noun.get('category', '')
+    if cat == 'Person' or cat == '人名':
         noun['category'] = '人名'
-    elif noun.get('category') == 'Place':
+    elif cat == 'Place' or cat == '地名':
         noun['category'] = '地名'
-    
-    # Fix zh -> ch
+    elif cat == 'Plant' or cat == '植物':
+        noun['category'] = '植物'
+    else:
+        noun['category'] = 'その他'
+
+    # Fix ja key
+    if 'Japanese' in noun:
+        noun['ja'] = noun.pop('Japanese')
+        
+    # Fix ch key
+    if 'Chinese' in noun:
+        noun['ch'] = noun.pop('Chinese')
     if 'zh' in noun:
-        val = noun.pop('zh')
-        if not noun.get('ch'):
-            noun['ch'] = val
-            
+        noun['ch'] = noun.pop('zh')
+
     # Fix lists to strings
     if 'ch' in noun and isinstance(noun['ch'], list):
         noun['ch'] = noun['ch'][0]
