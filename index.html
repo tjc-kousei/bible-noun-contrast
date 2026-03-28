@@ -286,7 +286,7 @@
             
             const filtered = allNouns.filter(n => {
                 const matchesFilter = currentFilter === 'all' || n.category === currentFilter;
-                const matchesSearch = n.jp.toLowerCase().includes(search) || 
+                const matchesSearch = n.ja.toLowerCase().includes(search) || 
                                      n.ch.toLowerCase().includes(search) ||
                                      n.category.toLowerCase().includes(search);
                 return matchesFilter && matchesSearch;
@@ -301,7 +301,7 @@
                 <div class="noun-card">
                     <div class="cat-tag">${n.category}</div>
                     <div class="name-pair">
-                        <div class="name-jp">${n.jp}</div>
+                        <div class="name-jp">${n.ja}</div>
                         <div class="name-ch">${n.ch}</div>
                     </div>
                     <div class="ref">${n.ref}</div>
