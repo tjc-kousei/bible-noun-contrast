@@ -1,0 +1,11048 @@
+[
+  {
+    "id": 1,
+    "ja": "アダム",
+    "ch": "亚当",
+    "category": "人名",
+    "ref": "創2:7"
+  },
+  {
+    "id": 2,
+    "ja": "エバ",
+    "ch": "夏娃",
+    "category": "人名",
+    "ref": "創3:20"
+  },
+  {
+    "id": 3,
+    "ja": "カイン",
+    "ch": "该隐",
+    "category": "人名",
+    "ref": "創4:1"
+  },
+  {
+    "id": 4,
+    "ja": "アベル",
+    "ch": "亚伯",
+    "category": "人名",
+    "ref": "創4:2"
+  },
+  {
+    "id": 5,
+    "ja": "ノア",
+    "ch": "挪亚",
+    "category": "人名",
+    "ref": "創5:29"
+  },
+  {
+    "id": 6,
+    "ja": "セム",
+    "ch": "闪",
+    "category": "人名",
+    "ref": "創5:32"
+  },
+  {
+    "id": 7,
+    "ja": "ハム",
+    "ch": "含",
+    "category": "人名",
+    "ref": "創5:32"
+  },
+  {
+    "id": 8,
+    "ja": "ヤペテ",
+    "ch": "雅弗",
+    "category": "人名",
+    "ref": "創5:32"
+  },
+  {
+    "id": 9,
+    "ja": "アブラハム",
+    "ch": "亚伯拉罕",
+    "category": "人名",
+    "ref": "創17:5"
+  },
+  {
+    "id": 10,
+    "ja": "サラ",
+    "ch": "撒拉",
+    "category": "人名",
+    "ref": "創17:15"
+  },
+  {
+    "id": 11,
+    "ja": "イサク",
+    "ch": "以撒",
+    "category": "人名",
+    "ref": "創17:19"
+  },
+  {
+    "id": 12,
+    "ja": "リベカ",
+    "ch": "利百加",
+    "category": "人名",
+    "ref": "創24:67"
+  },
+  {
+    "id": 13,
+    "ja": "ヤコブ",
+    "ch": "雅各",
+    "category": "人名",
+    "ref": "創25:26"
+  },
+  {
+    "id": 14,
+    "ja": "エサウ",
+    "ch": "以扫",
+    "category": "人名",
+    "ref": "創25:25"
+  },
+  {
+    "id": 15,
+    "ja": "ラケル",
+    "ch": "拉结",
+    "category": "人名",
+    "ref": "創29:6"
+  },
+  {
+    "id": 16,
+    "ja": "レア",
+    "ch": "利亚",
+    "category": "人名",
+    "ref": "創29:16"
+  },
+  {
+    "id": 17,
+    "ja": "ヨセフ",
+    "ch": "约瑟",
+    "category": "人名",
+    "ref": "創30:24"
+  },
+  {
+    "id": 18,
+    "ja": "ベニヤミン",
+    "ch": "便雅悯",
+    "category": "人名",
+    "ref": "創35:18"
+  },
+  {
+    "id": 19,
+    "ja": "ルベン",
+    "ch": "流便",
+    "category": "人名",
+    "ref": "創29:32"
+  },
+  {
+    "id": 20,
+    "ja": "シメオン",
+    "ch": "西缅",
+    "category": "人名",
+    "ref": "創29:33"
+  },
+  {
+    "id": 21,
+    "ja": "レビ",
+    "ch": "利未",
+    "category": "人名",
+    "ref": "創29:34"
+  },
+  {
+    "id": 22,
+    "ja": "ユダ",
+    "ch": "犹大",
+    "category": "人名",
+    "ref": "創29:35"
+  },
+  {
+    "id": 23,
+    "ja": "ダン",
+    "ch": "但",
+    "category": "人名",
+    "ref": "創30:6"
+  },
+  {
+    "id": 24,
+    "ja": "ナフタリ",
+    "ch": "拿弗他利",
+    "category": "人名",
+    "ref": "創30:8"
+  },
+  {
+    "id": 25,
+    "ja": "ガド",
+    "ch": "迦得",
+    "category": "人名",
+    "ref": "創30:11"
+  },
+  {
+    "id": 26,
+    "ja": "アセル",
+    "ch": "亚设",
+    "category": "人名",
+    "ref": "創30:13"
+  },
+  {
+    "id": 27,
+    "ja": "イッサカル",
+    "ch": "以萨迦",
+    "category": "人名",
+    "ref": "創30:18"
+  },
+  {
+    "id": 28,
+    "ja": "ゼブルン",
+    "ch": "西布伦",
+    "category": "人名",
+    "ref": "創30:20"
+  },
+  {
+    "id": 29,
+    "ja": "エノク",
+    "ch": "以诺",
+    "category": "人名",
+    "ref": "創5:18"
+  },
+  {
+    "id": 30,
+    "ja": "メトセラ",
+    "ch": "玛土撒拉",
+    "category": "人名",
+    "ref": "創5:21"
+  },
+  {
+    "id": 31,
+    "ja": "メルキゼデク",
+    "ch": "麦基洗德",
+    "category": "人名",
+    "ref": "創14:18"
+  },
+  {
+    "id": 32,
+    "ja": "パロ",
+    "ch": "法老",
+    "category": "人名",
+    "ref": "創12:15"
+  },
+  {
+    "id": 33,
+    "ja": "モーセ",
+    "ch": "摩西",
+    "category": "人名",
+    "ref": "出2:10"
+  },
+  {
+    "id": 34,
+    "ja": "アロン",
+    "ch": "亚伦",
+    "category": "人名",
+    "ref": "出4:14"
+  },
+  {
+    "id": 35,
+    "ja": "ヨシュア",
+    "ch": "约书亚",
+    "category": "人名",
+    "ref": "出17:9"
+  },
+  {
+    "id": 36,
+    "ja": "ナダブ",
+    "ch": "拿答",
+    "category": "人名",
+    "ref": "利10:1"
+  },
+  {
+    "id": 37,
+    "ja": "アビフ",
+    "ch": "亚比户",
+    "category": "人名",
+    "ref": "利10:1"
+  },
+  {
+    "id": 38,
+    "ja": "エレアザル",
+    "ch": "以利亚撒",
+    "category": "人名",
+    "ref": "利10:6"
+  },
+  {
+    "id": 39,
+    "ja": "イタマル",
+    "ch": "以他玛",
+    "category": "人名",
+    "ref": "利10:6"
+  },
+  {
+    "id": 40,
+    "ja": "モレク",
+    "ch": "摩洛",
+    "category": "人名",
+    "ref": "利18:21"
+  },
+  {
+    "id": 41,
+    "ja": "カレブ",
+    "ch": "迦勒",
+    "category": "人名",
+    "ref": "民13:6"
+  },
+  {
+    "id": 42,
+    "ja": "エリヅル",
+    "ch": "以利蓿",
+    "category": "人名",
+    "ref": "民1:5"
+  },
+  {
+    "id": 43,
+    "ja": "シデウル",
+    "ch": "示丢珥",
+    "category": "人名",
+    "ref": "民1:5"
+  },
+  {
+    "id": 44,
+    "ja": "シルミエル",
+    "ch": "示路蔑",
+    "category": "人名",
+    "ref": "民1:6"
+  },
+  {
+    "id": 45,
+    "ja": "ツリシャダイ",
+    "ch": "苏利沙代",
+    "category": "人名",
+    "ref": "民1:6"
+  },
+  {
+    "id": 46,
+    "ja": "ナション",
+    "ch": "拿顺",
+    "category": "人名",
+    "ref": "民1:7"
+  },
+  {
+    "id": 47,
+    "ja": "アミナダブ",
+    "ch": "亚米拿达",
+    "category": "人名",
+    "ref": "民1:7"
+  },
+  {
+    "id": 48,
+    "ja": "ネタニエル",
+    "ch": "拿坦业",
+    "category": "人名",
+    "ref": "民1:8"
+  },
+  {
+    "id": 49,
+    "ja": "ツアル",
+    "ch": "苏押",
+    "category": "人名",
+    "ref": "民1:8"
+  },
+  {
+    "id": 50,
+    "ja": "エリアブ",
+    "ch": "以利押",
+    "category": "人名",
+    "ref": "民1:9"
+  },
+  {
+    "id": 51,
+    "ja": "ヘロン",
+    "ch": "希伦",
+    "category": "人名",
+    "ref": "民1:9"
+  },
+  {
+    "id": 52,
+    "ja": "エリシャマ",
+    "ch": "以利沙玛",
+    "category": "人名",
+    "ref": "民1:10"
+  },
+  {
+    "id": 53,
+    "ja": "アミホデ",
+    "ch": "亚米忽",
+    "category": "人名",
+    "ref": "民1:10"
+  },
+  {
+    "id": 54,
+    "ja": "ガマリエル",
+    "ch": "迦玛列",
+    "category": "人名",
+    "ref": "民1:10"
+  },
+  {
+    "id": 55,
+    "ja": "パダヅル",
+    "ch": "比大蓿",
+    "category": "人名",
+    "ref": "民1:10"
+  },
+  {
+    "id": 56,
+    "ja": "アビダン",
+    "ch": "亚比但",
+    "category": "人名",
+    "ref": "民1:11"
+  },
+  {
+    "id": 57,
+    "ja": "ギデオニ",
+    "ch": "基多尼",
+    "category": "人名",
+    "ref": "民1:11"
+  },
+  {
+    "id": 58,
+    "ja": "アヒエゼル",
+    "ch": "亚希以谢",
+    "category": "人名",
+    "ref": "民1:12"
+  },
+  {
+    "id": 59,
+    "ja": "アミシャダイ",
+    "ch": "亚米沙代",
+    "category": "人名",
+    "ref": "民1:12"
+  },
+  {
+    "id": 60,
+    "ja": "パギエル",
+    "ch": "帕结",
+    "category": "人名",
+    "ref": "民1:13"
+  },
+  {
+    "id": 61,
+    "ja": "オクラン",
+    "ch": "俄兰",
+    "category": "人名",
+    "ref": "民1:13"
+  },
+  {
+    "id": 62,
+    "ja": "エリアサフ",
+    "ch": "以利雅萨",
+    "category": "人名",
+    "ref": "民1:14"
+  },
+  {
+    "id": 63,
+    "ja": "デウエル",
+    "ch": "丢珥",
+    "category": "人名",
+    "ref": "民1:14"
+  },
+  {
+    "id": 64,
+    "ja": "アヒラ",
+    "ch": "亚希拉",
+    "category": "人名",
+    "ref": "民1:15"
+  },
+  {
+    "id": 65,
+    "ja": "エナン",
+    "ch": "以南",
+    "category": "人名",
+    "ref": "民1:15"
+  },
+  {
+    "id": 66,
+    "ja": "コハテ",
+    "ch": "哥辖",
+    "category": "人名",
+    "ref": "民4:15"
+  },
+  {
+    "id": 67,
+    "ja": "ゲルション",
+    "ch": "革顺",
+    "category": "人名",
+    "ref": "民4:22"
+  },
+  {
+    "id": 68,
+    "ja": "メラリ",
+    "ch": "米拉利",
+    "category": "人名",
+    "ref": "民4:29"
+  },
+  {
+    "id": 69,
+    "ja": "リウエル",
+    "ch": "流珥",
+    "category": "人名",
+    "ref": "民10:29"
+  },
+  {
+    "id": 70,
+    "ja": "ホバブ",
+    "ch": "何巴",
+    "category": "人名",
+    "ref": "民10:29"
+  },
+  {
+    "id": 71,
+    "ja": "エルダデ",
+    "ch": "伊利达",
+    "category": "人名",
+    "ref": "民11:26"
+  },
+  {
+    "id": 72,
+    "ja": "メダデ",
+    "ch": "米达",
+    "category": "人名",
+    "ref": "民11:26"
+  },
+  {
+    "id": 73,
+    "ja": "エデン",
+    "ch": "伊甸",
+    "category": "地名",
+    "ref": "創2:8"
+  },
+  {
+    "id": 74,
+    "ja": "ハビラ",
+    "ch": "哈腓拉",
+    "category": "地名",
+    "ref": "創2:11"
+  },
+  {
+    "id": 75,
+    "ja": "古実",
+    "ch": "古实",
+    "category": "地名",
+    "ref": "創2:13"
+  },
+  {
+    "id": 76,
+    "ja": "アッスリヤ",
+    "ch": "亚述",
+    "category": "地名",
+    "ref": "創2:14"
+  },
+  {
+    "id": 77,
+    "ja": "ヒデケル",
+    "ch": "希底结",
+    "category": "地名",
+    "ref": "創2:14"
+  },
+  {
+    "id": 78,
+    "ja": "ユフラテ",
+    "ch": "伯拉河",
+    "category": "地名",
+    "ref": "創2:14"
+  },
+  {
+    "id": 79,
+    "ja": "アララテ",
+    "ch": "亚拉腊",
+    "category": "地名",
+    "ref": "創8:4"
+  },
+  {
+    "id": 80,
+    "ja": "バベル",
+    "ch": "巴别",
+    "category": "地名",
+    "ref": "創11:9"
+  },
+  {
+    "id": 81,
+    "ja": "カナン",
+    "ch": "迦南",
+    "category": "地名",
+    "ref": "創11:31"
+  },
+  {
+    "id": 82,
+    "ja": "ウル",
+    "ch": "吾珥",
+    "category": "地名",
+    "ref": "創11:31"
+  },
+  {
+    "id": 83,
+    "ja": "ハラン",
+    "ch": "哈兰",
+    "category": "地名",
+    "ref": "創11:31"
+  },
+  {
+    "id": 84,
+    "ja": "シケム",
+    "ch": "示剑",
+    "category": "地名",
+    "ref": "創12:6"
+  },
+  {
+    "id": 85,
+    "ja": "ベテル",
+    "ch": "伯特利",
+    "category": "地名",
+    "ref": "創12:8"
+  },
+  {
+    "id": 86,
+    "ja": "エジプト",
+    "ch": "埃及",
+    "category": "地名",
+    "ref": "創12:10"
+  },
+  {
+    "id": 87,
+    "ja": "所多瑪 (ソドム)",
+    "ch": "所多玛",
+    "category": "地名",
+    "ref": "創13:10"
+  },
+  {
+    "id": 88,
+    "ja": "蛾摩拉 (ゴモラ)",
+    "ch": "蛾摩拉",
+    "category": "地名",
+    "ref": "創13:10"
+  },
+  {
+    "id": 89,
+    "ja": "ヘブロン",
+    "ch": "希伯仑",
+    "category": "地名",
+    "ref": "創13:18"
+  },
+  {
+    "id": 90,
+    "ja": "ベエルシバ",
+    "ch": "别是巴",
+    "category": "地名",
+    "ref": "創21:31"
+  },
+  {
+    "id": 91,
+    "ja": "歌珊 (ゴセン)",
+    "ch": "歌珊",
+    "category": "地名",
+    "ref": "創45:10"
+  },
+  {
+    "id": 92,
+    "ja": "シナイ",
+    "ch": "西奈",
+    "category": "地名",
+    "ref": "出19:1"
+  },
+  {
+    "id": 93,
+    "ja": "パラン",
+    "ch": "巴兰",
+    "category": "地名",
+    "ref": "民10:12"
+  },
+  {
+    "id": 94,
+    "ja": "タベラ",
+    "ch": "他备拉",
+    "category": "地名",
+    "ref": "民11:3"
+  },
+  {
+    "id": 95,
+    "ja": "キブロテ・ハッタワ",
+    "ch": "基博罗哈他瓦",
+    "category": "地名",
+    "ref": "民11:34"
+  },
+  {
+    "id": 96,
+    "ja": "ハゼロテ",
+    "ch": "哈洗录",
+    "category": "地名",
+    "ref": "民11:35"
+  },
+  {
+    "id": 97,
+    "ja": "カデシ",
+    "ch": "加低斯",
+    "category": "地名",
+    "ref": "民13:26"
+  },
+  {
+    "id": 98,
+    "ja": "ホルマ",
+    "ch": "何珥玛",
+    "category": "地名",
+    "ref": "民14:45"
+  },
+  {
+    "id": 99,
+    "ja": "いちじく",
+    "ch": "无花果",
+    "category": "植物",
+    "ref": "創3:7"
+  },
+  {
+    "id": 100,
+    "ja": "オリブ",
+    "ch": "橄榄",
+    "category": "植物",
+    "ref": "創8:11"
+  },
+  {
+    "id": 101,
+    "ja": "ぶどう",
+    "ch": "葡萄",
+    "category": "植物",
+    "ref": "創9:20"
+  },
+  {
+    "id": 102,
+    "ja": "いばら",
+    "ch": "荆棘",
+    "category": "植物",
+    "ref": "創3:18"
+  },
+  {
+    "id": 103,
+    "ja": "あざみ",
+    "ch": "蒺藜",
+    "category": "植物",
+    "ref": "創3:18"
+  },
+  {
+    "id": 104,
+    "ja": "いとすぎ",
+    "ch": "歌斐木",
+    "category": "植物",
+    "ref": "創6:14"
+  },
+  {
+    "id": 105,
+    "ja": "あめんどう",
+    "ch": "杏树",
+    "category": "植物",
+    "ref": "創30:37"
+  },
+  {
+    "id": 106,
+    "ja": "はこやなぎ",
+    "ch": "杨树",
+    "category": "植物",
+    "ref": "創30:37"
+  },
+  {
+    "id": 107,
+    "ja": "なつめやし",
+    "ch": "棕树",
+    "category": "植物",
+    "ref": "利23:40"
+  },
+  {
+    "id": 108,
+    "ja": "柳",
+    "ch": "柳",
+    "category": "植物",
+    "ref": "利23:40"
+  },
+  {
+    "id": 109,
+    "ja": "エリコ",
+    "ch": "耶利哥",
+    "category": "地名",
+    "ref": "書2:1"
+  },
+  {
+    "id": 110,
+    "ja": "ラハブ",
+    "ch": "喇合",
+    "category": "人名",
+    "ref": "書2:1"
+  },
+  {
+    "id": 111,
+    "ja": "アカン",
+    "ch": "亚干",
+    "category": "人名",
+    "ref": "書7:1"
+  },
+  {
+    "id": 112,
+    "ja": "ギベオン",
+    "ch": "基遍",
+    "category": "地名",
+    "ref": "書9:3"
+  },
+  {
+    "id": 113,
+    "ja": "ハゾル",
+    "ch": "夏琐",
+    "category": "地名",
+    "ref": "書11:1"
+  },
+  {
+    "id": 114,
+    "ja": "ヤビン",
+    "ch": "耶宾",
+    "category": "人名",
+    "ref": "書11:1"
+  },
+  {
+    "id": 115,
+    "ja": "オトニエル",
+    "ch": "俄陀聂",
+    "category": "人名",
+    "ref": "書15:17"
+  },
+  {
+    "id": 116,
+    "ja": "アクサ",
+    "ch": "押撒",
+    "category": "人名",
+    "ref": "書15:16"
+  },
+  {
+    "id": 117,
+    "ja": "エンゲデ",
+    "ch": "隐基底",
+    "category": "地名",
+    "ref": "書15:62"
+  },
+  {
+    "id": 118,
+    "ja": "ラメセス",
+    "ch": "兰塞",
+    "category": "地名",
+    "ref": "民33:3"
+  },
+  {
+    "id": 119,
+    "ja": "スコテ",
+    "ch": "疏割",
+    "category": "地名",
+    "ref": "民33:5"
+  },
+  {
+    "id": 120,
+    "ja": "レピデム",
+    "ch": "利非訂",
+    "category": "地名",
+    "ref": "民33:14"
+  },
+  {
+    "id": 121,
+    "ja": "リブラ",
+    "ch": "利比拉",
+    "category": "地名",
+    "ref": "民34:11"
+  },
+  {
+    "id": 122,
+    "ja": "キンネレテの海",
+    "ch": "基尼烈湖",
+    "category": "地名",
+    "ref": "民34:11"
+  },
+  {
+    "id": 123,
+    "ja": "ガザ",
+    "ch": "迦萨",
+    "category": "地名",
+    "ref": "申2:23"
+  },
+  {
+    "id": 124,
+    "ja": "シリオン",
+    "ch": "西连",
+    "category": "地名",
+    "ref": "申3:9"
+  },
+  {
+    "id": 125,
+    "ja": "ラバ",
+    "ch": "拉巴",
+    "category": "地名",
+    "ref": "申3:11"
+  },
+  {
+    "id": 126,
+    "ja": "ゴラン",
+    "ch": "哥兰",
+    "category": "地名",
+    "ref": "申4:43"
+  },
+  {
+    "id": 127,
+    "ja": "ヘテびと",
+    "ch": "赫人",
+    "category": "人名",
+    "ref": "申7:1"
+  },
+  {
+    "id": 128,
+    "ja": "ギルガシびと",
+    "ch": "革迦撒人",
+    "category": "人名",
+    "ref": "申7:1"
+  },
+  {
+    "id": 129,
+    "ja": "ペリジびと",
+    "ch": "比利洗人",
+    "category": "人名",
+    "ref": "申7:1"
+  },
+  {
+    "id": 130,
+    "ja": "ヒビびと",
+    "ch": "希未人",
+    "category": "人名",
+    "ref": "申7:1"
+  },
+  {
+    "id": 131,
+    "ja": "エブスびと",
+    "ch": "耶布斯人",
+    "category": "人名",
+    "ref": "申7:1"
+  },
+  {
+    "id": 132,
+    "ja": "アマレクびと",
+    "ch": "亚玛力人",
+    "category": "人名",
+    "ref": "申25:17"
+  },
+  {
+    "id": 133,
+    "ja": "エバル山",
+    "ch": "以巴路山",
+    "category": "地名",
+    "ref": "申27:4"
+  },
+  {
+    "id": 134,
+    "ja": "ゲリジム山",
+    "ch": "基利心山",
+    "category": "地名",
+    "ref": "申27:12"
+  },
+  {
+    "id": 135,
+    "ja": "アデマ",
+    "ch": "押玛",
+    "category": "地名",
+    "ref": "申29:23"
+  },
+  {
+    "id": 136,
+    "ja": "ゼボイム",
+    "ch": "洗扁",
+    "category": "地名",
+    "ref": "申29:23"
+  },
+  {
+    "id": 137,
+    "ja": "小麦",
+    "ch": "小麦",
+    "category": "植物",
+    "ref": "申8:8"
+  },
+  {
+    "id": 138,
+    "ja": "大麦",
+    "ch": "大麦",
+    "category": "植物",
+    "ref": "申8:8"
+  },
+  {
+    "id": 139,
+    "ja": "ヤイル",
+    "ch": "睚珥",
+    "category": "人名",
+    "ref": "民32:41"
+  },
+  {
+    "id": 140,
+    "ja": "ハニエル",
+    "ch": "汉聂",
+    "category": "人名",
+    "ref": "民34:23"
+  },
+  {
+    "id": 141,
+    "ja": "アコルの谷",
+    "ch": "亚割谷",
+    "category": "地名",
+    "ref": "書7:24"
+  },
+  {
+    "id": 142,
+    "ja": "ベテホロン",
+    "ch": "伯和仑",
+    "category": "地名",
+    "ref": "書10:10"
+  },
+  {
+    "id": 143,
+    "ja": "アゼカ",
+    "ch": "亚西加",
+    "category": "地名",
+    "ref": "書10:10"
+  },
+  {
+    "id": 144,
+    "ja": "マッケダ",
+    "ch": "玛基大",
+    "category": "地名",
+    "ref": "書10:10"
+  },
+  {
+    "id": 145,
+    "ja": "アヤロンの谷",
+    "ch": "亚雅仑谷",
+    "category": "地名",
+    "ref": "書10:12"
+  },
+  {
+    "Chinese": "尼斯洛",
+    "Japanese": "ニスロク",
+    "Type": "Deity",
+    "id": 146,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚得米勒",
+    "Japanese": "アデランメレク",
+    "Type": "Person",
+    "id": 147,
+    "ref": ""
+  },
+  {
+    "Chinese": "沙利色",
+    "Japanese": "シャレゼル",
+    "Type": "Person",
+    "id": 148,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚拉腊",
+    "Japanese": "アララテ",
+    "Type": "Place",
+    "id": 149,
+    "ref": ""
+  },
+  {
+    "Chinese": "以撒哈顿",
+    "Japanese": "エサルハドン",
+    "Type": "Person",
+    "id": 150,
+    "ref": ""
+  },
+  {
+    "Chinese": "希西家",
+    "Japanese": "ヒゼキヤ",
+    "Type": "Person",
+    "id": 151,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚摩斯",
+    "Japanese": "アモツ",
+    "Type": "Person",
+    "id": 152,
+    "ref": ""
+  },
+  {
+    "Chinese": "以赛亚",
+    "Japanese": "イザヤ",
+    "Type": "Person",
+    "id": 153,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴拉但",
+    "Japanese": "バラダン",
+    "Type": "Person",
+    "id": 154,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴比伦",
+    "Japanese": "バビロン",
+    "Type": "Place",
+    "id": 155,
+    "ref": ""
+  },
+  {
+    "Chinese": "米罗达巴拉但",
+    "Japanese": "メロダクバラダン",
+    "Type": "Person",
+    "id": 156,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛拿西",
+    "Japanese": "マナセ",
+    "Type": "Person",
+    "id": 157,
+    "ref": ""
+  },
+  {
+    "Chinese": "协西巴",
+    "Japanese": "ヘフジバ",
+    "Type": "Person",
+    "id": 158,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌撒",
+    "Japanese": "ウザ",
+    "Type": "Person",
+    "id": 159,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚们",
+    "Japanese": "アモン",
+    "Type": "Person",
+    "id": 160,
+    "ref": ""
+  },
+  {
+    "Chinese": "米舒利密",
+    "Japanese": "メシュレメテ",
+    "Type": "Person",
+    "id": 161,
+    "ref": ""
+  },
+  {
+    "Chinese": "约提巴",
+    "Japanese": "ヨテバ",
+    "Type": "Place",
+    "id": 162,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈鲁斯",
+    "Japanese": "ハルツ",
+    "Type": "Person",
+    "id": 163,
+    "ref": ""
+  },
+  {
+    "Chinese": "约西亚",
+    "Japanese": "ヨシヤ",
+    "Type": "Person",
+    "id": 164,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶底大",
+    "Japanese": "エデダ",
+    "Type": "Person",
+    "id": 165,
+    "ref": ""
+  },
+  {
+    "Chinese": "波斯加",
+    "Japanese": "ボヅカテ",
+    "Type": "Place",
+    "id": 166,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚大雅",
+    "Japanese": "アダヤ",
+    "Type": "Person",
+    "id": 167,
+    "ref": ""
+  },
+  {
+    "Chinese": "米书兰",
+    "Japanese": "メシュラム",
+    "Type": "Person",
+    "id": 168,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚萨利",
+    "Japanese": "アザリヤ",
+    "Type": "Person",
+    "id": 169,
+    "ref": ""
+  },
+  {
+    "Chinese": "沙番",
+    "Japanese": "シャパン",
+    "Type": "Person",
+    "id": 170,
+    "ref": ""
+  },
+  {
+    "Chinese": "希勒家",
+    "Japanese": "ヒルキヤ",
+    "Type": "Person",
+    "id": 171,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚希甘",
+    "Japanese": "アヒカム",
+    "Type": "Person",
+    "id": 172,
+    "ref": ""
+  },
+  {
+    "Chinese": "米该亚",
+    "Japanese": "ミカヤ",
+    "Type": "Person",
+    "id": 173,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚革波",
+    "Japanese": "アクボル",
+    "Type": "Person",
+    "id": 174,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚撒雅",
+    "Japanese": "アサヤ",
+    "Type": "Person",
+    "id": 175,
+    "ref": ""
+  },
+  {
+    "Chinese": "户勒大",
+    "Japanese": "ホルダ",
+    "Type": "Person",
+    "id": 176,
+    "ref": ""
+  },
+  {
+    "Chinese": "沙龙",
+    "Japanese": "シャルム",
+    "Type": "Person",
+    "id": 177,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈珥哈斯",
+    "Japanese": "ハルハス",
+    "Type": "Person",
+    "id": 178,
+    "ref": ""
+  },
+  {
+    "Chinese": "特瓦",
+    "Japanese": "テクワ",
+    "Type": "Person",
+    "id": 179,
+    "ref": ""
+  },
+  {
+    "Chinese": "汲沦溪",
+    "Japanese": "キデロン",
+    "Type": "Place",
+    "id": 180,
+    "ref": ""
+  },
+  {
+    "Chinese": "伯特利",
+    "Japanese": "ベテル",
+    "Type": "Place",
+    "id": 181,
+    "ref": ""
+  },
+  {
+    "Chinese": "迦巴",
+    "Japanese": "ゲバ",
+    "Type": "Place",
+    "id": 182,
+    "ref": ""
+  },
+  {
+    "Chinese": "欣嫩子谷",
+    "Japanese": "ベンヒンノムの谷",
+    "Type": "Place",
+    "id": 183,
+    "ref": ""
+  },
+  {
+    "Chinese": "陀斐特",
+    "Japanese": "トペテ",
+    "Type": "Place",
+    "id": 184,
+    "ref": ""
+  },
+  {
+    "Chinese": "摩洛",
+    "Japanese": "モレク",
+    "Type": "Deity",
+    "id": 185,
+    "ref": ""
+  },
+  {
+    "Chinese": "拿单米勒",
+    "Japanese": "ナタンメレク",
+    "Type": "Person",
+    "id": 186,
+    "ref": ""
+  },
+  {
+    "Chinese": "邪僻山",
+    "Japanese": "滅亡の山",
+    "Type": "Place",
+    "id": 187,
+    "ref": ""
+  },
+  {
+    "Chinese": "西顿",
+    "Japanese": "シドン",
+    "Type": "Place",
+    "id": 188,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚斯他录",
+    "Japanese": "アシタロテ",
+    "Type": "Deity",
+    "id": 189,
+    "ref": ""
+  },
+  {
+    "Chinese": "基抹",
+    "Japanese": "ケモシ",
+    "Type": "Deity",
+    "id": 190,
+    "ref": ""
+  },
+  {
+    "Chinese": "米勒公",
+    "Japanese": "ミルコム",
+    "Type": "Deity",
+    "id": 191,
+    "ref": ""
+  },
+  {
+    "Chinese": "法老尼哥",
+    "Japanese": "パロ・ネコ",
+    "Type": "Person",
+    "id": 192,
+    "ref": ""
+  },
+  {
+    "Chinese": "约哈斯",
+    "Japanese": "エホアハズ",
+    "Type": "Person",
+    "id": 193,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈慕他",
+    "Japanese": "ハムタル",
+    "Type": "Person",
+    "id": 194,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶利米",
+    "Japanese": "エレミヤ",
+    "Type": "Person",
+    "id": 195,
+    "ref": ""
+  },
+  {
+    "Chinese": "利比拉",
+    "Japanese": "リブラ",
+    "Type": "Place",
+    "id": 196,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利亚敬",
+    "Japanese": "エリアキム",
+    "Type": "Person",
+    "id": 197,
+    "ref": ""
+  },
+  {
+    "Chinese": "约雅敬",
+    "Japanese": "エホヤキム",
+    "Type": "Person",
+    "id": 198,
+    "ref": ""
+  },
+  {
+    "Chinese": "西布大",
+    "Japanese": "ゼビダ",
+    "Type": "Person",
+    "id": 199,
+    "ref": ""
+  },
+  {
+    "Chinese": "鲁玛",
+    "Japanese": "ルマ",
+    "Type": "Place",
+    "id": 200,
+    "ref": ""
+  },
+  {
+    "Chinese": "毗大雅",
+    "Japanese": "ペダヤ",
+    "Type": "Person",
+    "id": 201,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼布甲尼撒",
+    "Japanese": "ネブカデネザル",
+    "Type": "Person",
+    "id": 202,
+    "ref": ""
+  },
+  {
+    "Chinese": "迦勒底",
+    "Japanese": "カルデヤ",
+    "Type": "People",
+    "id": 203,
+    "ref": ""
+  },
+  {
+    "Chinese": "约雅斤",
+    "Japanese": "エホヤキン",
+    "Type": "Person",
+    "id": 204,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼护施他",
+    "Japanese": "ネホシタ",
+    "Type": "Person",
+    "id": 205,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利拿单",
+    "Japanese": "エルナタン",
+    "Type": "Person",
+    "id": 206,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛探雅",
+    "Japanese": "マッタニヤ",
+    "Type": "Person",
+    "id": 207,
+    "ref": ""
+  },
+  {
+    "Chinese": "西底家",
+    "Japanese": "ゼデキヤ",
+    "Type": "Person",
+    "id": 208,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶利哥",
+    "Japanese": "エリコ",
+    "Type": "Place",
+    "id": 209,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼布撒拉旦",
+    "Japanese": "ネブザラダン",
+    "Type": "Person",
+    "id": 210,
+    "ref": ""
+  },
+  {
+    "Chinese": "西莱雅",
+    "Japanese": "セラヤ",
+    "Type": "Person",
+    "id": 211,
+    "ref": ""
+  },
+  {
+    "Chinese": "西番亚",
+    "Japanese": "ゼパニヤ",
+    "Type": "Person",
+    "id": 212,
+    "ref": ""
+  },
+  {
+    "Chinese": "基大利",
+    "Japanese": "ゲダリヤ",
+    "Type": "Person",
+    "id": 213,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼探雅",
+    "Japanese": "ネタニヤ",
+    "Type": "Person",
+    "id": 214,
+    "ref": ""
+  },
+  {
+    "Chinese": "以实玛利",
+    "Japanese": "イシマエル",
+    "Type": "Person",
+    "id": 215,
+    "ref": ""
+  },
+  {
+    "Chinese": "加利亚",
+    "Japanese": "カレヤ",
+    "Type": "Person",
+    "id": 216,
+    "ref": ""
+  },
+  {
+    "Chinese": "约哈难",
+    "Japanese": "ヨハナン",
+    "Type": "Person",
+    "id": 217,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼陀法",
+    "Japanese": "ネトパ",
+    "Type": "Place",
+    "id": 218,
+    "ref": ""
+  },
+  {
+    "Chinese": "单户篾",
+    "Japanese": "タンホメテ",
+    "Type": "Person",
+    "id": 219,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛迦",
+    "Japanese": "マアカ",
+    "Type": "Place",
+    "id": 220,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅撒尼亚",
+    "Japanese": "ヤザニヤ",
+    "Type": "Person",
+    "id": 221,
+    "ref": ""
+  },
+  {
+    "Chinese": "米斯巴",
+    "Japanese": "ミヅパ",
+    "Type": "Place",
+    "id": 222,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利沙玛",
+    "Japanese": "エリシャマ",
+    "Type": "Person",
+    "id": 223,
+    "ref": ""
+  },
+  {
+    "Chinese": "以未米罗达",
+    "Japanese": "エビルメロダク",
+    "Type": "Person",
+    "id": 224,
+    "ref": ""
+  },
+  {
+    "Chinese": "基利波山",
+    "Japanese": "ギルボア山",
+    "Type": "Place",
+    "id": 225,
+    "ref": ""
+  },
+  {
+    "Chinese": "约拿单",
+    "Japanese": "ヨナタン",
+    "Type": "Person",
+    "id": 226,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚比拿达",
+    "Japanese": "アビナダブ",
+    "Type": "Person",
+    "id": 227,
+    "ref": ""
+  },
+  {
+    "Chinese": "麦基舒亚",
+    "Japanese": "マルキシュア",
+    "Type": "Person",
+    "id": 228,
+    "ref": ""
+  },
+  {
+    "Chinese": "大衮",
+    "Japanese": "ダゴン",
+    "Type": "Deity",
+    "id": 229,
+    "ref": ""
+  },
+  {
+    "Chinese": "基列雅比",
+    "Japanese": "ヤベシ・ギレアデ",
+    "Type": "Place",
+    "id": 230,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶西",
+    "Japanese": "エッサイ",
+    "Type": "Person",
+    "id": 231,
+    "ref": ""
+  },
+  {
+    "Chinese": "大卫",
+    "Japanese": "ダビデ",
+    "Type": "Person",
+    "id": 232,
+    "ref": ""
+  },
+  {
+    "Chinese": "希伯仑",
+    "Japanese": "ヘブロン",
+    "Type": "Place",
+    "id": 233,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶路撒冷",
+    "Japanese": "エルサレム",
+    "Type": "Place",
+    "id": 234,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶布斯",
+    "Japanese": "エブス",
+    "Type": "Place",
+    "id": 235,
+    "ref": ""
+  },
+  {
+    "Chinese": "锡安",
+    "Japanese": "シオン",
+    "Type": "Place",
+    "id": 236,
+    "ref": ""
+  },
+  {
+    "Chinese": "洗鲁雅",
+    "Japanese": "ゼルヤ",
+    "Type": "Person",
+    "id": 237,
+    "ref": ""
+  },
+  {
+    "Chinese": "约押",
+    "Japanese": "ヨアブ",
+    "Type": "Person",
+    "id": 238,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈革摩尼",
+    "Japanese": "ハクモニ",
+    "Type": "Person",
+    "id": 239,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅朔班",
+    "Japanese": "ヤショベアム",
+    "Type": "Person",
+    "id": 240,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚合",
+    "Japanese": "アホア",
+    "Type": "Person",
+    "id": 241,
+    "ref": ""
+  },
+  {
+    "Chinese": "朵多",
+    "Japanese": "ドド",
+    "Type": "Person",
+    "id": 242,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利亚撒",
+    "Japanese": "エレアザル",
+    "Type": "Person",
+    "id": 243,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴斯达闵",
+    "Japanese": "パスダミム",
+    "Type": "Place",
+    "id": 244,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚杜兰",
+    "Japanese": "アドラム",
+    "Type": "Place",
+    "id": 245,
+    "ref": ""
+  },
+  {
+    "Chinese": "利乏音谷",
+    "Japanese": "レパイムの谷",
+    "Type": "Place",
+    "id": 246,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚比筛",
+    "Japanese": "アビシャイ",
+    "Type": "Person",
+    "id": 247,
+    "ref": ""
+  },
+  {
+    "Chinese": "甲薛",
+    "Japanese": "カブジエル",
+    "Type": "Place",
+    "id": 248,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶何耶大",
+    "Japanese": "エホヤダ",
+    "Type": "Person",
+    "id": 249,
+    "ref": ""
+  },
+  {
+    "Chinese": "比拿雅",
+    "Japanese": "ベナヤ",
+    "Type": "Person",
+    "id": 250,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚利伊勒",
+    "Japanese": "アリエル",
+    "Type": "Person",
+    "id": 251,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚撒黑",
+    "Japanese": "アサヘル",
+    "Type": "Person",
+    "id": 252,
+    "ref": ""
+  },
+  {
+    "Chinese": "伊勒哈难",
+    "Japanese": "エルハナン",
+    "Type": "Person",
+    "id": 253,
+    "ref": ""
+  },
+  {
+    "Chinese": "洗革拉",
+    "Japanese": "チクラグ",
+    "Type": "Place",
+    "id": 254,
+    "ref": ""
+  },
+  {
+    "Chinese": "西曷河",
+    "Japanese": "シホル",
+    "Type": "Place",
+    "id": 255,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴拉",
+    "Japanese": "バアラ",
+    "Type": "Place",
+    "id": 256,
+    "ref": ""
+  },
+  {
+    "Chinese": "基路伯",
+    "Japanese": "ケルビム",
+    "Type": "Deity",
+    "id": 257,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚希约",
+    "Japanese": "アヒヨ",
+    "Type": "Person",
+    "id": 258,
+    "ref": ""
+  },
+  {
+    "Chinese": "基顿",
+    "Japanese": "キドン",
+    "Type": "Person",
+    "id": 259,
+    "ref": ""
+  },
+  {
+    "Chinese": "俄别以东",
+    "Japanese": "オベデ・エドム",
+    "Type": "Person",
+    "id": 260,
+    "ref": ""
+  },
+  {
+    "Chinese": "推罗",
+    "Japanese": "ツロ",
+    "Type": "Place",
+    "id": 261,
+    "ref": ""
+  },
+  {
+    "Chinese": "希兰",
+    "Japanese": "ヒラム",
+    "Type": "Person",
+    "id": 262,
+    "ref": ""
+  },
+  {
+    "Chinese": "非利士",
+    "Japanese": "ペリシテ",
+    "Type": "People",
+    "id": 263,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴力毗拉心",
+    "Japanese": "バアル・ペラジム",
+    "Type": "Place",
+    "id": 264,
+    "ref": ""
+  },
+  {
+    "Chinese": "桑林",
+    "Japanese": "バルサムの木",
+    "Type": "Plant",
+    "id": 265,
+    "ref": ""
+  },
+  {
+    "Chinese": "希幔",
+    "Japanese": "ヘマン",
+    "Type": "Person",
+    "id": 266,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚萨",
+    "Japanese": "アサフ",
+    "Type": "Person",
+    "id": 267,
+    "ref": ""
+  },
+  {
+    "Chinese": "以探",
+    "Japanese": "エタン",
+    "Type": "Person",
+    "id": 268,
+    "ref": ""
+  },
+  {
+    "Chinese": "基拿尼雅",
+    "Japanese": "ケナニヤ",
+    "Type": "Person",
+    "id": 269,
+    "ref": ""
+  },
+  {
+    "Chinese": "米甲",
+    "Japanese": "ミカル",
+    "Type": "Person",
+    "id": 270,
+    "ref": ""
+  },
+  {
+    "Chinese": "迦特",
+    "Japanese": "ガテ",
+    "Type": "Place",
+    "id": 271,
+    "ref": ""
+  },
+  {
+    "Chinese": "琐巴",
+    "Japanese": "ゾバ",
+    "Type": "Place",
+    "id": 272,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈大利谢",
+    "Japanese": "ハダデゼル",
+    "Type": "Person",
+    "id": 273,
+    "ref": ""
+  },
+  {
+    "Chinese": "大马士革",
+    "Japanese": "ダマスコ",
+    "Type": "Place",
+    "id": 274,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚兰",
+    "Japanese": "スリヤ",
+    "Type": "Place",
+    "id": 275,
+    "ref": ""
+  },
+  {
+    "Chinese": "提巴",
+    "Japanese": "テブハテ",
+    "Type": "Place",
+    "id": 276,
+    "ref": ""
+  },
+  {
+    "Chinese": "均",
+    "Japanese": "クン",
+    "Type": "Place",
+    "id": 277,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈马",
+    "Japanese": "ハマテ",
+    "Type": "Place",
+    "id": 278,
+    "ref": ""
+  },
+  {
+    "Chinese": "陀乌",
+    "Japanese": "トイ",
+    "Type": "Person",
+    "id": 279,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈多兰",
+    "Japanese": "ハドラム",
+    "Type": "Person",
+    "id": 280,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚比亚他",
+    "Japanese": "アビヤタル",
+    "Type": "Person",
+    "id": 281,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚希米勒",
+    "Japanese": "アビメレク",
+    "Type": "Person",
+    "id": 282,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚扪",
+    "Japanese": "アンモン",
+    "Type": "Place",
+    "id": 283,
+    "ref": ""
+  },
+  {
+    "Chinese": "拿辖",
+    "Japanese": "ナハシ",
+    "Type": "Person",
+    "id": 284,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈嫩",
+    "Japanese": "ハヌン",
+    "Type": "Person",
+    "id": 285,
+    "ref": ""
+  },
+  {
+    "Chinese": "美索不达米亚",
+    "Japanese": "メソポタミヤ",
+    "Type": "Place",
+    "id": 286,
+    "ref": ""
+  },
+  {
+    "Chinese": "米底巴",
+    "Japanese": "メデバ",
+    "Type": "Place",
+    "id": 287,
+    "ref": ""
+  },
+  {
+    "Chinese": "朔法",
+    "Japanese": "ショパク",
+    "Type": "Person",
+    "id": 288,
+    "ref": ""
+  },
+  {
+    "Chinese": "拉巴",
+    "Japanese": "ラバ",
+    "Type": "Place",
+    "id": 289,
+    "ref": ""
+  },
+  {
+    "Chinese": "基色",
+    "Japanese": "ゲゼル",
+    "Type": "Place",
+    "id": 290,
+    "ref": ""
+  },
+  {
+    "Chinese": "西比该",
+    "Japanese": "シベカイ",
+    "Type": "Person",
+    "id": 291,
+    "ref": ""
+  },
+  {
+    "Chinese": "细派",
+    "Japanese": "シパイ",
+    "Type": "Person",
+    "id": 292,
+    "ref": ""
+  },
+  {
+    "Chinese": "歌利亚",
+    "Japanese": "ゴリアテ",
+    "Type": "Person",
+    "id": 293,
+    "ref": ""
+  },
+  {
+    "Chinese": "拉哈米",
+    "Japanese": "ラミ",
+    "Type": "Person",
+    "id": 294,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒但",
+    "Japanese": "サタン",
+    "Type": "Deity",
+    "id": 295,
+    "ref": ""
+  },
+  {
+    "Chinese": "阿珥楠",
+    "Japanese": "オルナン",
+    "Type": "Person",
+    "id": 296,
+    "ref": ""
+  },
+  {
+    "Chinese": "俄斐",
+    "Japanese": "オフル",
+    "Type": "Place",
+    "id": 297,
+    "ref": ""
+  },
+  {
+    "Chinese": "户珥",
+    "Japanese": "ホル",
+    "Type": "Person",
+    "id": 298,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌利",
+    "Japanese": "ウリ",
+    "Type": "Person",
+    "id": 299,
+    "ref": ""
+  },
+  {
+    "Chinese": "比撒列",
+    "Japanese": "ベザレル",
+    "Type": "Person",
+    "id": 300,
+    "ref": ""
+  },
+  {
+    "Chinese": "约帕",
+    "Japanese": "ヨッパ",
+    "Type": "Place",
+    "id": 301,
+    "ref": ""
+  },
+  {
+    "Chinese": "摩利亚山",
+    "Japanese": "モリアの山",
+    "Type": "Place",
+    "id": 302,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴瓦音",
+    "Japanese": "パルワイム",
+    "Type": "Place",
+    "id": 303,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅斤",
+    "Japanese": "ヤキン",
+    "Type": "Thing",
+    "id": 304,
+    "ref": ""
+  },
+  {
+    "Chinese": "波阿斯",
+    "Japanese": "ボアズ",
+    "Type": "Thing",
+    "id": 305,
+    "ref": ""
+  },
+  {
+    "Chinese": "约旦平原",
+    "Japanese": "ヨルダンの低地",
+    "Type": "Place",
+    "id": 306,
+    "ref": ""
+  },
+  {
+    "Chinese": "疏割",
+    "Japanese": "スコテ",
+    "Type": "Place",
+    "id": 307,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒利但",
+    "Japanese": "ゼレダ",
+    "Type": "Place",
+    "id": 308,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈马琐巴",
+    "Japanese": "ハマテ・ゾバ",
+    "Type": "Place",
+    "id": 309,
+    "ref": ""
+  },
+  {
+    "Chinese": "达莫",
+    "Japanese": "タデモル",
+    "Type": "Place",
+    "id": 310,
+    "ref": ""
+  },
+  {
+    "Chinese": "伯和仑",
+    "Japanese": "ベテホロン",
+    "Type": "Place",
+    "id": 311,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚摩利人",
+    "Japanese": "アモリ",
+    "Type": "People",
+    "id": 312,
+    "ref": ""
+  },
+  {
+    "Chinese": "比利洗人",
+    "Japanese": "ペリジ",
+    "Type": "People",
+    "id": 313,
+    "ref": ""
+  },
+  {
+    "Chinese": "希未人",
+    "Japanese": "ヒビ",
+    "Type": "People",
+    "id": 314,
+    "ref": ""
+  },
+  {
+    "Chinese": "以旬迦别",
+    "Japanese": "エジオン・ゲベル",
+    "Type": "Place",
+    "id": 315,
+    "ref": ""
+  },
+  {
+    "Chinese": "以禄",
+    "Japanese": "エロテ",
+    "Type": "Place",
+    "id": 316,
+    "ref": ""
+  },
+  {
+    "Chinese": "示巴",
+    "Japanese": "シバ",
+    "Type": "Place",
+    "id": 317,
+    "ref": ""
+  },
+  {
+    "Chinese": "檀香木",
+    "Japanese": "びゃくだん",
+    "Type": "Plant",
+    "id": 318,
+    "ref": ""
+  },
+  {
+    "Chinese": "他施",
+    "Japanese": "タルシシ",
+    "Type": "Place",
+    "id": 319,
+    "ref": ""
+  },
+  {
+    "Chinese": "示罗",
+    "Japanese": "シロ",
+    "Type": "Place",
+    "id": 320,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚希雅",
+    "Japanese": "アヒヤ",
+    "Type": "Person",
+    "id": 321,
+    "ref": ""
+  },
+  {
+    "Chinese": "易多",
+    "Japanese": "イド",
+    "Type": "Person",
+    "id": 322,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼八",
+    "Japanese": "ネバテ",
+    "Type": "Person",
+    "id": 323,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶罗波安",
+    "Japanese": "ヤラベアム",
+    "Type": "Person",
+    "id": 324,
+    "ref": ""
+  },
+  {
+    "Chinese": "罗波安",
+    "Japanese": "レハベアム",
+    "Type": "Person",
+    "id": 325,
+    "ref": ""
+  },
+  {
+    "Chinese": "示剑",
+    "Japanese": "シケム",
+    "Type": "Place",
+    "id": 326,
+    "ref": ""
+  },
+  {
+    "Chinese": "示玛雅",
+    "Japanese": "シマヤ",
+    "Type": "Person",
+    "id": 327,
+    "ref": ""
+  },
+  {
+    "Chinese": "以坦",
+    "Japanese": "エタム",
+    "Type": "Place",
+    "id": 328,
+    "ref": ""
+  },
+  {
+    "Chinese": "提哥亚",
+    "Japanese": "テコア",
+    "Type": "Place",
+    "id": 329,
+    "ref": ""
+  },
+  {
+    "Chinese": "伯夙",
+    "Japanese": "ベテズル",
+    "Type": "Place",
+    "id": 330,
+    "ref": ""
+  },
+  {
+    "Chinese": "梭哥",
+    "Japanese": "ソコ",
+    "Type": "Place",
+    "id": 331,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛利沙",
+    "Japanese": "マレシャ",
+    "Type": "Place",
+    "id": 332,
+    "ref": ""
+  },
+  {
+    "Chinese": "西弗",
+    "Japanese": "ジフ",
+    "Type": "Place",
+    "id": 333,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚多莱音",
+    "Japanese": "アドライム",
+    "Type": "Place",
+    "id": 334,
+    "ref": ""
+  },
+  {
+    "Chinese": "拉吉",
+    "Japanese": "ラキシ",
+    "Type": "Place",
+    "id": 335,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚西加",
+    "Japanese": "アゼカ",
+    "Type": "Place",
+    "id": 336,
+    "ref": ""
+  },
+  {
+    "Chinese": "琐拉",
+    "Japanese": "ゾラ",
+    "Type": "Place",
+    "id": 337,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚雅仑",
+    "Japanese": "アヤロン",
+    "Type": "Place",
+    "id": 338,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶利摩",
+    "Japanese": "エレモテ",
+    "Type": "Person",
+    "id": 339,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛哈拉",
+    "Japanese": "マハラテ",
+    "Type": "Person",
+    "id": 340,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利押",
+    "Japanese": "エリアブ",
+    "Type": "Person",
+    "id": 341,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚比孩",
+    "Japanese": "アビハイル",
+    "Type": "Person",
+    "id": 342,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶乌施",
+    "Japanese": "エウシ",
+    "Type": "Person",
+    "id": 343,
+    "ref": ""
+  },
+  {
+    "Chinese": "示玛利雅",
+    "Japanese": "シマリヤ",
+    "Type": "Person",
+    "id": 344,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒罕",
+    "Japanese": "ザハム",
+    "Type": "Person",
+    "id": 345,
+    "ref": ""
+  },
+  {
+    "Chinese": "押沙龙",
+    "Japanese": "アブサロム",
+    "Type": "Person",
+    "id": 346,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚太",
+    "Japanese": "アッタイ",
+    "Type": "Person",
+    "id": 347,
+    "ref": ""
+  },
+  {
+    "Chinese": "细撒",
+    "Japanese": "ジザ",
+    "Type": "Person",
+    "id": 348,
+    "ref": ""
+  },
+  {
+    "Chinese": "示罗密",
+    "Japanese": "シロミテ",
+    "Type": "Person",
+    "id": 349,
+    "ref": ""
+  },
+  {
+    "Chinese": "示撒",
+    "Japanese": "シシャク",
+    "Type": "Person",
+    "id": 350,
+    "ref": ""
+  },
+  {
+    "Chinese": "路比人",
+    "Japanese": "リビア",
+    "Type": "People",
+    "id": 351,
+    "ref": ""
+  },
+  {
+    "Chinese": "苏基人",
+    "Japanese": "スキ",
+    "Type": "People",
+    "id": 352,
+    "ref": ""
+  },
+  {
+    "Chinese": "古实人",
+    "Japanese": "エチオピヤ",
+    "Type": "People",
+    "id": 353,
+    "ref": ""
+  },
+  {
+    "Chinese": "拿玛",
+    "Japanese": "ナアマ",
+    "Type": "Person",
+    "id": 354,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌列",
+    "Japanese": "ウリエル",
+    "Type": "Person",
+    "id": 355,
+    "ref": ""
+  },
+  {
+    "Chinese": "洗玛脸",
+    "Japanese": "ゼマライム",
+    "Type": "Place",
+    "id": 356,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶沙拿",
+    "Japanese": "エシャナ",
+    "Type": "Place",
+    "id": 357,
+    "ref": ""
+  },
+  {
+    "Chinese": "以法拉音",
+    "Japanese": "エフロン",
+    "Type": "Place",
+    "id": 358,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚撒",
+    "Japanese": "アサ",
+    "Type": "Person",
+    "id": 359,
+    "ref": ""
+  },
+  {
+    "Chinese": "谢拉",
+    "Japanese": "ゼラ",
+    "Type": "Person",
+    "id": 360,
+    "ref": ""
+  },
+  {
+    "Chinese": "洗法谷",
+    "Japanese": "ゼパタの谷",
+    "Type": "Place",
+    "id": 361,
+    "ref": ""
+  },
+  {
+    "Chinese": "基拉耳",
+    "Japanese": "ゲラル",
+    "Type": "Place",
+    "id": 362,
+    "ref": ""
+  },
+  {
+    "Chinese": "俄德",
+    "Japanese": "オデデ",
+    "Type": "Person",
+    "id": 363,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴沙",
+    "Japanese": "バアシャ",
+    "Type": "Person",
+    "id": 364,
+    "ref": ""
+  },
+  {
+    "Chinese": "拉玛",
+    "Japanese": "ラマ",
+    "Type": "Place",
+    "id": 365,
+    "ref": ""
+  },
+  {
+    "Chinese": "便哈达",
+    "Japanese": "ベネハダデ",
+    "Type": "Person",
+    "id": 366,
+    "ref": ""
+  },
+  {
+    "Chinese": "以云",
+    "Japanese": "イヨン",
+    "Type": "Place",
+    "id": 367,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚伯玛音",
+    "Japanese": "アベル・マイム",
+    "Type": "Place",
+    "id": 368,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈拿尼",
+    "Japanese": "ハナニ",
+    "Type": "Person",
+    "id": 369,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚哈",
+    "Japanese": "アハブ",
+    "Type": "Person",
+    "id": 370,
+    "ref": ""
+  },
+  {
+    "Chinese": "约兰",
+    "Japanese": "ヨラム",
+    "Type": "Person",
+    "id": 371,
+    "ref": ""
+  },
+  {
+    "Chinese": "基列的拉末",
+    "Japanese": "ラモテ・ギレアデ",
+    "Type": "Place",
+    "id": 372,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈薛",
+    "Japanese": "ハザエル",
+    "Type": "Person",
+    "id": 373,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶斯列",
+    "Japanese": "エズレル",
+    "Type": "Place",
+    "id": 374,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚撒利雅",
+    "Japanese": "アハジヤ",
+    "Type": "Person",
+    "id": 375,
+    "ref": ""
+  },
+  {
+    "Chinese": "宁示",
+    "Japanese": "ニムシ",
+    "Type": "Person",
+    "id": 376,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶户",
+    "Japanese": "エヒウ",
+    "Type": "Person",
+    "id": 377,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒玛利亚",
+    "Japanese": "サマリヤ",
+    "Type": "Place",
+    "id": 378,
+    "ref": ""
+  },
+  {
+    "Chinese": "约沙法",
+    "Japanese": "ヨシャパテ",
+    "Type": "Person",
+    "id": 379,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚他利雅",
+    "Japanese": "アタリヤ",
+    "Type": "Person",
+    "id": 380,
+    "ref": ""
+  },
+  {
+    "Chinese": "约示巴",
+    "Japanese": "エホシバ",
+    "Type": "Person",
+    "id": 381,
+    "ref": ""
+  },
+  {
+    "Chinese": "约阿施",
+    "Japanese": "ヨアシ",
+    "Type": "Person",
+    "id": 382,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶罗罕",
+    "Japanese": "エロハム",
+    "Type": "Person",
+    "id": 383,
+    "ref": ""
+  },
+  {
+    "Chinese": "俄备得",
+    "Japanese": "オベデ",
+    "Type": "Person",
+    "id": 384,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛西雅",
+    "Japanese": "マアセヤ",
+    "Type": "Person",
+    "id": 385,
+    "ref": ""
+  },
+  {
+    "Chinese": "细基利",
+    "Japanese": "ジクリ",
+    "Type": "Person",
+    "id": 386,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利沙法",
+    "Japanese": "エリシャパテ",
+    "Type": "Person",
+    "id": 387,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛坦",
+    "Japanese": "マッタン",
+    "Type": "Person",
+    "id": 388,
+    "ref": ""
+  },
+  {
+    "Chinese": "西比亚",
+    "Japanese": "ヂビア",
+    "Type": "Person",
+    "id": 389,
+    "ref": ""
+  },
+  {
+    "Chinese": "别是巴",
+    "Japanese": "ベエルシバ",
+    "Type": "Place",
+    "id": 390,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒迦利亚",
+    "Japanese": "ゼカリヤ",
+    "Type": "Person",
+    "id": 391,
+    "ref": ""
+  },
+  {
+    "Chinese": "示米押",
+    "Japanese": "シメアテ",
+    "Type": "Person",
+    "id": 392,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒拔",
+    "Japanese": "ザバデ",
+    "Type": "Person",
+    "id": 393,
+    "ref": ""
+  },
+  {
+    "Chinese": "示米利",
+    "Japanese": "シムリテ",
+    "Type": "Person",
+    "id": 394,
+    "ref": ""
+  },
+  {
+    "Chinese": "约萨拔",
+    "Japanese": "ヨザバデ",
+    "Type": "Person",
+    "id": 395,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚玛谢",
+    "Japanese": "アマジヤ",
+    "Type": "Person",
+    "id": 396,
+    "ref": ""
+  },
+  {
+    "Chinese": "约耶但",
+    "Japanese": "エホアダン",
+    "Type": "Person",
+    "id": 397,
+    "ref": ""
+  },
+  {
+    "Chinese": "盐谷",
+    "Japanese": "塩の谷",
+    "Type": "Place",
+    "id": 398,
+    "ref": ""
+  },
+  {
+    "Chinese": "西珥",
+    "Japanese": "セイル",
+    "Type": "Place",
+    "id": 399,
+    "ref": ""
+  },
+  {
+    "Chinese": "伯示麦",
+    "Japanese": "ベテシメシ",
+    "Type": "Place",
+    "id": 400,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌西雅",
+    "Japanese": "ウジヤ",
+    "Type": "Person",
+    "id": 401,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶可利雅",
+    "Japanese": "エコリヤ",
+    "Type": "Person",
+    "id": 402,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅比尼",
+    "Japanese": "ヤブネ",
+    "Type": "Place",
+    "id": 403,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚实突",
+    "Japanese": "アシドド",
+    "Type": "Place",
+    "id": 404,
+    "ref": ""
+  },
+  {
+    "Chinese": "姑珥巴力",
+    "Japanese": "グルバアル",
+    "Type": "Place",
+    "id": 405,
+    "ref": ""
+  },
+  {
+    "Chinese": "米乌尼人",
+    "Japanese": "メウニ",
+    "Type": "People",
+    "id": 406,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶利",
+    "Japanese": "エイエル",
+    "Type": "Person",
+    "id": 407,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈拿尼雅",
+    "Japanese": "ハナニヤ",
+    "Type": "Person",
+    "id": 408,
+    "ref": ""
+  },
+  {
+    "Chinese": "约坦",
+    "Japanese": "ヨタム",
+    "Type": "Person",
+    "id": 409,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶路沙",
+    "Japanese": "エルシャ",
+    "Type": "Person",
+    "id": 410,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒督",
+    "Japanese": "ザドク",
+    "Type": "Person",
+    "id": 411,
+    "ref": ""
+  },
+  {
+    "Chinese": "俄斐勒",
+    "Japanese": "オペル",
+    "Type": "Place",
+    "id": 412,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚哈斯",
+    "Japanese": "アハズ",
+    "Type": "Person",
+    "id": 413,
+    "ref": ""
+  },
+  {
+    "Chinese": "利玛利",
+    "Japanese": "レマリヤ",
+    "Type": "Person",
+    "id": 414,
+    "ref": ""
+  },
+  {
+    "Chinese": "比加",
+    "Japanese": "ペカ",
+    "Type": "Person",
+    "id": 415,
+    "ref": ""
+  },
+  {
+    "Chinese": "押斯利甘",
+    "Japanese": "アズリカム",
+    "Type": "Person",
+    "id": 416,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利加拿",
+    "Japanese": "エルカナ",
+    "Type": "Person",
+    "id": 417,
+    "ref": ""
+  },
+  {
+    "Chinese": "米实利末",
+    "Japanese": "メシレモテ",
+    "Type": "Person",
+    "id": 418,
+    "ref": ""
+  },
+  {
+    "Chinese": "比利家",
+    "Japanese": "ベレキヤ",
+    "Type": "Person",
+    "id": 419,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈得莱",
+    "Japanese": "ハデライ",
+    "Type": "Person",
+    "id": 420,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚玛撒",
+    "Japanese": "アマサ",
+    "Type": "Person",
+    "id": 421,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚述",
+    "Japanese": "アッスリヤ",
+    "Type": "Place",
+    "id": 422,
+    "ref": ""
+  },
+  {
+    "Chinese": "基低罗",
+    "Japanese": "ゲデロテ",
+    "Type": "Place",
+    "id": 423,
+    "ref": ""
+  },
+  {
+    "Chinese": "亭纳",
+    "Japanese": "テムナ",
+    "Type": "Place",
+    "id": 424,
+    "ref": ""
+  },
+  {
+    "Chinese": "瑾锁",
+    "Japanese": "ギムゾ",
+    "Type": "Place",
+    "id": 425,
+    "ref": ""
+  },
+  {
+    "Chinese": "提革拉毗列色",
+    "Japanese": "テルガデ・ピルネセル",
+    "Type": "Person",
+    "id": 426,
+    "ref": ""
+  },
+  {
+    "Chinese": "哥辖",
+    "Japanese": "コハテ",
+    "Type": "Person",
+    "id": 427,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚玛赛",
+    "Japanese": "アマサイ",
+    "Type": "Person",
+    "id": 428,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛哈",
+    "Japanese": "マハテ",
+    "Type": "Person",
+    "id": 429,
+    "ref": ""
+  },
+  {
+    "Chinese": "约珥",
+    "Japanese": "ヨエル",
+    "Type": "Person",
+    "id": 430,
+    "ref": ""
+  },
+  {
+    "Chinese": "米拉利",
+    "Japanese": "メラリ",
+    "Type": "Person",
+    "id": 431,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚伯底",
+    "Japanese": "アブデ",
+    "Type": "Person",
+    "id": 432,
+    "ref": ""
+  },
+  {
+    "Chinese": "基士",
+    "Japanese": "キシ",
+    "Type": "Person",
+    "id": 433,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶哈利勒",
+    "Japanese": "エハレレル",
+    "Type": "Person",
+    "id": 434,
+    "ref": ""
+  },
+  {
+    "Chinese": "革顺",
+    "Japanese": "ゲルション",
+    "Type": "Person",
+    "id": 435,
+    "ref": ""
+  },
+  {
+    "Chinese": "薪玛",
+    "Japanese": "ジンマ",
+    "Type": "Person",
+    "id": 436,
+    "ref": ""
+  },
+  {
+    "Chinese": "约亚",
+    "Japanese": "ヨア",
+    "Type": "Person",
+    "id": 437,
+    "ref": ""
+  },
+  {
+    "Chinese": "伊甸",
+    "Japanese": "エデン",
+    "Type": "Person",
+    "id": 438,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利撒反",
+    "Japanese": "エリザパン",
+    "Type": "Person",
+    "id": 439,
+    "ref": ""
+  },
+  {
+    "Chinese": "申利",
+    "Japanese": "シムリ",
+    "Type": "Person",
+    "id": 440,
+    "ref": ""
+  },
+  {
+    "Chinese": "示每",
+    "Japanese": "シメイ",
+    "Type": "Person",
+    "id": 441,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶杜顿",
+    "Japanese": "エドトン",
+    "Type": "Person",
+    "id": 442,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌薛",
+    "Japanese": "ウジエル",
+    "Type": "Person",
+    "id": 443,
+    "ref": ""
+  },
+  {
+    "Chinese": "歌楠雅",
+    "Japanese": "コナニヤ",
+    "Type": "Person",
+    "id": 444,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚撒细雅",
+    "Japanese": "アザジヤ",
+    "Type": "Person",
+    "id": 445,
+    "ref": ""
+  },
+  {
+    "Chinese": "拿哈",
+    "Japanese": "ナハテ",
+    "Type": "Person",
+    "id": 446,
+    "ref": ""
+  },
+  {
+    "Chinese": "以列",
+    "Japanese": "エリエル",
+    "Type": "Person",
+    "id": 447,
+    "ref": ""
+  },
+  {
+    "Chinese": "伊斯玛基雅",
+    "Japanese": "イスマキヤ",
+    "Type": "Person",
+    "id": 448,
+    "ref": ""
+  },
+  {
+    "Chinese": "音拿",
+    "Japanese": "イムナ",
+    "Type": "Person",
+    "id": 449,
+    "ref": ""
+  },
+  {
+    "Chinese": "可利",
+    "Japanese": "コレ",
+    "Type": "Person",
+    "id": 450,
+    "ref": ""
+  },
+  {
+    "Chinese": "珉雅珉",
+    "Japanese": "ミニヤミン",
+    "Type": "Person",
+    "id": 451,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶书亚",
+    "Japanese": "エシュア",
+    "Type": "Person",
+    "id": 452,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚玛利雅",
+    "Japanese": "アマリヤ",
+    "Type": "Person",
+    "id": 453,
+    "ref": ""
+  },
+  {
+    "Chinese": "示迦尼雅",
+    "Japanese": "シカニヤ",
+    "Type": "Person",
+    "id": 454,
+    "ref": ""
+  },
+  {
+    "Chinese": "西拿基立",
+    "Japanese": "セナケリブ",
+    "Type": "Person",
+    "id": 455,
+    "ref": ""
+  },
+  {
+    "Chinese": "米罗",
+    "Japanese": "ミロ",
+    "Type": "Place",
+    "id": 456,
+    "ref": ""
+  },
+  {
+    "Chinese": "基训",
+    "Japanese": "ギホン",
+    "Type": "Place",
+    "id": 457,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅哈",
+    "Japanese": "ヤハテ",
+    "Type": "Person",
+    "id": 458,
+    "ref": ""
+  },
+  {
+    "Chinese": "俄巴底",
+    "Japanese": "オバデヤ",
+    "Type": "Person",
+    "id": 459,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚比顿",
+    "Japanese": "アブドン",
+    "Type": "Person",
+    "id": 460,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈斯拉",
+    "Japanese": "ハスラ",
+    "Type": "Person",
+    "id": 461,
+    "ref": ""
+  },
+  {
+    "Chinese": "拿坦业",
+    "Japanese": "ネタンエル",
+    "Type": "Person",
+    "id": 462,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈沙比雅",
+    "Japanese": "ハシャビヤ",
+    "Type": "Person",
+    "id": 463,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼哥",
+    "Japanese": "ネコ",
+    "Type": "Person",
+    "id": 464,
+    "ref": ""
+  },
+  {
+    "Chinese": "幼发拉底河",
+    "Japanese": "ユフラテ川",
+    "Type": "Place",
+    "id": 465,
+    "ref": ""
+  },
+  {
+    "Chinese": "迦基米施",
+    "Japanese": "カルケミシ",
+    "Type": "Place",
+    "id": 466,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚拿突",
+    "Japanese": "アナトテ",
+    "Type": "Place",
+    "id": 467,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚斯玛弗",
+    "Japanese": "アズマウテ",
+    "Type": "Place",
+    "id": 468,
+    "ref": ""
+  },
+  {
+    "Chinese": "基非拉",
+    "Japanese": "ケピラ",
+    "Type": "Place",
+    "id": 469,
+    "ref": ""
+  },
+  {
+    "Chinese": "比录",
+    "Japanese": "ベエロテ",
+    "Type": "Place",
+    "id": 470,
+    "ref": ""
+  },
+  {
+    "Chinese": "默玛",
+    "Japanese": "ミクマシ",
+    "Type": "Place",
+    "id": 471,
+    "ref": ""
+  },
+  {
+    "Chinese": "艾",
+    "Japanese": "アイ",
+    "Type": "Place",
+    "id": 472,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼波",
+    "Japanese": "ネボ",
+    "Type": "Place",
+    "id": 473,
+    "ref": ""
+  },
+  {
+    "Chinese": "末必",
+    "Japanese": "マグビシ",
+    "Type": "Place",
+    "id": 474,
+    "ref": ""
+  },
+  {
+    "Chinese": "以拦",
+    "Japanese": "エラム",
+    "Type": "Person",
+    "id": 475,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈琳",
+    "Japanese": "ハリム",
+    "Type": "Person",
+    "id": 476,
+    "ref": ""
+  },
+  {
+    "Chinese": "罗德",
+    "Japanese": "ロド",
+    "Type": "Place",
+    "id": 477,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈第",
+    "Japanese": "ハデデ",
+    "Type": "Place",
+    "id": 478,
+    "ref": ""
+  },
+  {
+    "Chinese": "阿挪",
+    "Japanese": "オノ",
+    "Type": "Place",
+    "id": 479,
+    "ref": ""
+  },
+  {
+    "Chinese": "西拿",
+    "Japanese": "セナア",
+    "Type": "Place",
+    "id": 480,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶大雅",
+    "Japanese": "エダヤ",
+    "Type": "Person",
+    "id": 481,
+    "ref": ""
+  },
+  {
+    "Chinese": "音麦",
+    "Japanese": "インメル",
+    "Type": "Person",
+    "id": 482,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴施户珥",
+    "Japanese": "パシュル",
+    "Type": "Person",
+    "id": 483,
+    "ref": ""
+  },
+  {
+    "Chinese": "何达威雅",
+    "Japanese": "ホダヤ",
+    "Type": "Person",
+    "id": 484,
+    "ref": ""
+  },
+  {
+    "Chinese": "甲篾",
+    "Japanese": "カデミエル",
+    "Type": "Person",
+    "id": 485,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚特",
+    "Japanese": "アテル",
+    "Type": "Person",
+    "id": 486,
+    "ref": ""
+  },
+  {
+    "Chinese": "达们",
+    "Japanese": "タルモン",
+    "Type": "Person",
+    "id": 487,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚谷",
+    "Japanese": "アックブ",
+    "Type": "Person",
+    "id": 488,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈底大",
+    "Japanese": "ハテタ",
+    "Type": "Person",
+    "id": 489,
+    "ref": ""
+  },
+  {
+    "Chinese": "朔拜",
+    "Japanese": "ショバイ",
+    "Type": "Person",
+    "id": 490,
+    "ref": ""
+  },
+  {
+    "Chinese": "西哈",
+    "Japanese": "ヂハ",
+    "Type": "Person",
+    "id": 491,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈苏巴",
+    "Japanese": "ハスパ",
+    "Type": "Person",
+    "id": 492,
+    "ref": ""
+  },
+  {
+    "Chinese": "答巴俄",
+    "Japanese": "タバオテ",
+    "Type": "Person",
+    "id": 493,
+    "ref": ""
+  },
+  {
+    "Chinese": "基绿",
+    "Japanese": "ケロス",
+    "Type": "Person",
+    "id": 494,
+    "ref": ""
+  },
+  {
+    "Chinese": "西亚",
+    "Japanese": "シアハ",
+    "Type": "Person",
+    "id": 495,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴顿",
+    "Japanese": "パドン",
+    "Type": "Person",
+    "id": 496,
+    "ref": ""
+  },
+  {
+    "Chinese": "利巴拿",
+    "Japanese": "レバナ",
+    "Type": "Person",
+    "id": 497,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈迦巴",
+    "Japanese": "ハガバ",
+    "Type": "Person",
+    "id": 498,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈甲",
+    "Japanese": "ハガブ",
+    "Type": "Person",
+    "id": 499,
+    "ref": ""
+  },
+  {
+    "Chinese": "萨买",
+    "Japanese": "シャルマイ",
+    "Type": "Person",
+    "id": 500,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈难",
+    "Japanese": "ハナン",
+    "Type": "Person",
+    "id": 501,
+    "ref": ""
+  },
+  {
+    "Chinese": "吉德",
+    "Japanese": "ギデル",
+    "Type": "Person",
+    "id": 502,
+    "ref": ""
+  },
+  {
+    "Chinese": "迦哈",
+    "Japanese": "ガハル",
+    "Type": "Person",
+    "id": 503,
+    "ref": ""
+  },
+  {
+    "Chinese": "利亚雅",
+    "Japanese": "レアヤ",
+    "Type": "Person",
+    "id": 504,
+    "ref": ""
+  },
+  {
+    "Chinese": "利汛",
+    "Japanese": "レヂン",
+    "Type": "Person",
+    "id": 505,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼哥大",
+    "Japanese": "ネコダ",
+    "Type": "Person",
+    "id": 506,
+    "ref": ""
+  },
+  {
+    "Chinese": "迦散",
+    "Japanese": "ガザム",
+    "Type": "Person",
+    "id": 507,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴西亚",
+    "Japanese": "パセア",
+    "Type": "Person",
+    "id": 508,
+    "ref": ""
+  },
+  {
+    "Chinese": "比赛",
+    "Japanese": "ベサイ",
+    "Type": "Person",
+    "id": 509,
+    "ref": ""
+  },
+  {
+    "Chinese": "押拿",
+    "Japanese": "アスナ",
+    "Type": "Person",
+    "id": 510,
+    "ref": ""
+  },
+  {
+    "Chinese": "米乌宁",
+    "Japanese": "メウニム",
+    "Type": "Person",
+    "id": 511,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼普心",
+    "Japanese": "ネフシム",
+    "Type": "Person",
+    "id": 512,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴卜",
+    "Japanese": "バクブク",
+    "Type": "Person",
+    "id": 513,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈古巴",
+    "Japanese": "ハクパ",
+    "Type": "Person",
+    "id": 514,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈忽",
+    "Japanese": "ハルホル",
+    "Type": "Person",
+    "id": 515,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴洗律",
+    "Japanese": "バヅリテ",
+    "Type": "Person",
+    "id": 516,
+    "ref": ""
+  },
+  {
+    "Chinese": "米希大",
+    "Japanese": "メヒダ",
+    "Type": "Person",
+    "id": 517,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈沙",
+    "Japanese": "ハルシャ",
+    "Type": "Person",
+    "id": 518,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴柯",
+    "Japanese": "バルコス",
+    "Type": "Person",
+    "id": 519,
+    "ref": ""
+  },
+  {
+    "Chinese": "西西拉",
+    "Japanese": "シセラ",
+    "Type": "Person",
+    "id": 520,
+    "ref": ""
+  },
+  {
+    "Chinese": "答玛",
+    "Japanese": "テマ",
+    "Type": "Person",
+    "id": 521,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼细亚",
+    "Japanese": "ネヂア",
+    "Type": "Person",
+    "id": 522,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈提法",
+    "Japanese": "ハテパ",
+    "Type": "Person",
+    "id": 523,
+    "ref": ""
+  },
+  {
+    "Chinese": "琐太",
+    "Japanese": "ソタイ",
+    "Type": "Person",
+    "id": 524,
+    "ref": ""
+  },
+  {
+    "Chinese": "琐斐列",
+    "Japanese": "ハッソペレテ",
+    "Type": "Person",
+    "id": 525,
+    "ref": ""
+  },
+  {
+    "Chinese": "比路大",
+    "Japanese": "ペリダ",
+    "Type": "Person",
+    "id": 526,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅拉",
+    "Japanese": "ヤアラ",
+    "Type": "Person",
+    "id": 527,
+    "ref": ""
+  },
+  {
+    "Chinese": "达昆",
+    "Japanese": "ダルコン",
+    "Type": "Person",
+    "id": 528,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈替",
+    "Japanese": "ハッテル",
+    "Type": "Person",
+    "id": 529,
+    "ref": ""
+  },
+  {
+    "Chinese": "玻黑列哈斯巴音",
+    "Japanese": "ポケレテ・ハッゼバイム",
+    "Type": "Person",
+    "id": 530,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚米",
+    "Japanese": "アミ",
+    "Type": "Person",
+    "id": 531,
+    "ref": ""
+  },
+  {
+    "Chinese": "特米拉",
+    "Japanese": "テル・メラ",
+    "Type": "Place",
+    "id": 532,
+    "ref": ""
+  },
+  {
+    "Chinese": "特哈萨",
+    "Japanese": "テル・ハレサ",
+    "Type": "Place",
+    "id": 533,
+    "ref": ""
+  },
+  {
+    "Chinese": "押但",
+    "Japanese": "アダン",
+    "Type": "Place",
+    "id": 534,
+    "ref": ""
+  },
+  {
+    "Chinese": "第来雅",
+    "Japanese": "デラヤ",
+    "Type": "Person",
+    "id": 535,
+    "ref": ""
+  },
+  {
+    "Chinese": "多比雅",
+    "Japanese": "トビヤ",
+    "Type": "Person",
+    "id": 536,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈巴雅",
+    "Japanese": "ハバヤ",
+    "Type": "Person",
+    "id": 537,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈哥斯",
+    "Japanese": "ハッコヅ",
+    "Type": "Person",
+    "id": 538,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴西莱",
+    "Japanese": "バルジライ",
+    "Type": "Person",
+    "id": 539,
+    "ref": ""
+  },
+  {
+    "Chinese": "约萨达",
+    "Japanese": "ヨザダク",
+    "Type": "Person",
+    "id": 540,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒拉铁",
+    "Japanese": "シャルテル",
+    "Type": "Person",
+    "id": 541,
+    "ref": ""
+  },
+  {
+    "Chinese": "所罗巴伯",
+    "Japanese": "ゼルバベル",
+    "Type": "Person",
+    "id": 542,
+    "ref": ""
+  },
+  {
+    "Chinese": "居鲁士",
+    "Japanese": "クロス",
+    "Type": "Person",
+    "id": 543,
+    "ref": ""
+  },
+  {
+    "Chinese": "希拿达",
+    "Japanese": "ヘナダデ",
+    "Type": "Person",
+    "id": 544,
+    "ref": ""
+  },
+  {
+    "Chinese": "大流士",
+    "Japanese": "ダリヨス",
+    "Type": "Person",
+    "id": 545,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚哈随鲁",
+    "Japanese": "アハスエロス",
+    "Type": "Person",
+    "id": 546,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚达薛西",
+    "Japanese": "アルタシャスタ",
+    "Type": "Person",
+    "id": 547,
+    "ref": ""
+  },
+  {
+    "Chinese": "比施兰",
+    "Japanese": "ビシラム",
+    "Type": "Person",
+    "id": 548,
+    "ref": ""
+  },
+  {
+    "Chinese": "米特利达",
+    "Japanese": "ミテレダテ",
+    "Type": "Person",
+    "id": 549,
+    "ref": ""
+  },
+  {
+    "Chinese": "他别",
+    "Japanese": "タビエル",
+    "Type": "Person",
+    "id": 550,
+    "ref": ""
+  },
+  {
+    "Chinese": "利宏",
+    "Japanese": "レホム",
+    "Type": "Person",
+    "id": 551,
+    "ref": ""
+  },
+  {
+    "Chinese": "伸帅",
+    "Japanese": "シムシャイ",
+    "Type": "Person",
+    "id": 552,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚法撒人",
+    "Japanese": "ペルシャ人",
+    "Type": "People",
+    "id": 553,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚基卫人",
+    "Japanese": "エレクの人々",
+    "Type": "People",
+    "id": 554,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴比伦人",
+    "Japanese": "バビロン人",
+    "Type": "People",
+    "id": 555,
+    "ref": ""
+  },
+  {
+    "Chinese": "书珊迦人",
+    "Japanese": "スサの人々",
+    "Type": "People",
+    "id": 556,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚斯那巴",
+    "Japanese": "オスナパル",
+    "Type": "Person",
+    "id": 557,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈该",
+    "Japanese": "ハガイ",
+    "Type": "Person",
+    "id": 558,
+    "ref": ""
+  },
+  {
+    "Chinese": "达乃",
+    "Japanese": "タテナイ",
+    "Type": "Person",
+    "id": 559,
+    "ref": ""
+  },
+  {
+    "Chinese": "示他波斯乃",
+    "Japanese": "セタル・ボズナイ",
+    "Type": "Person",
+    "id": 560,
+    "ref": ""
+  },
+  {
+    "Chinese": "迦勒底人",
+    "Japanese": "カルデヤびと",
+    "Type": "People",
+    "id": 561,
+    "ref": ""
+  },
+  {
+    "Chinese": "设巴萨",
+    "Japanese": "セシバザル",
+    "Type": "Person",
+    "id": 562,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛代",
+    "Japanese": "メデヤ",
+    "Type": "Place",
+    "id": 563,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚马他",
+    "Japanese": "エクバタナ",
+    "Type": "Place",
+    "id": 564,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚达月",
+    "Japanese": "アダルの月",
+    "Type": "Time",
+    "id": 565,
+    "ref": ""
+  },
+  {
+    "Chinese": "以斯拉",
+    "Japanese": "エズラ",
+    "Type": "Person",
+    "id": 566,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚希突",
+    "Japanese": "アヒトブ",
+    "Type": "Person",
+    "id": 567,
+    "ref": ""
+  },
+  {
+    "Chinese": "米拉约",
+    "Japanese": "メラヨテ",
+    "Type": "Person",
+    "id": 568,
+    "ref": ""
+  },
+  {
+    "Chinese": "西拉希雅",
+    "Japanese": "ゼラヒヤ",
+    "Type": "Person",
+    "id": 569,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌西",
+    "Japanese": "ウジ",
+    "Type": "Person",
+    "id": 570,
+    "ref": ""
+  },
+  {
+    "Chinese": "布基",
+    "Japanese": "ブッキ",
+    "Type": "Person",
+    "id": 571,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚比书",
+    "Japanese": "アビシュア",
+    "Type": "Person",
+    "id": 572,
+    "ref": ""
+  },
+  {
+    "Chinese": "非尼哈",
+    "Japanese": "ピネハス",
+    "Type": "Person",
+    "id": 573,
+    "ref": ""
+  },
+  {
+    "Chinese": "以他玛",
+    "Japanese": "イタマル",
+    "Type": "Person",
+    "id": 574,
+    "ref": ""
+  },
+  {
+    "Chinese": "但以理",
+    "Japanese": "ダニエル",
+    "Type": "Person",
+    "id": 575,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈突",
+    "Japanese": "ハットシ",
+    "Type": "Person",
+    "id": 576,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴录",
+    "Japanese": "パロシ",
+    "Type": "Person",
+    "id": 577,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴哈摩押",
+    "Japanese": "パハテ・モアブ",
+    "Type": "Person",
+    "id": 578,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利约乃",
+    "Japanese": "エリヨエナイ",
+    "Type": "Person",
+    "id": 579,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅哈悉",
+    "Japanese": "ヤハジエル",
+    "Type": "Person",
+    "id": 580,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚丁",
+    "Japanese": "アデン",
+    "Type": "Person",
+    "id": 581,
+    "ref": ""
+  },
+  {
+    "Chinese": "以别",
+    "Japanese": "エベデ",
+    "Type": "Person",
+    "id": 582,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶筛亚",
+    "Japanese": "エサヤ",
+    "Type": "Person",
+    "id": 583,
+    "ref": ""
+  },
+  {
+    "Chinese": "米迦勒",
+    "Japanese": "ミカエル",
+    "Type": "Person",
+    "id": 584,
+    "ref": ""
+  },
+  {
+    "Chinese": "西巴第雅",
+    "Japanese": "ゼバデヤ",
+    "Type": "Person",
+    "id": 585,
+    "ref": ""
+  },
+  {
+    "Chinese": "约细斐",
+    "Japanese": "ヨシピア",
+    "Type": "Person",
+    "id": 586,
+    "ref": ""
+  },
+  {
+    "Chinese": "比拜",
+    "Japanese": "ベバイ",
+    "Type": "Person",
+    "id": 587,
+    "ref": ""
+  },
+  {
+    "Chinese": "押甲",
+    "Japanese": "アズガデ",
+    "Type": "Person",
+    "id": 588,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈加坦",
+    "Japanese": "ハッカタン",
+    "Type": "Person",
+    "id": 589,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚多尼干",
+    "Japanese": "アドニカム",
+    "Type": "Person",
+    "id": 590,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利法列",
+    "Japanese": "エリペレテ",
+    "Type": "Person",
+    "id": 591,
+    "ref": ""
+  },
+  {
+    "Chinese": "比革瓦伊",
+    "Japanese": "ビグワイ",
+    "Type": "Person",
+    "id": 592,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌太",
+    "Japanese": "ウタイ",
+    "Type": "Person",
+    "id": 593,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒布",
+    "Japanese": "ザックル",
+    "Type": "Person",
+    "id": 594,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚哈瓦",
+    "Japanese": "アハワ",
+    "Type": "Place",
+    "id": 595,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利以谢",
+    "Japanese": "エリエゼル",
+    "Type": "Person",
+    "id": 596,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅立",
+    "Japanese": "ヤリブ",
+    "Type": "Person",
+    "id": 597,
+    "ref": ""
+  },
+  {
+    "Chinese": "拿单",
+    "Japanese": "ナタン",
+    "Type": "Person",
+    "id": 598,
+    "ref": ""
+  },
+  {
+    "Chinese": "约雅立",
+    "Japanese": "ヨヤリブ",
+    "Type": "Person",
+    "id": 599,
+    "ref": ""
+  },
+  {
+    "Chinese": "迦西斐雅",
+    "Japanese": "カシピア",
+    "Type": "Place",
+    "id": 600,
+    "ref": ""
+  },
+  {
+    "Chinese": "抹利",
+    "Japanese": "マヘリ",
+    "Type": "Person",
+    "id": 601,
+    "ref": ""
+  },
+  {
+    "Chinese": "示利比",
+    "Japanese": "セレビヤ",
+    "Type": "Person",
+    "id": 602,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌利亚",
+    "Japanese": "ウリヤ",
+    "Type": "Person",
+    "id": 603,
+    "ref": ""
+  },
+  {
+    "Chinese": "米利末",
+    "Japanese": "メレモテ",
+    "Type": "Person",
+    "id": 604,
+    "ref": ""
+  },
+  {
+    "Chinese": "宾内",
+    "Japanese": "ビンヌイ",
+    "Type": "Person",
+    "id": 605,
+    "ref": ""
+  },
+  {
+    "Chinese": "挪亚底",
+    "Japanese": "ノアデヤ",
+    "Type": "Person",
+    "id": 606,
+    "ref": ""
+  },
+  {
+    "Chinese": "迦南人",
+    "Japanese": "カナンびと",
+    "Type": "People",
+    "id": 607,
+    "ref": ""
+  },
+  {
+    "Chinese": "摩押人",
+    "Japanese": "モアブびと",
+    "Type": "People",
+    "id": 608,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅哈谢",
+    "Japanese": "ヤハジア",
+    "Type": "Person",
+    "id": 609,
+    "ref": ""
+  },
+  {
+    "Chinese": "沙比太",
+    "Japanese": "シャベタイ",
+    "Type": "Person",
+    "id": 610,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利雅",
+    "Japanese": "エリヤ",
+    "Type": "Person",
+    "id": 611,
+    "ref": ""
+  },
+  {
+    "Chinese": "基拉雅",
+    "Japanese": "ケラヤ",
+    "Type": "Person",
+    "id": 612,
+    "ref": ""
+  },
+  {
+    "Chinese": "毗他希雅",
+    "Japanese": "ペタヒヤ",
+    "Type": "Person",
+    "id": 613,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利亚实",
+    "Japanese": "エリアシブ",
+    "Type": "Person",
+    "id": 614,
+    "ref": ""
+  },
+  {
+    "Chinese": "提联",
+    "Japanese": "テレム",
+    "Type": "Person",
+    "id": 615,
+    "ref": ""
+  },
+  {
+    "Chinese": "拉米",
+    "Japanese": "ラミヤ",
+    "Type": "Person",
+    "id": 616,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶西雅",
+    "Japanese": "エジア",
+    "Type": "Person",
+    "id": 617,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛基雅",
+    "Japanese": "マルキヤ",
+    "Type": "Person",
+    "id": 618,
+    "ref": ""
+  },
+  {
+    "Chinese": "米雅民",
+    "Japanese": "ミヤミン",
+    "Type": "Person",
+    "id": 619,
+    "ref": ""
+  },
+  {
+    "Chinese": "萨土",
+    "Japanese": "ザット",
+    "Type": "Person",
+    "id": 620,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚西撒",
+    "Japanese": "アジザ",
+    "Type": "Person",
+    "id": 621,
+    "ref": ""
+  },
+  {
+    "Chinese": "萨拜",
+    "Japanese": "ザバイ",
+    "Type": "Person",
+    "id": 622,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚勒",
+    "Japanese": "アテライ",
+    "Type": "Person",
+    "id": 623,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴尼",
+    "Japanese": "バニ",
+    "Type": "Person",
+    "id": 624,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛鹿",
+    "Japanese": "マルク",
+    "Type": "Person",
+    "id": 625,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅述",
+    "Japanese": "ヤシュブ",
+    "Type": "Person",
+    "id": 626,
+    "ref": ""
+  },
+  {
+    "Chinese": "示押",
+    "Japanese": "シヤル",
+    "Type": "Person",
+    "id": 627,
+    "ref": ""
+  },
+  {
+    "Chinese": "阿底拿",
+    "Japanese": "アデナ",
+    "Type": "Person",
+    "id": 628,
+    "ref": ""
+  },
+  {
+    "Chinese": "基拉",
+    "Japanese": "ケラル",
+    "Type": "Person",
+    "id": 629,
+    "ref": ""
+  },
+  {
+    "Chinese": "伊示雅",
+    "Japanese": "イシヤ",
+    "Type": "Person",
+    "id": 630,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈顺",
+    "Japanese": "ハシュム",
+    "Type": "Person",
+    "id": 631,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛特乃",
+    "Japanese": "マッテナイ",
+    "Type": "Person",
+    "id": 632,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛达他",
+    "Japanese": "マッタタ",
+    "Type": "Person",
+    "id": 633,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶利买",
+    "Japanese": "エレマイ",
+    "Type": "Person",
+    "id": 634,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛玳",
+    "Japanese": "マアダイ",
+    "Type": "Person",
+    "id": 635,
+    "ref": ""
+  },
+  {
+    "Chinese": "暗兰",
+    "Japanese": "アムラム",
+    "Type": "Person",
+    "id": 636,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌益",
+    "Japanese": "ウエル",
+    "Type": "Person",
+    "id": 637,
+    "ref": ""
+  },
+  {
+    "Chinese": "比底雅",
+    "Japanese": "ベデヤ",
+    "Type": "Person",
+    "id": 638,
+    "ref": ""
+  },
+  {
+    "Chinese": "基禄",
+    "Japanese": "ケルヒ",
+    "Type": "Person",
+    "id": 639,
+    "ref": ""
+  },
+  {
+    "Chinese": "瓦尼雅",
+    "Japanese": "ワニア",
+    "Type": "Person",
+    "id": 640,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅扫",
+    "Japanese": "ヤアス",
+    "Type": "Person",
+    "id": 641,
+    "ref": ""
+  },
+  {
+    "Chinese": "示利米雅",
+    "Japanese": "シレミヤ",
+    "Type": "Person",
+    "id": 642,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛拿底拜",
+    "Japanese": "マクナデバイ",
+    "Type": "Person",
+    "id": 643,
+    "ref": ""
+  },
+  {
+    "Chinese": "沙赛",
+    "Japanese": "シャシャイ",
+    "Type": "Person",
+    "id": 644,
+    "ref": ""
+  },
+  {
+    "Chinese": "沙赖",
+    "Japanese": "シャライ",
+    "Type": "Person",
+    "id": 645,
+    "ref": ""
+  },
+  {
+    "Chinese": "约瑟",
+    "Japanese": "ヨセフ",
+    "Type": "Person",
+    "id": 646,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛他提雅",
+    "Japanese": "マッタテヤ",
+    "Type": "Person",
+    "id": 647,
+    "ref": ""
+  },
+  {
+    "Chinese": "西比拿",
+    "Japanese": "ゼビナ",
+    "Type": "Person",
+    "id": 648,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅玳",
+    "Japanese": "ヤッダイ",
+    "Type": "Person",
+    "id": 649,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈迦利亚",
+    "Japanese": "ハカリヤ",
+    "Type": "Person",
+    "id": 650,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼希米",
+    "Japanese": "ネヘミヤ",
+    "Type": "Person",
+    "id": 651,
+    "ref": ""
+  },
+  {
+    "Chinese": "基斯流月",
+    "Japanese": "キスレウの月",
+    "Type": "Time",
+    "id": 652,
+    "ref": ""
+  },
+  {
+    "Chinese": "书珊",
+    "Japanese": "スサ",
+    "Type": "Place",
+    "id": 653,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼散月",
+    "Japanese": "ニサンの月",
+    "Type": "Time",
+    "id": 654,
+    "ref": ""
+  },
+  {
+    "Chinese": "和伦人",
+    "Japanese": "ホロニびと",
+    "Type": "People",
+    "id": 655,
+    "ref": ""
+  },
+  {
+    "Chinese": "参巴拉",
+    "Japanese": "サンバラテ",
+    "Type": "Person",
+    "id": 656,
+    "ref": ""
+  },
+  {
+    "Chinese": "基善",
+    "Japanese": "ガシム",
+    "Type": "Person",
+    "id": 657,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈西拿",
+    "Japanese": "ハッセナア",
+    "Type": "Person",
+    "id": 658,
+    "ref": ""
+  },
+  {
+    "Chinese": "米示萨别",
+    "Japanese": "メシザベル",
+    "Type": "Person",
+    "id": 659,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴拿",
+    "Japanese": "バアナ",
+    "Type": "Person",
+    "id": 660,
+    "ref": ""
+  },
+  {
+    "Chinese": "比所玳",
+    "Japanese": "ベソデヤ",
+    "Type": "Person",
+    "id": 661,
+    "ref": ""
+  },
+  {
+    "Chinese": "米拉提",
+    "Japanese": "メラテヤ",
+    "Type": "Person",
+    "id": 662,
+    "ref": ""
+  },
+  {
+    "Chinese": "米伦人",
+    "Japanese": "メロノテ",
+    "Type": "People",
+    "id": 663,
+    "ref": ""
+  },
+  {
+    "Chinese": "雅顿",
+    "Japanese": "ヤドン",
+    "Type": "Person",
+    "id": 664,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈海雅",
+    "Japanese": "ハルハヤ",
+    "Type": "Person",
+    "id": 665,
+    "ref": ""
+  },
+  {
+    "Chinese": "利法雅",
+    "Japanese": "レパヤ",
+    "Type": "Person",
+    "id": 666,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈路抹",
+    "Japanese": "ハルマフ",
+    "Type": "Person",
+    "id": 667,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈沙尼",
+    "Japanese": "ハシャブニヤ",
+    "Type": "Person",
+    "id": 668,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈述",
+    "Japanese": "ハシュブ",
+    "Type": "Person",
+    "id": 669,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈罗黑",
+    "Japanese": "ハロヘシ",
+    "Type": "Person",
+    "id": 670,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒挪亚",
+    "Japanese": "ザノア",
+    "Type": "Place",
+    "id": 671,
+    "ref": ""
+  },
+  {
+    "Chinese": "伯哈基琳",
+    "Japanese": "ベテ・ハケレム",
+    "Type": "Place",
+    "id": 672,
+    "ref": ""
+  },
+  {
+    "Chinese": "利甲",
+    "Japanese": "レカブ",
+    "Type": "Person",
+    "id": 673,
+    "ref": ""
+  },
+  {
+    "Chinese": "各荷西",
+    "Japanese": "コロホゼ",
+    "Type": "Person",
+    "id": 674,
+    "ref": ""
+  },
+  {
+    "Chinese": "沙仑",
+    "Japanese": "シャルン",
+    "Type": "Person",
+    "id": 675,
+    "ref": ""
+  },
+  {
+    "Chinese": "西罗亚池",
+    "Japanese": "シラの池",
+    "Type": "Place",
+    "id": 676,
+    "ref": ""
+  },
+  {
+    "Chinese": "押卜",
+    "Japanese": "アズブク",
+    "Type": "Person",
+    "id": 677,
+    "ref": ""
+  },
+  {
+    "Chinese": "基伊拉",
+    "Japanese": "ケイラ",
+    "Type": "Place",
+    "id": 678,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴瓦伊",
+    "Japanese": "バワイ",
+    "Type": "Person",
+    "id": 679,
+    "ref": ""
+  },
+  {
+    "Chinese": "以谢",
+    "Japanese": "エゼル",
+    "Type": "Person",
+    "id": 680,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚难尼",
+    "Japanese": "アナニヤ",
+    "Type": "Person",
+    "id": 681,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌赛",
+    "Japanese": "ウザイ",
+    "Type": "Person",
+    "id": 682,
+    "ref": ""
+  },
+  {
+    "Chinese": "萨拉",
+    "Japanese": "ザラフ",
+    "Type": "Person",
+    "id": 683,
+    "ref": ""
+  },
+  {
+    "Chinese": "米希大别",
+    "Japanese": "メヘタベル",
+    "Type": "Person",
+    "id": 684,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚拉",
+    "Japanese": "アラ",
+    "Type": "Person",
+    "id": 685,
+    "ref": ""
+  },
+  {
+    "Chinese": "示巴尼",
+    "Japanese": "シバニヤ",
+    "Type": "Person",
+    "id": 686,
+    "ref": ""
+  },
+  {
+    "Chinese": "近顿",
+    "Japanese": "ギンネトン",
+    "Type": "Person",
+    "id": 687,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚比雅",
+    "Japanese": "アビヤ",
+    "Type": "Person",
+    "id": 688,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛西亚",
+    "Japanese": "マアジヤ",
+    "Type": "Person",
+    "id": 689,
+    "ref": ""
+  },
+  {
+    "Chinese": "璧该",
+    "Japanese": "ビルガイ",
+    "Type": "Person",
+    "id": 690,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚散尼",
+    "Japanese": "アザニヤ",
+    "Type": "Person",
+    "id": 691,
+    "ref": ""
+  },
+  {
+    "Chinese": "荷第雅",
+    "Japanese": "ホデヤ",
+    "Type": "Person",
+    "id": 692,
+    "ref": ""
+  },
+  {
+    "Chinese": "基利他",
+    "Japanese": "ケリタ",
+    "Type": "Person",
+    "id": 693,
+    "ref": ""
+  },
+  {
+    "Chinese": "毗莱雅",
+    "Japanese": "ペラヤ",
+    "Type": "Person",
+    "id": 694,
+    "ref": ""
+  },
+  {
+    "Chinese": "米迦",
+    "Japanese": "ミカ",
+    "Type": "Person",
+    "id": 695,
+    "ref": ""
+  },
+  {
+    "Chinese": "利合",
+    "Japanese": "レホブ",
+    "Type": "Person",
+    "id": 696,
+    "ref": ""
+  },
+  {
+    "Chinese": "比尼努",
+    "Japanese": "ベニヌ",
+    "Type": "Person",
+    "id": 697,
+    "ref": ""
+  },
+  {
+    "Chinese": "布尼",
+    "Japanese": "ブンニ",
+    "Type": "Person",
+    "id": 698,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚多尼雅",
+    "Japanese": "アドニヤ",
+    "Type": "Person",
+    "id": 699,
+    "ref": ""
+  },
+  {
+    "Chinese": "押朔",
+    "Japanese": "アズル",
+    "Type": "Person",
+    "id": 700,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈拉",
+    "Japanese": "ハリフ",
+    "Type": "Person",
+    "id": 701,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼拜",
+    "Japanese": "ノバイ",
+    "Type": "Person",
+    "id": 702,
+    "ref": ""
+  },
+  {
+    "Chinese": "抹比押",
+    "Japanese": "マグピアシ",
+    "Type": "Person",
+    "id": 703,
+    "ref": ""
+  },
+  {
+    "Chinese": "希悉",
+    "Japanese": "ヘジル",
+    "Type": "Person",
+    "id": 704,
+    "ref": ""
+  },
+  {
+    "Chinese": "押杜亚",
+    "Japanese": "ヤドア",
+    "Type": "Person",
+    "id": 705,
+    "ref": ""
+  },
+  {
+    "Chinese": "毗拉提",
+    "Japanese": "ペラテヤ",
+    "Type": "Person",
+    "id": 706,
+    "ref": ""
+  },
+  {
+    "Chinese": "何细亚",
+    "Japanese": "ホセア",
+    "Type": "Person",
+    "id": 707,
+    "ref": ""
+  },
+  {
+    "Chinese": "毗利哈",
+    "Japanese": "ピルハ",
+    "Type": "Person",
+    "id": 708,
+    "ref": ""
+  },
+  {
+    "Chinese": "朔百",
+    "Japanese": "ショベク",
+    "Type": "Person",
+    "id": 709,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈沙拿",
+    "Japanese": "ハシャブナ",
+    "Type": "Person",
+    "id": 710,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚难",
+    "Japanese": "アナン",
+    "Type": "Person",
+    "id": 711,
+    "ref": ""
+  },
+  {
+    "Chinese": "法勒斯",
+    "Japanese": "ペレヅ",
+    "Type": "Person",
+    "id": 712,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚他雅",
+    "Japanese": "アタヤ",
+    "Type": "Person",
+    "id": 713,
+    "ref": ""
+  },
+  {
+    "Chinese": "示法提雅",
+    "Japanese": "シパテヤ",
+    "Type": "Person",
+    "id": 714,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛勒列",
+    "Japanese": "マハラレル",
+    "Type": "Person",
+    "id": 715,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈赛雅",
+    "Japanese": "ハザヤ",
+    "Type": "Person",
+    "id": 716,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒路",
+    "Japanese": "サル",
+    "Type": "Person",
+    "id": 717,
+    "ref": ""
+  },
+  {
+    "Chinese": "约叶",
+    "Japanese": "ヨエデ",
+    "Type": "Person",
+    "id": 718,
+    "ref": ""
+  },
+  {
+    "Chinese": "哥赖雅",
+    "Japanese": "コラヤ",
+    "Type": "Person",
+    "id": 719,
+    "ref": ""
+  },
+  {
+    "Chinese": "以铁",
+    "Japanese": "イテエル",
+    "Type": "Person",
+    "id": 720,
+    "ref": ""
+  },
+  {
+    "Chinese": "迦拜",
+    "Japanese": "ガバイ",
+    "Type": "Person",
+    "id": 721,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒来",
+    "Japanese": "サライ",
+    "Type": "Person",
+    "id": 722,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈西努亚",
+    "Japanese": "ハッセヌア",
+    "Type": "Person",
+    "id": 723,
+    "ref": ""
+  },
+  {
+    "Chinese": "犹大",
+    "Japanese": "ユダ",
+    "Type": "Person",
+    "id": 724,
+    "ref": ""
+  },
+  {
+    "Chinese": "毗拉利",
+    "Japanese": "ペラリヤ",
+    "Type": "Person",
+    "id": 725,
+    "ref": ""
+  },
+  {
+    "Chinese": "暗洗",
+    "Japanese": "アムジ",
+    "Type": "Person",
+    "id": 726,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚萨列",
+    "Japanese": "アザリエル",
+    "Type": "Person",
+    "id": 727,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚玛帅",
+    "Japanese": "アマシサイ",
+    "Type": "Person",
+    "id": 728,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚哈赛",
+    "Japanese": "アハザイ",
+    "Type": "Person",
+    "id": 729,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈基多琳",
+    "Japanese": "ハッゲドリム",
+    "Type": "Person",
+    "id": 730,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒巴第业",
+    "Japanese": "ザブデエル",
+    "Type": "Person",
+    "id": 731,
+    "ref": ""
+  },
+  {
+    "Chinese": "撒底",
+    "Japanese": "ザブデ",
+    "Type": "Person",
+    "id": 732,
+    "ref": ""
+  },
+  {
+    "Chinese": "八布迦",
+    "Japanese": "バクブキヤ",
+    "Type": "Person",
+    "id": 733,
+    "ref": ""
+  },
+  {
+    "Chinese": "沙母亚",
+    "Japanese": "シャンマ",
+    "Type": "Person",
+    "id": 734,
+    "ref": ""
+  },
+  {
+    "Chinese": "押大",
+    "Japanese": "アブダ",
+    "Type": "Person",
+    "id": 735,
+    "ref": ""
+  },
+  {
+    "Chinese": "加拉",
+    "Japanese": "ガラル",
+    "Type": "Person",
+    "id": 736,
+    "ref": ""
+  },
+  {
+    "Chinese": "基斯帕",
+    "Japanese": "ギシパ",
+    "Type": "Person",
+    "id": 737,
+    "ref": ""
+  },
+  {
+    "Chinese": "基列亚巴",
+    "Japanese": "キリアテ・アルバ",
+    "Type": "Place",
+    "id": 738,
+    "ref": ""
+  },
+  {
+    "Chinese": "底本",
+    "Japanese": "デボン",
+    "Type": "Place",
+    "id": 739,
+    "ref": ""
+  },
+  {
+    "Chinese": "叶甲薛",
+    "Japanese": "エカブジエル",
+    "Type": "Place",
+    "id": 740,
+    "ref": ""
+  },
+  {
+    "Chinese": "摩拉大",
+    "Japanese": "モラダ",
+    "Type": "Place",
+    "id": 741,
+    "ref": ""
+  },
+  {
+    "Chinese": "伯帕列",
+    "Japanese": "ベテペレテ",
+    "Type": "Place",
+    "id": 742,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈萨书亚",
+    "Japanese": "ハザル・シュアル",
+    "Type": "Place",
+    "id": 743,
+    "ref": ""
+  },
+  {
+    "Chinese": "米哥拿",
+    "Japanese": "メコナ",
+    "Type": "Place",
+    "id": 744,
+    "ref": ""
+  },
+  {
+    "Chinese": "音临门",
+    "Japanese": "エンリンモン",
+    "Type": "Place",
+    "id": 745,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶末",
+    "Japanese": "ヤルムテ",
+    "Type": "Place",
+    "id": 746,
+    "ref": ""
+  },
+  {
+    "Chinese": "欣嫩谷",
+    "Japanese": "ヒンノムの谷",
+    "Type": "Place",
+    "id": 747,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚雅",
+    "Japanese": "アヤ",
+    "Type": "Place",
+    "id": 748,
+    "ref": ""
+  },
+  {
+    "Chinese": "挪伯",
+    "Japanese": "ノブ",
+    "Type": "Place",
+    "id": 749,
+    "ref": ""
+  },
+  {
+    "Chinese": "夏琐",
+    "Japanese": "ハゾル",
+    "Type": "Place",
+    "id": 750,
+    "ref": ""
+  },
+  {
+    "Chinese": "基他音",
+    "Japanese": "ギッタイム",
+    "Type": "Place",
+    "id": 751,
+    "ref": ""
+  },
+  {
+    "Chinese": "洗编",
+    "Japanese": "ゼボイム",
+    "Type": "Place",
+    "id": 752,
+    "ref": ""
+  },
+  {
+    "Chinese": "尼八拉",
+    "Japanese": "ネバラテ",
+    "Type": "Place",
+    "id": 753,
+    "ref": ""
+  },
+  {
+    "Chinese": "匠人之谷",
+    "Japanese": "工人の谷",
+    "Type": "Place",
+    "id": 754,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛底雅",
+    "Japanese": "マアデヤ",
+    "Type": "Person",
+    "id": 755,
+    "ref": ""
+  },
+  {
+    "Chinese": "璧迦",
+    "Japanese": "ビルガ",
+    "Type": "Person",
+    "id": 756,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚木",
+    "Japanese": "アモク",
+    "Type": "Person",
+    "id": 757,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌尼",
+    "Japanese": "ウンノ",
+    "Type": "Person",
+    "id": 758,
+    "ref": ""
+  },
+  {
+    "Chinese": "约雅金",
+    "Japanese": "ヨアキム",
+    "Type": "Person",
+    "id": 759,
+    "ref": ""
+  },
+  {
+    "Chinese": "米拉雅",
+    "Japanese": "メラヤ",
+    "Type": "Person",
+    "id": 760,
+    "ref": ""
+  },
+  {
+    "Chinese": "米利古",
+    "Japanese": "マルキ",
+    "Type": "Person",
+    "id": 761,
+    "ref": ""
+  },
+  {
+    "Chinese": "希勒恺",
+    "Japanese": "ヘルカイ",
+    "Type": "Person",
+    "id": 762,
+    "ref": ""
+  },
+  {
+    "Chinese": "摩亚底",
+    "Japanese": "モアデヤ",
+    "Type": "Person",
+    "id": 763,
+    "ref": ""
+  },
+  {
+    "Chinese": "毗勒太",
+    "Japanese": "ピルタイ",
+    "Type": "Person",
+    "id": 764,
+    "ref": ""
+  },
+  {
+    "Chinese": "加莱",
+    "Japanese": "カライ",
+    "Type": "Person",
+    "id": 765,
+    "ref": ""
+  },
+  {
+    "Chinese": "希伯",
+    "Japanese": "エベル",
+    "Type": "Person",
+    "id": 766,
+    "ref": ""
+  },
+  {
+    "Chinese": "伯吉甲",
+    "Japanese": "ベテギルガル",
+    "Type": "Place",
+    "id": 767,
+    "ref": ""
+  },
+  {
+    "Chinese": "粪厂门",
+    "Japanese": "糞の門",
+    "Type": "Place",
+    "id": 768,
+    "ref": ""
+  },
+  {
+    "Chinese": "何沙雅",
+    "Japanese": "ホシャヤ",
+    "Type": "Person",
+    "id": 769,
+    "ref": ""
+  },
+  {
+    "Chinese": "米拉莱",
+    "Japanese": "ミラライ",
+    "Type": "Person",
+    "id": 770,
+    "ref": ""
+  },
+  {
+    "Chinese": "基拉莱",
+    "Japanese": "ギラライ",
+    "Type": "Person",
+    "id": 771,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛艾",
+    "Japanese": "マアイ",
+    "Type": "Person",
+    "id": 772,
+    "ref": ""
+  },
+  {
+    "Chinese": "泉门",
+    "Japanese": "泉の門",
+    "Type": "Place",
+    "id": 773,
+    "ref": ""
+  },
+  {
+    "Chinese": "大卫城",
+    "Japanese": "ダビデの町",
+    "Type": "Place",
+    "id": 774,
+    "ref": ""
+  },
+  {
+    "Chinese": "水门",
+    "Japanese": "水の門",
+    "Type": "Place",
+    "id": 775,
+    "ref": ""
+  },
+  {
+    "Chinese": "炉楼",
+    "Japanese": "炉の望楼",
+    "Type": "Place",
+    "id": 776,
+    "ref": ""
+  },
+  {
+    "Chinese": "宽墙",
+    "Japanese": "広い所",
+    "Type": "Place",
+    "id": 777,
+    "ref": ""
+  },
+  {
+    "Chinese": "以法莲门",
+    "Japanese": "エフライムの門",
+    "Type": "Place",
+    "id": 778,
+    "ref": ""
+  },
+  {
+    "Chinese": "古门",
+    "Japanese": "古い門",
+    "Type": "Place",
+    "id": 779,
+    "ref": ""
+  },
+  {
+    "Chinese": "鱼门",
+    "Japanese": "魚の門",
+    "Type": "Place",
+    "id": 780,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈楠业楼",
+    "Japanese": "ハナネルの望楼",
+    "Type": "Place",
+    "id": 781,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈米亚楼",
+    "Japanese": "ハンメアの望楼",
+    "Type": "Place",
+    "id": 782,
+    "ref": ""
+  },
+  {
+    "Chinese": "羊门",
+    "Japanese": "羊の門",
+    "Type": "Place",
+    "id": 783,
+    "ref": ""
+  },
+  {
+    "Chinese": "护卫门",
+    "Japanese": "近衛の門",
+    "Type": "Place",
+    "id": 784,
+    "ref": ""
+  },
+  {
+    "Chinese": "伊斯拉希雅",
+    "Japanese": "エズラヒヤ",
+    "Type": "Person",
+    "id": 785,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚扪人",
+    "Japanese": "アンモンびと",
+    "Type": "People",
+    "id": 786,
+    "ref": ""
+  },
+  {
+    "Chinese": "印度",
+    "Japanese": "インド",
+    "Type": "Place",
+    "id": 787,
+    "ref": ""
+  },
+  {
+    "Chinese": "波斯",
+    "Japanese": "ペルシャ",
+    "Type": "Place",
+    "id": 788,
+    "ref": ""
+  },
+  {
+    "Chinese": "瓦实提",
+    "Japanese": "ワシテ",
+    "Type": "Person",
+    "id": 789,
+    "ref": ""
+  },
+  {
+    "Chinese": "米户幔",
+    "Japanese": "メホマン",
+    "Type": "Person",
+    "id": 790,
+    "ref": ""
+  },
+  {
+    "Chinese": "比斯他",
+    "Japanese": "ビズタ",
+    "Type": "Person",
+    "id": 791,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈波拿",
+    "Japanese": "ハルボナ",
+    "Type": "Person",
+    "id": 792,
+    "ref": ""
+  },
+  {
+    "Chinese": "比革他",
+    "Japanese": "ビグタ",
+    "Type": "Person",
+    "id": 793,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚拔他",
+    "Japanese": "アバグタ",
+    "Type": "Person",
+    "id": 794,
+    "ref": ""
+  },
+  {
+    "Chinese": "西达",
+    "Japanese": "ゼタル",
+    "Type": "Person",
+    "id": 795,
+    "ref": ""
+  },
+  {
+    "Chinese": "甲迦",
+    "Japanese": "カルカス",
+    "Type": "Person",
+    "id": 796,
+    "ref": ""
+  },
+  {
+    "Chinese": "甲示拿",
+    "Japanese": "カルシナ",
+    "Type": "Person",
+    "id": 797,
+    "ref": ""
+  },
+  {
+    "Chinese": "示达",
+    "Japanese": "セタル",
+    "Type": "Person",
+    "id": 798,
+    "ref": ""
+  },
+  {
+    "Chinese": "押玛他",
+    "Japanese": "アデマタ",
+    "Type": "Person",
+    "id": 799,
+    "ref": ""
+  },
+  {
+    "Chinese": "米力",
+    "Japanese": "メレス",
+    "Type": "Person",
+    "id": 800,
+    "ref": ""
+  },
+  {
+    "Chinese": "玛西拿",
+    "Japanese": "マルセナ",
+    "Type": "Person",
+    "id": 801,
+    "ref": ""
+  },
+  {
+    "Chinese": "米母干",
+    "Japanese": "メムカン",
+    "Type": "Person",
+    "id": 802,
+    "ref": ""
+  },
+  {
+    "Chinese": "希该",
+    "Japanese": "ヘガイ",
+    "Type": "Person",
+    "id": 803,
+    "ref": ""
+  },
+  {
+    "Chinese": "末底改",
+    "Japanese": "モルデカイ",
+    "Type": "Person",
+    "id": 804,
+    "ref": ""
+  },
+  {
+    "Chinese": "睚珥",
+    "Japanese": "ヤイル",
+    "Type": "Person",
+    "id": 805,
+    "ref": ""
+  },
+  {
+    "Chinese": "耶哥尼雅",
+    "Japanese": "エコニヤ",
+    "Type": "Person",
+    "id": 806,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈大沙",
+    "Japanese": "ハダッサ",
+    "Type": "Person",
+    "id": 807,
+    "ref": ""
+  },
+  {
+    "Chinese": "以斯帖",
+    "Japanese": "エステル",
+    "Type": "Person",
+    "id": 808,
+    "ref": ""
+  },
+  {
+    "Chinese": "沙甲",
+    "Japanese": "シャシガズ",
+    "Type": "Person",
+    "id": 809,
+    "ref": ""
+  },
+  {
+    "Chinese": "提别月",
+    "Japanese": "テベテの月",
+    "Type": "Time",
+    "id": 810,
+    "ref": ""
+  },
+  {
+    "Chinese": "辟探",
+    "Japanese": "ビグタン",
+    "Type": "Person",
+    "id": 811,
+    "ref": ""
+  },
+  {
+    "Chinese": "提列",
+    "Japanese": "テレシ",
+    "Type": "Person",
+    "id": 812,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚甲族",
+    "Japanese": "アガグびと",
+    "Type": "Group",
+    "id": 813,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈米大他",
+    "Japanese": "ハンメダタ",
+    "Type": "Person",
+    "id": 814,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈曼",
+    "Japanese": "ハマン",
+    "Type": "Person",
+    "id": 815,
+    "ref": ""
+  },
+  {
+    "Chinese": "普珥",
+    "Japanese": "プル",
+    "Type": "Thing",
+    "id": 816,
+    "ref": ""
+  },
+  {
+    "Chinese": "哈他革",
+    "Japanese": "ハタク",
+    "Type": "Person",
+    "id": 817,
+    "ref": ""
+  },
+  {
+    "Chinese": "细利斯",
+    "Japanese": "ゼレシ",
+    "Type": "Person",
+    "id": 818,
+    "ref": ""
+  },
+  {
+    "Chinese": "西弯月",
+    "Japanese": "シワンの月",
+    "Type": "Time",
+    "id": 819,
+    "ref": ""
+  },
+  {
+    "Chinese": "巴珊大他",
+    "Japanese": "パルシャンダタ",
+    "Type": "Person",
+    "id": 820,
+    "ref": ""
+  },
+  {
+    "Chinese": "达分",
+    "Japanese": "ダルポン",
+    "Type": "Person",
+    "id": 821,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚斯帕他",
+    "Japanese": "アスパタ",
+    "Type": "Person",
+    "id": 822,
+    "ref": ""
+  },
+  {
+    "Chinese": "破拉他",
+    "Japanese": "ポラタ",
+    "Type": "Person",
+    "id": 823,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚大利雅",
+    "Japanese": "アダリヤ",
+    "Type": "Person",
+    "id": 824,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚利大他",
+    "Japanese": "アリダタ",
+    "Type": "Person",
+    "id": 825,
+    "ref": ""
+  },
+  {
+    "Chinese": "帕玛斯他",
+    "Japanese": "パルマシタ",
+    "Type": "Person",
+    "id": 826,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚利赛",
+    "Japanese": "アリサイ",
+    "Type": "Person",
+    "id": 827,
+    "ref": ""
+  },
+  {
+    "Chinese": "亚利代",
+    "Japanese": "アリダイ",
+    "Type": "Person",
+    "id": 828,
+    "ref": ""
+  },
+  {
+    "Chinese": "瓦耶撒他",
+    "Japanese": "ワエザタ",
+    "Type": "Person",
+    "id": 829,
+    "ref": ""
+  },
+  {
+    "Chinese": "普珥日",
+    "Japanese": "プリムの日",
+    "Type": "Thing",
+    "id": 830,
+    "ref": ""
+  },
+  {
+    "Chinese": "乌斯",
+    "Japanese": "ウヅ",
+    "Type": "Place",
+    "id": 831,
+    "ref": ""
+  },
+  {
+    "Chinese": "约伯",
+    "Japanese": "ヨブ",
+    "Type": "Person",
+    "id": 832,
+    "ref": ""
+  },
+  {
+    "Chinese": "示巴人",
+    "Japanese": "シバびと",
+    "Type": "People",
+    "id": 833,
+    "ref": ""
+  },
+  {
+    "Chinese": "提幔人",
+    "Japanese": "テマンびと",
+    "Type": "People",
+    "id": 834,
+    "ref": ""
+  },
+  {
+    "Chinese": "以利法",
+    "Japanese": "エリパズ",
+    "Type": "Person",
+    "id": 835,
+    "ref": ""
+  },
+  {
+    "Chinese": "书亚人",
+    "Japanese": "シュヒびと",
+    "Type": "People",
+    "id": 836,
+    "ref": ""
+  },
+  {
+    "Chinese": "比勒达",
+    "Japanese": "ビルダデ",
+    "Type": "Person",
+    "id": 837,
+    "ref": ""
+  },
+  {
+    "Chinese": "拿玛人",
+    "Japanese": "ナアマびと",
+    "Type": "People",
+    "id": 838,
+    "ref": ""
+  },
+  {
+    "Chinese": "琐法",
+    "Japanese": "ゾパル",
+    "Type": "Person",
+    "id": 839,
+    "ref": ""
+  },
+  {
+    "ja": "レバノン",
+    "type": "Place",
+    "id": 840,
+    "ch": "黎巴嫩",
+    "ref": ""
+  },
+  {
+    "ja": "紅海",
+    "type": "Place",
+    "id": 841,
+    "ch": "红海",
+    "ref": ""
+  },
+  {
+    "ja": "ダタン",
+    "type": "Person",
+    "id": 842,
+    "ch": "大坍",
+    "ref": ""
+  },
+  {
+    "ja": "アビラム",
+    "type": "Person",
+    "id": 843,
+    "ch": "亚比兰",
+    "ref": ""
+  },
+  {
+    "ja": "ホレブ",
+    "type": "Place",
+    "id": 844,
+    "ch": "何烈山",
+    "ref": ""
+  },
+  {
+    "ja": "ペオルのバアル",
+    "type": "Place",
+    "id": 845,
+    "ch": "巴力毗珥",
+    "ref": ""
+  },
+  {
+    "ja": "ピネハス",
+    "type": "Person",
+    "id": 846,
+    "ch": "非尼哈",
+    "ref": ""
+  },
+  {
+    "ja": "メリバ",
+    "type": "Place",
+    "id": 847,
+    "ch": "米利巴",
+    "ref": ""
+  },
+  {
+    "ja": "ギレアデ",
+    "type": "Place",
+    "id": 848,
+    "ch": "基列",
+    "ref": ""
+  },
+  {
+    "ja": "マナセ",
+    "type": "Person/Group",
+    "id": 849,
+    "ch": "玛拿西",
+    "ref": ""
+  },
+  {
+    "ja": "エフライム",
+    "type": "Person/Group",
+    "id": 850,
+    "ch": "以法莲",
+    "ref": ""
+  },
+  {
+    "ja": "モアブ",
+    "type": "Place/Group",
+    "id": 851,
+    "ch": "摩押",
+    "ref": ""
+  },
+  {
+    "ja": "エドム",
+    "type": "Place/Group",
+    "id": 852,
+    "ch": "以东",
+    "ref": ""
+  },
+  {
+    "ja": "ペリシテ",
+    "type": "Place/Group",
+    "id": 853,
+    "ch": "非利士",
+    "ref": ""
+  },
+  {
+    "ja": "ヨルダン",
+    "type": "Place",
+    "id": 854,
+    "ch": "约旦",
+    "ref": ""
+  },
+  {
+    "ja": "エルサレム",
+    "type": "Place",
+    "id": 855,
+    "ch": "耶路撒冷",
+    "ref": ""
+  },
+  {
+    "ja": "メセク",
+    "type": "Place/Group",
+    "id": 856,
+    "ch": "米设",
+    "ref": ""
+  },
+  {
+    "ja": "ケダル",
+    "type": "Place/Group",
+    "id": 857,
+    "ch": "基达",
+    "ref": ""
+  },
+  {
+    "ja": "ダビデ",
+    "type": "Person",
+    "id": 858,
+    "ch": "大卫",
+    "ref": ""
+  },
+  {
+    "ja": "エフラタ",
+    "type": "Place",
+    "id": 859,
+    "ch": "以法他",
+    "ref": ""
+  },
+  {
+    "ja": "ヤアル",
+    "type": "Place",
+    "id": 860,
+    "ch": "基列耶琳",
+    "ref": ""
+  },
+  {
+    "ja": "ヘルモン",
+    "type": "Place",
+    "id": 861,
+    "ch": "黑门",
+    "ref": ""
+  },
+  {
+    "ja": "アモリ",
+    "type": "Group",
+    "id": 862,
+    "ch": "亚摩利",
+    "ref": ""
+  },
+  {
+    "ja": "シホン",
+    "type": "Person",
+    "id": 863,
+    "ch": "西宏",
+    "ref": ""
+  },
+  {
+    "ja": "バシャン",
+    "type": "Place",
+    "id": 864,
+    "ch": "巴珊",
+    "ref": ""
+  },
+  {
+    "ja": "オグ",
+    "type": "Person",
+    "id": 865,
+    "ch": "噩",
+    "ref": ""
+  },
+  {
+    "ja": "バビロン",
+    "type": "Place",
+    "id": 866,
+    "ch": "巴比伦",
+    "ref": ""
+  },
+  {
+    "ja": "やなぎ",
+    "type": "Plant",
+    "id": 867,
+    "ch": "柳树",
+    "ref": ""
+  },
+  {
+    "ja": "ソロモン",
+    "type": "Person",
+    "id": 868,
+    "ch": "所罗门",
+    "ref": ""
+  },
+  {
+    "ja": "ヒゼキヤ",
+    "type": "Person",
+    "id": 869,
+    "ch": "希西家",
+    "ref": ""
+  },
+  {
+    "ja": "アグル",
+    "type": "Person",
+    "id": 870,
+    "ch": "亚古珥",
+    "ref": ""
+  },
+  {
+    "ja": "イテエル",
+    "type": "Person",
+    "id": 871,
+    "ch": "以铁",
+    "ref": ""
+  },
+  {
+    "ja": "乌甲",
+    "type": "Person",
+    "id": 872,
+    "ch": "乌甲",
+    "ref": ""
+  },
+  {
+    "ja": "レムエル",
+    "type": "Person",
+    "id": 873,
+    "ch": "利慕伊勒",
+    "ref": ""
+  },
+  {
+    "ja": "ヤケ",
+    "type": "Person",
+    "id": 874,
+    "ch": "雅基",
+    "ref": ""
+  },
+  {
+    "ja": "シャロン",
+    "type": "Place",
+    "id": 875,
+    "ch": "沙仑",
+    "ref": ""
+  },
+  {
+    "ja": "比特山",
+    "type": "Place",
+    "id": 876,
+    "ch": "比特山",
+    "ref": ""
+  },
+  {
+    "ja": "アマナ",
+    "type": "Place",
+    "id": 877,
+    "ch": "亚玛拿",
+    "ref": ""
+  },
+  {
+    "ja": "セニル",
+    "type": "Place",
+    "id": 878,
+    "ch": "示尼珥",
+    "ref": ""
+  },
+  {
+    "ja": "テルザ",
+    "type": "Place",
+    "id": 879,
+    "ch": "得撒",
+    "ref": ""
+  },
+  {
+    "ja": "シュラム",
+    "type": "Person",
+    "id": 880,
+    "ch": "书拉密",
+    "ref": ""
+  },
+  {
+    "ja": "マハナイム",
+    "type": "Place",
+    "id": 881,
+    "ch": "玛哈念",
+    "ref": ""
+  },
+  {
+    "ja": "ヘシボン",
+    "type": "Place",
+    "id": 882,
+    "ch": "希实本",
+    "ref": ""
+  },
+  {
+    "ja": "バテラビム",
+    "type": "Place",
+    "id": 883,
+    "ch": "巴特拉并",
+    "ref": ""
+  },
+  {
+    "ja": "ダマスコ",
+    "type": "Place",
+    "id": 884,
+    "ch": "大马士革",
+    "ref": ""
+  },
+  {
+    "ja": "カルメル",
+    "type": "Place",
+    "id": 885,
+    "ch": "迦密",
+    "ref": ""
+  },
+  {
+    "ja": "バアルハモン",
+    "type": "Place",
+    "id": 886,
+    "ch": "巴力哈们",
+    "ref": ""
+  },
+  {
+    "ja": "ウジヤ",
+    "type": "Person",
+    "id": 887,
+    "ch": "乌西雅",
+    "ref": ""
+  },
+  {
+    "ja": "ヨタム",
+    "type": "Person",
+    "id": 888,
+    "ch": "约坦",
+    "ref": ""
+  },
+  {
+    "ja": "アハズ",
+    "type": "Person",
+    "id": 889,
+    "ch": "亚哈斯",
+    "ref": ""
+  },
+  {
+    "ja": "アモツ",
+    "type": "Person",
+    "id": 890,
+    "ch": "亚摩斯",
+    "ref": ""
+  },
+  {
+    "ja": "イザヤ",
+    "type": "Person",
+    "id": 891,
+    "ch": "以赛亚",
+    "ref": ""
+  },
+  {
+    "ja": "ソドム",
+    "type": "Place",
+    "id": 892,
+    "ch": "所多玛",
+    "ref": ""
+  },
+  {
+    "ja": "ゴモラ",
+    "type": "Place",
+    "id": 893,
+    "ch": "蛾摩拉",
+    "ref": ""
+  },
+  {
+    "ja": "タルシシ",
+    "type": "Place",
+    "id": 894,
+    "ch": "他施",
+    "ref": ""
+  },
+  {
+    "ja": "レヂン",
+    "type": "Person",
+    "id": 895,
+    "ch": "利汛",
+    "ref": ""
+  },
+  {
+    "ja": "レマリヤ",
+    "type": "Person",
+    "id": 896,
+    "ch": "利玛利",
+    "ref": ""
+  },
+  {
+    "ja": "ペカ",
+    "type": "Person",
+    "id": 897,
+    "ch": "比加",
+    "ref": ""
+  },
+  {
+    "ja": "シャル・ヤシュブ",
+    "type": "Person",
+    "id": 898,
+    "ch": "施亚雅述",
+    "ref": ""
+  },
+  {
+    "ja": "インマヌエル",
+    "type": "Person/Title",
+    "id": 899,
+    "ch": "以马内利",
+    "ref": ""
+  },
+  {
+    "ja": "マヘル-シャラル-ハシ-バズ",
+    "type": "Person",
+    "id": 900,
+    "ch": "玛黑珥沙拉勒哈施罢斯",
+    "ref": ""
+  },
+  {
+    "ja": "ウリヤ",
+    "type": "Person",
+    "id": 901,
+    "ch": "乌利亚",
+    "ref": ""
+  },
+  {
+    "ja": "エベレキヤ",
+    "type": "Person",
+    "id": 902,
+    "ch": "耶比利家",
+    "ref": ""
+  },
+  {
+    "ja": "ゼカリヤ",
+    "type": "Person",
+    "id": 903,
+    "ch": "撒迦利亚",
+    "ref": ""
+  },
+  {
+    "ja": "ガリラヤ",
+    "type": "Place",
+    "id": 904,
+    "ch": "加利利",
+    "ref": ""
+  },
+  {
+    "ja": "ミデアン",
+    "type": "Place/Group",
+    "id": 905,
+    "ch": "米甸",
+    "ref": ""
+  },
+  {
+    "ja": "カルノ",
+    "type": "Place",
+    "id": 906,
+    "ch": "迦勒挪",
+    "ref": ""
+  },
+  {
+    "ja": "カルケミシ",
+    "type": "Place",
+    "id": 907,
+    "ch": "迦基米施",
+    "ref": ""
+  },
+  {
+    "ja": "ハマテ",
+    "type": "Place",
+    "id": 908,
+    "ch": "哈马",
+    "ref": ""
+  },
+  {
+    "ja": "アルパデ",
+    "type": "Place",
+    "id": 909,
+    "ch": "亚珥拔",
+    "ref": ""
+  },
+  {
+    "ja": "アイアテ",
+    "type": "Place",
+    "id": 910,
+    "ch": "亚叶",
+    "ref": ""
+  },
+  {
+    "ja": "ミグロン",
+    "type": "Place",
+    "id": 911,
+    "ch": "米矶仑",
+    "ref": ""
+  },
+  {
+    "ja": "ミクマシ",
+    "type": "Place",
+    "id": 912,
+    "ch": "密抹",
+    "ref": ""
+  },
+  {
+    "ja": "ゲバ",
+    "type": "Place",
+    "id": 913,
+    "ch": "迦巴",
+    "ref": ""
+  },
+  {
+    "ja": "ラマ",
+    "type": "Place",
+    "id": 914,
+    "ch": "拉玛",
+    "ref": ""
+  },
+  {
+    "ja": "ギベア",
+    "type": "Place",
+    "id": 915,
+    "ch": "基比亚",
+    "ref": ""
+  },
+  {
+    "ja": "ガリム",
+    "type": "Place",
+    "id": 916,
+    "ch": "迦琳",
+    "ref": ""
+  },
+  {
+    "ja": "ライシ",
+    "type": "Place",
+    "id": 917,
+    "ch": "莱煞",
+    "ref": ""
+  },
+  {
+    "ja": "アナトテ",
+    "type": "Place",
+    "id": 918,
+    "ch": "亚拿突",
+    "ref": ""
+  },
+  {
+    "ja": "マデメナ",
+    "type": "Place",
+    "id": 919,
+    "ch": "玛得米那",
+    "ref": ""
+  },
+  {
+    "ja": "ゲビム",
+    "type": "Place",
+    "id": 920,
+    "ch": "基柄",
+    "ref": ""
+  },
+  {
+    "ja": "ノブ",
+    "type": "Place",
+    "id": 921,
+    "ch": "挪伯",
+    "ref": ""
+  },
+  {
+    "ja": "エッサイ",
+    "type": "Person",
+    "id": 922,
+    "ch": "耶西",
+    "ref": ""
+  },
+  {
+    "ja": "パテロス",
+    "type": "Place",
+    "id": 923,
+    "ch": "巴忒罗",
+    "ref": ""
+  },
+  {
+    "ja": "エチオピヤ",
+    "type": "Place/Group",
+    "id": 924,
+    "ch": "古实",
+    "ref": ""
+  },
+  {
+    "ja": "エラム",
+    "type": "Place/Group",
+    "id": 925,
+    "ch": "以拦",
+    "ref": ""
+  },
+  {
+    "ja": "シナル",
+    "type": "Place",
+    "id": 926,
+    "ch": "示拿",
+    "ref": ""
+  },
+  {
+    "ja": "メデア",
+    "type": "Place/Group",
+    "id": 927,
+    "ch": "玛代",
+    "ref": ""
+  },
+  {
+    "ja": "アル",
+    "type": "Place",
+    "id": 928,
+    "ch": "亚珥",
+    "ref": ""
+  },
+  {
+    "ja": "キル",
+    "type": "Place",
+    "id": 929,
+    "ch": "基珥",
+    "ref": ""
+  },
+  {
+    "ja": "デボン",
+    "type": "Place",
+    "id": 930,
+    "ch": "底本",
+    "ref": ""
+  },
+  {
+    "ja": "ネボ",
+    "type": "Place",
+    "id": 931,
+    "ch": "尼波",
+    "ref": ""
+  },
+  {
+    "ja": "メデバ",
+    "type": "Place",
+    "id": 932,
+    "ch": "米底巴",
+    "ref": ""
+  },
+  {
+    "ja": "アラビヤ",
+    "type": "Place",
+    "id": 933,
+    "ch": "阿拉伯",
+    "ref": ""
+  },
+  {
+    "ja": "デダン",
+    "type": "Person/Group",
+    "id": 934,
+    "ch": "底但",
+    "ref": ""
+  },
+  {
+    "ja": "テマ",
+    "type": "Place/Group",
+    "id": 935,
+    "ch": "提玛",
+    "ref": ""
+  },
+  {
+    "ja": "セブナ",
+    "type": "Person",
+    "id": 936,
+    "ch": "舍伯那",
+    "ref": ""
+  },
+  {
+    "ja": "ヒルキヤ",
+    "type": "Person",
+    "id": 937,
+    "ch": "希勒家",
+    "ref": ""
+  },
+  {
+    "ja": "エリアキム",
+    "type": "Person",
+    "id": 938,
+    "ch": "以利亚敬",
+    "ref": ""
+  },
+  {
+    "ja": "ツロ",
+    "type": "Place",
+    "id": 939,
+    "ch": "推罗",
+    "ref": ""
+  },
+  {
+    "ja": "クプロ",
+    "type": "Place/Group",
+    "id": 940,
+    "ch": "基提",
+    "ref": ""
+  },
+  {
+    "ja": "シドン",
+    "type": "Place",
+    "id": 941,
+    "ch": "西顿",
+    "ref": ""
+  },
+  {
+    "ja": "シホル",
+    "type": "Place",
+    "id": 942,
+    "ch": "西曷",
+    "ref": ""
+  },
+  {
+    "ja": "カルデヤ",
+    "type": "Place/Group",
+    "id": 943,
+    "ch": "迦勒底",
+    "ref": ""
+  },
+  {
+    "ja": "ペラジム",
+    "type": "Place",
+    "id": 944,
+    "ch": "毗拉心山",
+    "ref": ""
+  },
+  {
+    "ja": "アリエル",
+    "type": "Place/Title",
+    "id": 945,
+    "ch": "亚利伊勒",
+    "ref": ""
+  },
+  {
+    "ja": "ゾアン",
+    "type": "Place",
+    "id": 946,
+    "ch": "琐安",
+    "ref": ""
+  },
+  {
+    "ja": "ハネス",
+    "type": "Place",
+    "id": 947,
+    "ch": "哈内斯",
+    "ref": ""
+  },
+  {
+    "ja": "ネゲブ",
+    "type": "Place",
+    "id": 948,
+    "ch": "南地",
+    "ref": ""
+  },
+  {
+    "ja": "焼き場",
+    "type": "Place",
+    "id": 949,
+    "ch": "陀斐特",
+    "ref": ""
+  },
+  {
+    "ja": "ボズラ",
+    "type": "Place",
+    "id": 950,
+    "ch": "波斯拉",
+    "ref": ""
+  },
+  {
+    "ja": "セナケリブ",
+    "type": "Person",
+    "id": 951,
+    "ch": "西拿基立",
+    "ref": ""
+  },
+  {
+    "ja": "ラキシ",
+    "type": "Place",
+    "id": 952,
+    "ch": "拉吉",
+    "ref": ""
+  },
+  {
+    "ja": "ラブシャケ",
+    "type": "Person/Title",
+    "id": 953,
+    "ch": "拉伯沙基",
+    "ref": ""
+  },
+  {
+    "ja": "ヨア",
+    "type": "Person",
+    "id": 954,
+    "ch": "约亚",
+    "ref": ""
+  },
+  {
+    "ja": "セパルワイム",
+    "type": "Place",
+    "id": 955,
+    "ch": "西法瓦音",
+    "ref": ""
+  },
+  {
+    "ja": "リブナ",
+    "type": "Place",
+    "id": 956,
+    "ch": "立拿",
+    "ref": ""
+  },
+  {
+    "ja": "テルハカ",
+    "type": "Person",
+    "id": 957,
+    "ch": "特哈加",
+    "ref": ""
+  },
+  {
+    "ja": "ゴザン",
+    "type": "Place",
+    "id": 958,
+    "ch": "歌散",
+    "ref": ""
+  },
+  {
+    "ja": "レゼフ",
+    "type": "Place",
+    "id": 959,
+    "ch": "利色",
+    "ref": ""
+  },
+  {
+    "ja": "テラサル",
+    "type": "Place",
+    "id": 960,
+    "ch": "提拉撒",
+    "ref": ""
+  },
+  {
+    "ja": "ヘナ",
+    "type": "Place",
+    "id": 961,
+    "ch": "希拿",
+    "ref": ""
+  },
+  {
+    "ja": "イワ",
+    "type": "Place",
+    "id": 962,
+    "ch": "以瓦",
+    "ref": ""
+  },
+  {
+    "ja": "ニネベ",
+    "type": "Place",
+    "id": 963,
+    "ch": "尼尼微",
+    "ref": ""
+  },
+  {
+    "ja": "アデラン・メレク",
+    "type": "Person",
+    "id": 964,
+    "ch": "亚得米勒",
+    "ref": ""
+  },
+  {
+    "ja": "シャレゼル",
+    "type": "Person",
+    "id": 965,
+    "ch": "沙利色",
+    "ref": ""
+  },
+  {
+    "ja": "エサルハドン",
+    "type": "Person",
+    "id": 966,
+    "ch": "以撒哈顿",
+    "ref": ""
+  },
+  {
+    "ja": "バラダン",
+    "type": "Person",
+    "id": 967,
+    "ch": "巴拉但",
+    "ref": ""
+  },
+  {
+    "ja": "メロダク・バラダン",
+    "type": "Person",
+    "id": 968,
+    "ch": "米罗达巴拉但",
+    "ref": ""
+  },
+  {
+    "ja": "クロス",
+    "type": "Person",
+    "id": 969,
+    "ch": "居鲁士",
+    "ref": ""
+  },
+  {
+    "ja": "セバ",
+    "type": "Group",
+    "id": 970,
+    "ch": "西巴",
+    "ref": ""
+  },
+  {
+    "ja": "ベル",
+    "type": "Deity",
+    "id": 971,
+    "ch": "彼勒",
+    "ref": ""
+  },
+  {
+    "ja": "スエネ",
+    "type": "Place",
+    "id": 972,
+    "ch": "秦/希尼",
+    "ref": ""
+  },
+  {
+    "ja": "エパ",
+    "type": "Group",
+    "id": 973,
+    "ch": "以法",
+    "ref": ""
+  },
+  {
+    "ja": "ネバヨテ",
+    "type": "Group",
+    "id": 974,
+    "ch": "尼拜约",
+    "ref": ""
+  },
+  {
+    "ja": "テコア",
+    "type": "Place",
+    "id": 975,
+    "ch": "提哥亚",
+    "ref": ""
+  },
+  {
+    "ja": "ベテハケレム",
+    "type": "Place",
+    "id": 976,
+    "ch": "伯哈基琳",
+    "ref": ""
+  },
+  {
+    "ja": "シロ",
+    "type": "Place",
+    "id": 977,
+    "ch": "示罗",
+    "ref": ""
+  },
+  {
+    "ja": "ベンヒンノムの谷",
+    "type": "Place",
+    "id": 978,
+    "ch": "欣嫩子谷",
+    "ref": ""
+  },
+  {
+    "ja": "サムエル",
+    "type": "Person",
+    "id": 979,
+    "ch": "撒母耳",
+    "ref": ""
+  },
+  {
+    "ja": "アシケロン",
+    "type": "Place",
+    "id": 980,
+    "ch": "亚实基伦",
+    "ref": ""
+  },
+  {
+    "ja": "エクロン",
+    "type": "Place",
+    "id": 981,
+    "ch": "以革伦",
+    "ref": ""
+  },
+  {
+    "ja": "アシドド",
+    "type": "Place",
+    "id": 982,
+    "ch": "亚实突",
+    "ref": ""
+  },
+  {
+    "ja": "ブズ",
+    "type": "Place",
+    "id": 983,
+    "ch": "布斯",
+    "ref": ""
+  },
+  {
+    "ja": "ミカ",
+    "type": "Person",
+    "id": 984,
+    "ch": "弥迦",
+    "ref": ""
+  },
+  {
+    "ja": "シャパン",
+    "type": "Person",
+    "id": 985,
+    "ch": "沙番",
+    "ref": ""
+  },
+  {
+    "ja": "アヒカム",
+    "type": "Person",
+    "id": 986,
+    "ch": "亚希甘",
+    "ref": ""
+  },
+  {
+    "ja": "ハナニヤ",
+    "type": "Person",
+    "id": 987,
+    "ch": "哈拿尼雅",
+    "ref": ""
+  },
+  {
+    "ja": "バルク",
+    "type": "Person",
+    "id": 988,
+    "ch": "巴录",
+    "ref": ""
+  },
+  {
+    "ja": "ハナネルの塔",
+    "type": "Place",
+    "id": 989,
+    "ch": "哈楠业楼",
+    "ref": ""
+  },
+  {
+    "ja": "馬の門",
+    "type": "Place",
+    "id": 990,
+    "ch": "马门",
+    "ref": ""
+  },
+  {
+    "ja": "レカブ",
+    "type": "Group",
+    "id": 991,
+    "ch": "利甲",
+    "ref": ""
+  },
+  {
+    "ja": "プテびと",
+    "type": "Group",
+    "id": 992,
+    "ch": "弗人",
+    "ref": ""
+  },
+  {
+    "ja": "ルデびと",
+    "type": "Group",
+    "id": 993,
+    "ch": "路德",
+    "ref": ""
+  },
+  {
+    "ja": "メンピス",
+    "type": "Place",
+    "id": 994,
+    "ch": "挪弗",
+    "ref": ""
+  },
+  {
+    "ja": "タパネス",
+    "type": "Place",
+    "id": 995,
+    "ch": "答比匿",
+    "ref": ""
+  },
+  {
+    "ja": "カフトル",
+    "type": "Place",
+    "id": 996,
+    "ch": "迦斐托",
+    "ref": ""
+  },
+  {
+    "ja": "ホロナイム",
+    "type": "Place",
+    "id": 997,
+    "ch": "何罗念",
+    "ref": ""
+  },
+  {
+    "ja": "アロエル",
+    "type": "Place",
+    "id": 998,
+    "ch": "亚罗珥",
+    "ref": ""
+  },
+  {
+    "ja": "アルノン",
+    "type": "Place",
+    "id": 999,
+    "ch": "亚嫩",
+    "ref": ""
+  },
+  {
+    "ja": "ホロン",
+    "type": "Place",
+    "id": 1000,
+    "ch": "何伦",
+    "ref": ""
+  },
+  {
+    "ja": "ヤハズ",
+    "type": "Place",
+    "id": 1001,
+    "ch": "雅杂",
+    "ref": ""
+  },
+  {
+    "ja": "メパアテ",
+    "type": "Place",
+    "id": 1002,
+    "ch": "米法押",
+    "ref": ""
+  },
+  {
+    "ja": "ベテ・ガムル",
+    "type": "Place",
+    "id": 1003,
+    "ch": "伯迦末",
+    "ref": ""
+  },
+  {
+    "ja": "ベテ・メオン",
+    "type": "Place",
+    "id": 1004,
+    "ch": "伯米恩",
+    "ref": ""
+  },
+  {
+    "ja": "ケリオテ",
+    "type": "Place",
+    "id": 1005,
+    "ch": "加略",
+    "ref": ""
+  },
+  {
+    "ja": "シブマ",
+    "type": "Place",
+    "id": 1006,
+    "ch": "西比玛",
+    "ref": ""
+  },
+  {
+    "ja": "ヤゼル",
+    "type": "Place",
+    "id": 1007,
+    "ch": "雅谢",
+    "ref": ""
+  },
+  {
+    "ja": "エレアレ",
+    "type": "Place",
+    "id": 1008,
+    "ch": "以利亚利",
+    "ref": ""
+  },
+  {
+    "ja": "ゾアル",
+    "type": "Place",
+    "id": 1009,
+    "ch": "琐珥",
+    "ref": ""
+  },
+  {
+    "ja": "ニムリム",
+    "type": "Place",
+    "id": 1010,
+    "ch": "宁林",
+    "ref": ""
+  },
+  {
+    "ja": "テマン",
+    "type": "Place",
+    "id": 1011,
+    "ch": "提幔",
+    "ref": ""
+  },
+  {
+    "ja": "メラタイム",
+    "type": "Place",
+    "id": 1012,
+    "ch": "米拉大翁",
+    "ref": ""
+  },
+  {
+    "ja": "ペコデ",
+    "type": "Place",
+    "id": 1013,
+    "ch": "比割",
+    "ref": ""
+  },
+  {
+    "ja": "ミンニ",
+    "type": "Place",
+    "id": 1014,
+    "ch": "米尼",
+    "ref": ""
+  },
+  {
+    "ja": "アシケナズ",
+    "type": "Place",
+    "id": 1015,
+    "ch": "亚实基拿",
+    "ref": ""
+  },
+  {
+    "ja": "ネブザラダン",
+    "type": "Person",
+    "id": 1016,
+    "ch": "尼布撒拉旦",
+    "ref": ""
+  },
+  {
+    "ja": "ヤザニヤ",
+    "type": "Person",
+    "id": 1017,
+    "ch": "雅撒尼亚",
+    "ref": ""
+  },
+  {
+    "ja": "タンムズ",
+    "type": "Person",
+    "id": 1018,
+    "ch": "搭模斯",
+    "ref": ""
+  },
+  {
+    "ja": "ケバル",
+    "type": "Place",
+    "id": 1019,
+    "ch": "迦巴鲁",
+    "ref": ""
+  },
+  {
+    "ja": "アズル",
+    "type": "Person",
+    "id": 1020,
+    "ch": "押朔",
+    "ref": ""
+  },
+  {
+    "ja": "ベナヤ",
+    "type": "Person",
+    "id": 1021,
+    "ch": "比拿雅",
+    "ref": ""
+  },
+  {
+    "ja": "ペラテヤ",
+    "type": "Person",
+    "id": 1022,
+    "ch": "毗拉提",
+    "ref": ""
+  },
+  {
+    "ja": "ダニエル",
+    "type": "Person",
+    "id": 1023,
+    "ch": "但以理",
+    "ref": ""
+  },
+  {
+    "ja": "ヨブ",
+    "type": "Person",
+    "id": 1024,
+    "ch": "约伯",
+    "ref": ""
+  },
+  {
+    "ja": "サマリヤ",
+    "type": "Place",
+    "id": 1025,
+    "ch": "撒玛利亚",
+    "ref": ""
+  },
+  {
+    "ja": "ベテエシモテ",
+    "type": "Place",
+    "id": 1026,
+    "ch": "伯耶西末",
+    "ref": ""
+  },
+  {
+    "ja": "バアルメオン",
+    "type": "Place",
+    "id": 1027,
+    "ch": "巴力免",
+    "ref": ""
+  },
+  {
+    "ja": "キリアタイム",
+    "type": "Place",
+    "id": 1028,
+    "ch": "基列亭",
+    "ref": ""
+  },
+  {
+    "ja": "エリシャ",
+    "type": "Place",
+    "id": 1029,
+    "ch": "以利沙",
+    "ref": ""
+  },
+  {
+    "ja": "アルワデ",
+    "type": "Place",
+    "id": 1030,
+    "ch": "亚发",
+    "ref": ""
+  },
+  {
+    "ja": "ゲバル",
+    "type": "Place",
+    "id": 1031,
+    "ch": "迦巴勒",
+    "ref": ""
+  },
+  {
+    "ja": "ヤワン",
+    "type": "Place",
+    "id": 1032,
+    "ch": "雅完",
+    "ref": ""
+  },
+  {
+    "ja": "トバル",
+    "type": "Place",
+    "id": 1033,
+    "ch": "土巴",
+    "ref": ""
+  },
+  {
+    "ja": "ベテ・トガルマ",
+    "type": "Place",
+    "id": 1034,
+    "ch": "陀迦玛",
+    "ref": ""
+  },
+  {
+    "ja": "ヘルボン",
+    "type": "Place",
+    "id": 1035,
+    "ch": "黑本",
+    "ref": ""
+  },
+  {
+    "ja": "カンネ",
+    "type": "Place",
+    "id": 1036,
+    "ch": "干尼",
+    "ref": ""
+  },
+  {
+    "ja": "キルマデ",
+    "type": "Place",
+    "id": 1037,
+    "ch": "基抹",
+    "ref": ""
+  },
+  {
+    "ja": "ミグドル",
+    "type": "Place",
+    "id": 1038,
+    "ch": "色弗尼塔",
+    "ref": ""
+  },
+  {
+    "ja": "テーベ",
+    "type": "Place",
+    "id": 1039,
+    "ch": "挪",
+    "ref": ""
+  },
+  {
+    "ja": "ペルシゥム",
+    "type": "Place",
+    "id": 1040,
+    "ch": "训",
+    "ref": ""
+  },
+  {
+    "ja": "オン",
+    "type": "Place",
+    "id": 1041,
+    "ch": "亚文",
+    "ref": ""
+  },
+  {
+    "ja": "ピベセテ",
+    "type": "Place",
+    "id": 1042,
+    "ch": "比伯实",
+    "ref": ""
+  },
+  {
+    "ja": "マゴグ",
+    "type": "Place",
+    "id": 1043,
+    "ch": "玛各",
+    "ref": ""
+  },
+  {
+    "ja": "ゴグ",
+    "type": "Person",
+    "id": 1044,
+    "ch": "歌革",
+    "ref": ""
+  },
+  {
+    "ja": "ザドク",
+    "type": "Person",
+    "id": 1045,
+    "ch": "撒督",
+    "ref": ""
+  },
+  {
+    "ja": "アラバ",
+    "type": "Place",
+    "id": 1046,
+    "ch": "亚拉巴",
+    "ref": ""
+  },
+  {
+    "ja": "エン・エグライム",
+    "type": "Place",
+    "id": 1047,
+    "ch": "隐以革莲",
+    "ref": ""
+  },
+  {
+    "ja": "ヘテロン",
+    "type": "Place",
+    "id": 1048,
+    "ch": "希特伦",
+    "ref": ""
+  },
+  {
+    "ja": "ゼダデ",
+    "type": "Place",
+    "id": 1049,
+    "ch": "西达达",
+    "ref": ""
+  },
+  {
+    "ja": "ベロテ",
+    "type": "Place",
+    "id": 1050,
+    "ch": "比罗他",
+    "ref": ""
+  },
+  {
+    "ja": "シブライム",
+    "type": "Place",
+    "id": 1051,
+    "ch": "西伯莲",
+    "ref": ""
+  },
+  {
+    "ja": "ハウラン",
+    "type": "Place",
+    "id": 1052,
+    "ch": "浩兰",
+    "ref": ""
+  },
+  {
+    "ja": "ハザル・ハテコン",
+    "type": "Place",
+    "id": 1053,
+    "ch": "哈撒哈提干",
+    "ref": ""
+  },
+  {
+    "ja": "ハザル・エノン",
+    "type": "Place",
+    "id": 1054,
+    "ch": "哈萨以难",
+    "ref": ""
+  },
+  {
+    "ja": "タマル",
+    "type": "Place",
+    "id": 1055,
+    "ch": "他玛",
+    "ref": ""
+  },
+  {
+    "ja": "メリボテ・カデシ",
+    "type": "Place",
+    "id": 1056,
+    "ch": "米利巴加低斯",
+    "ref": ""
+  },
+  {
+    "ja": "エホヤキム",
+    "type": "Person",
+    "id": 1057,
+    "ch": "约雅敬",
+    "ref": ""
+  },
+  {
+    "ja": "アシペナズ",
+    "type": "Person",
+    "id": 1058,
+    "ch": "亚施毗拿",
+    "ref": ""
+  },
+  {
+    "ja": "ミシャエル",
+    "type": "Person",
+    "id": 1059,
+    "ch": "米沙利",
+    "ref": ""
+  },
+  {
+    "ja": "アザリヤ",
+    "type": "Person",
+    "id": 1060,
+    "ch": "亚撒利雅",
+    "ref": ""
+  },
+  {
+    "ja": "ベルテシャザル",
+    "type": "Person",
+    "id": 1061,
+    "ch": "伯提沙撒",
+    "ref": ""
+  },
+  {
+    "ja": "シャデラク",
+    "type": "Person",
+    "id": 1062,
+    "ch": "沙得拉",
+    "ref": ""
+  },
+  {
+    "ja": "メシャク",
+    "type": "Person",
+    "id": 1063,
+    "ch": "米煞",
+    "ref": ""
+  },
+  {
+    "ja": "アベデネゴ",
+    "type": "Person",
+    "id": 1064,
+    "ch": "亚伯尼歌",
+    "ref": ""
+  },
+  {
+    "ja": "アリオク",
+    "type": "Person",
+    "id": 1065,
+    "ch": "亚略",
+    "ref": ""
+  },
+  {
+    "ja": "ドラ",
+    "type": "Place",
+    "id": 1066,
+    "ch": "杜拉",
+    "ref": ""
+  },
+  {
+    "ja": "ベルシャザル",
+    "type": "Person",
+    "id": 1067,
+    "ch": "伯沙撒",
+    "ref": ""
+  },
+  {
+    "ja": "ダリヨス",
+    "type": "Person",
+    "id": 1068,
+    "ch": "大流士",
+    "ref": ""
+  },
+  {
+    "ja": "アンモン",
+    "type": "Place",
+    "id": 1069,
+    "ch": "亚扪",
+    "ref": ""
+  },
+  {
+    "ja": "リビヤ",
+    "type": "Place",
+    "id": 1070,
+    "ch": "利比亚",
+    "ref": ""
+  },
+  {
+    "ja": "ミカエル",
+    "type": "Person",
+    "id": 1071,
+    "ch": "米迦勒",
+    "ref": ""
+  },
+  {
+    "ja": "ヨアシ",
+    "type": "Person",
+    "id": 1072,
+    "ch": "约阿施",
+    "ref": ""
+  },
+  {
+    "ja": "ヤラベアム",
+    "type": "Person",
+    "id": 1073,
+    "ch": "耶罗波安",
+    "ref": ""
+  },
+  {
+    "ja": "ベエリ",
+    "type": "Person",
+    "id": 1074,
+    "ch": "备利",
+    "ref": ""
+  },
+  {
+    "ja": "ホセア",
+    "type": "Person",
+    "id": 1075,
+    "ch": "何西阿",
+    "ref": ""
+  },
+  {
+    "ja": "デブライム",
+    "type": "Person",
+    "id": 1076,
+    "ch": "滴拉音",
+    "ref": ""
+  },
+  {
+    "ja": "ゴメル",
+    "type": "Person",
+    "id": 1077,
+    "ch": "歌篾",
+    "ref": ""
+  },
+  {
+    "ja": "エズレル",
+    "type": "Place",
+    "id": 1078,
+    "ch": "耶斯列",
+    "ref": ""
+  },
+  {
+    "ja": "エヒウ",
+    "type": "Person",
+    "id": 1079,
+    "ch": "耶户",
+    "ref": ""
+  },
+  {
+    "ja": "ロルハマ",
+    "type": "Person",
+    "id": 1080,
+    "ch": "罗路哈玛",
+    "ref": ""
+  },
+  {
+    "ja": "ロアンミ",
+    "type": "Person",
+    "id": 1081,
+    "ch": "罗阿米",
+    "ref": ""
+  },
+  {
+    "ja": "ギルガル",
+    "type": "Place",
+    "id": 1082,
+    "ch": "吉甲",
+    "ref": ""
+  },
+  {
+    "ja": "ベテアベン",
+    "type": "Place",
+    "id": 1083,
+    "ch": "伯亚文",
+    "ref": ""
+  },
+  {
+    "ja": "ミヅパ",
+    "type": "Place",
+    "id": 1084,
+    "ch": "米斯巴",
+    "ref": ""
+  },
+  {
+    "ja": "タボル",
+    "type": "Place",
+    "id": 1085,
+    "ch": "他泊山",
+    "ref": ""
+  },
+  {
+    "ja": "大王",
+    "type": "Person",
+    "id": 1086,
+    "ch": "耶雷布",
+    "ref": ""
+  },
+  {
+    "ja": "シャルマン",
+    "type": "Person",
+    "id": 1087,
+    "ch": "沙勒幔",
+    "ref": ""
+  },
+  {
+    "ja": "ベテ・アルベル",
+    "type": "Place",
+    "id": 1088,
+    "ch": "伯亚比勒",
+    "ref": ""
+  },
+  {
+    "ja": "ペトエル",
+    "type": "Person",
+    "id": 1089,
+    "ch": "毗土珥",
+    "ref": ""
+  },
+  {
+    "ja": "ヨエル",
+    "type": "Person",
+    "id": 1090,
+    "ch": "约珥",
+    "ref": ""
+  },
+  {
+    "ja": "ヨシャパテの谷",
+    "type": "Place",
+    "id": 1091,
+    "ch": "约沙法谷",
+    "ref": ""
+  },
+  {
+    "ja": "ギリシヤ",
+    "type": "Place",
+    "id": 1092,
+    "ch": "希腊",
+    "ref": ""
+  },
+  {
+    "ja": "シバ",
+    "type": "Place",
+    "id": 1093,
+    "ch": "示巴",
+    "ref": ""
+  },
+  {
+    "ja": "シッテムの谷",
+    "type": "Place",
+    "id": 1094,
+    "ch": "什亭谷",
+    "ref": ""
+  },
+  {
+    "ja": "アモス",
+    "type": "Person",
+    "id": 1095,
+    "ch": "阿摩司",
+    "ref": ""
+  },
+  {
+    "ja": "ハザエル",
+    "type": "Person",
+    "id": 1096,
+    "ch": "哈薛",
+    "ref": ""
+  },
+  {
+    "ja": "ベネハダデ",
+    "type": "Person",
+    "id": 1097,
+    "ch": "便哈达",
+    "ref": ""
+  },
+  {
+    "ja": "ベテエデン",
+    "type": "Place",
+    "id": 1098,
+    "ch": "伯伊甸",
+    "ref": ""
+  },
+  {
+    "ja": "ハルモン",
+    "type": "Place",
+    "id": 1099,
+    "ch": "哈门",
+    "ref": ""
+  },
+  {
+    "ja": "ヨナ",
+    "type": "Person",
+    "id": 1100,
+    "ch": "约拿",
+    "ref": ""
+  },
+  {
+    "ja": "モレシテ",
+    "type": "Place",
+    "id": 1101,
+    "ch": "摩利沙",
+    "ref": ""
+  },
+  {
+    "ja": "ガテ",
+    "type": "Place",
+    "id": 1102,
+    "ch": "迦特",
+    "ref": ""
+  },
+  {
+    "ja": "ベテレアフラ",
+    "type": "Place",
+    "id": 1103,
+    "ch": "伯亚弗拉",
+    "ref": ""
+  },
+  {
+    "ja": "サピル",
+    "type": "Place",
+    "id": 1104,
+    "ch": "沙斐",
+    "ref": ""
+  },
+  {
+    "ja": "ザアナン",
+    "type": "Place",
+    "id": 1105,
+    "ch": "撒南",
+    "ref": ""
+  },
+  {
+    "ja": "ベテエゼル",
+    "type": "Place",
+    "id": 1106,
+    "ch": "伯以薛",
+    "ref": ""
+  },
+  {
+    "ja": "マロテ",
+    "type": "Place",
+    "id": 1107,
+    "ch": "玛律",
+    "ref": ""
+  },
+  {
+    "ja": "モレセテ・ガテ",
+    "type": "Place",
+    "id": 1108,
+    "ch": "摩利设迦特",
+    "ref": ""
+  },
+  {
+    "ja": "アクジブ",
+    "type": "Place",
+    "id": 1109,
+    "ch": "亚革悉",
+    "ref": ""
+  },
+  {
+    "ja": "マレシャ",
+    "type": "Place",
+    "id": 1110,
+    "ch": "玛利沙",
+    "ref": ""
+  },
+  {
+    "ja": "アドラム",
+    "type": "Place",
+    "id": 1111,
+    "ch": "亚杜兰",
+    "ref": ""
+  },
+  {
+    "ja": "ベツレヘム・エフラタ",
+    "type": "Place",
+    "id": 1112,
+    "ch": "伯利恒以法他",
+    "ref": ""
+  },
+  {
+    "ja": "ニムロデ",
+    "type": "Person",
+    "id": 1113,
+    "ch": "宁录",
+    "ref": ""
+  },
+  {
+    "ja": "ミリアム",
+    "type": "Person",
+    "id": 1114,
+    "ch": "米利暗",
+    "ref": ""
+  },
+  {
+    "ja": "バラク",
+    "type": "Person",
+    "id": 1115,
+    "ch": "巴勒",
+    "ref": ""
+  },
+  {
+    "ja": "ベオル",
+    "type": "Person",
+    "id": 1116,
+    "ch": "比珥",
+    "ref": ""
+  },
+  {
+    "ja": "バラム",
+    "type": "Person",
+    "id": 1117,
+    "ch": "巴兰",
+    "ref": ""
+  },
+  {
+    "ja": "オムリ",
+    "type": "Person",
+    "id": 1118,
+    "ch": "暗利",
+    "ref": ""
+  },
+  {
+    "ja": "アハブ",
+    "type": "Person",
+    "id": 1119,
+    "ch": "亚哈",
+    "ref": ""
+  },
+  {
+    "ja": "エルコシ",
+    "type": "Place",
+    "id": 1120,
+    "ch": "伊勒歌斯",
+    "ref": ""
+  },
+  {
+    "ja": "ナホム",
+    "type": "Person",
+    "id": 1121,
+    "ch": "那鸿",
+    "ref": ""
+  },
+  {
+    "ja": "プト",
+    "type": "Place",
+    "id": 1122,
+    "ch": "弗",
+    "ref": ""
+  },
+  {
+    "ja": "ハバクク",
+    "type": "Person",
+    "id": 1123,
+    "ch": "哈巴谷",
+    "ref": ""
+  },
+  {
+    "ja": "パランの山",
+    "type": "Place",
+    "id": 1124,
+    "ch": "巴兰山",
+    "ref": ""
+  },
+  {
+    "ja": "クシャン",
+    "type": "Place",
+    "id": 1125,
+    "ch": "古珊",
+    "ref": ""
+  },
+  {
+    "ja": "アモン",
+    "type": "Person",
+    "id": 1126,
+    "ch": "亚们",
+    "ref": ""
+  },
+  {
+    "ja": "ヨシヤ",
+    "type": "Person",
+    "id": 1127,
+    "ch": "约西亚",
+    "ref": ""
+  },
+  {
+    "ja": "アマリヤ",
+    "type": "Person",
+    "id": 1128,
+    "ch": "亚玛利雅",
+    "ref": ""
+  },
+  {
+    "ja": "ゲダリヤ",
+    "type": "Person",
+    "id": 1129,
+    "ch": "基大利",
+    "ref": ""
+  },
+  {
+    "ja": "クシ",
+    "type": "Person",
+    "id": 1130,
+    "ch": "古示",
+    "ref": ""
+  },
+  {
+    "ja": "ゼパニヤ",
+    "type": "Person",
+    "id": 1131,
+    "ch": "西番雅",
+    "ref": ""
+  },
+  {
+    "ja": "ケレテ",
+    "type": "Place",
+    "id": 1132,
+    "ch": "基利提",
+    "ref": ""
+  },
+  {
+    "ja": "ハガイ",
+    "type": "Person",
+    "id": 1133,
+    "ch": "哈该",
+    "ref": ""
+  },
+  {
+    "ja": "シャルテル",
+    "type": "Person",
+    "id": 1134,
+    "ch": "撒拉铁",
+    "ref": ""
+  },
+  {
+    "ja": "ゼルバベル",
+    "type": "Person",
+    "id": 1135,
+    "ch": "所罗巴伯",
+    "ref": ""
+  },
+  {
+    "ja": "ヨザダク",
+    "type": "Person",
+    "id": 1136,
+    "ch": "约撒答",
+    "ref": ""
+  },
+  {
+    "ja": "イド",
+    "type": "Person",
+    "id": 1137,
+    "ch": "易多",
+    "ref": ""
+  },
+  {
+    "ja": "ベレキヤ",
+    "type": "Person",
+    "id": 1138,
+    "ch": "比利家",
+    "ref": ""
+  },
+  {
+    "ja": "メギドの平野",
+    "type": "Place",
+    "id": 1139,
+    "ch": "米吉多平原",
+    "ref": ""
+  },
+  {
+    "ja": "ナタン",
+    "type": "Person",
+    "id": 1140,
+    "ch": "拿单",
+    "ref": ""
+  },
+  {
+    "ja": "シメイ",
+    "type": "Person",
+    "id": 1141,
+    "ch": "示每",
+    "ref": ""
+  },
+  {
+    "ja": "オリブ山",
+    "type": "Place",
+    "id": 1142,
+    "ch": "橄榄山",
+    "ref": ""
+  },
+  {
+    "ja": "アザル",
+    "type": "Place",
+    "id": 1143,
+    "ch": "亚萨",
+    "ref": ""
+  },
+  {
+    "ja": "リンモン",
+    "type": "Place",
+    "id": 1144,
+    "ch": "临门",
+    "ref": ""
+  },
+  {
+    "ja": "ベニヤミンの門",
+    "type": "Place",
+    "id": 1145,
+    "ch": "便雅悯门",
+    "ref": ""
+  },
+  {
+    "ja": "マラキ",
+    "type": "Person",
+    "id": 1146,
+    "ch": "玛拉基",
+    "ref": ""
+  },
+  {
+    "ja": "パレス",
+    "type": "Person",
+    "id": 1147,
+    "ch": "法勒斯",
+    "ref": ""
+  },
+  {
+    "ja": "ザラ",
+    "type": "Person",
+    "id": 1148,
+    "ch": "谢拉",
+    "ref": ""
+  },
+  {
+    "ja": "エスロン",
+    "type": "Person",
+    "id": 1149,
+    "ch": "希斯仑",
+    "ref": ""
+  },
+  {
+    "ja": "ナアソン",
+    "type": "Person",
+    "id": 1150,
+    "ch": "拿顺",
+    "ref": ""
+  },
+  {
+    "ja": "サルモン",
+    "type": "Person",
+    "id": 1151,
+    "ch": "撒门",
+    "ref": ""
+  },
+  {
+    "ja": "ボアズ",
+    "type": "Person",
+    "id": 1152,
+    "ch": "波阿斯",
+    "ref": ""
+  },
+  {
+    "ja": "ルツ",
+    "type": "Person",
+    "id": 1153,
+    "ch": "路得",
+    "ref": ""
+  },
+  {
+    "ja": "オベデ",
+    "type": "Person",
+    "id": 1154,
+    "ch": "俄备得",
+    "ref": ""
+  },
+  {
+    "ja": "レハベアム",
+    "type": "Person",
+    "id": 1155,
+    "ch": "罗波安",
+    "ref": ""
+  },
+  {
+    "ja": "アビヤ",
+    "type": "Person",
+    "id": 1156,
+    "ch": "亚比雅",
+    "ref": ""
+  },
+  {
+    "ja": "アサ",
+    "type": "Person",
+    "id": 1157,
+    "ch": "亚撒",
+    "ref": ""
+  },
+  {
+    "ja": "ヨサパテ",
+    "type": "Person",
+    "id": 1158,
+    "ch": "约沙法",
+    "ref": ""
+  },
+  {
+    "ja": "ヨラム",
+    "type": "Person",
+    "id": 1159,
+    "ch": "约兰",
+    "ref": ""
+  },
+  {
+    "ja": "エコニヤ",
+    "type": "Person",
+    "id": 1160,
+    "ch": "耶哥尼雅",
+    "ref": ""
+  },
+  {
+    "ja": "アビウデ",
+    "type": "Person",
+    "id": 1161,
+    "ch": "亚比玉",
+    "ref": ""
+  },
+  {
+    "ja": "アゾル",
+    "type": "Person",
+    "id": 1162,
+    "ch": "亚所",
+    "ref": ""
+  },
+  {
+    "ja": "アキム",
+    "type": "Person",
+    "id": 1163,
+    "ch": "亚金",
+    "ref": ""
+  },
+  {
+    "ja": "エリウデ",
+    "type": "Person",
+    "id": 1164,
+    "ch": "以律",
+    "ref": ""
+  },
+  {
+    "ja": "マタン",
+    "type": "Person",
+    "id": 1165,
+    "ch": "马但",
+    "ref": ""
+  },
+  {
+    "ja": "マリヤ",
+    "type": "Person",
+    "id": 1166,
+    "ch": "马利亚",
+    "ref": ""
+  },
+  {
+    "ja": "イエス",
+    "type": "Person",
+    "id": 1167,
+    "ch": "耶稣",
+    "ref": ""
+  },
+  {
+    "ja": "キリスト",
+    "type": "Person",
+    "id": 1168,
+    "ch": "基督",
+    "ref": ""
+  },
+  {
+    "ja": "ヘロデ",
+    "type": "Person",
+    "id": 1169,
+    "ch": "希律",
+    "ref": ""
+  },
+  {
+    "ja": "ユダヤ",
+    "type": "Place",
+    "id": 1170,
+    "ch": "犹太",
+    "ref": ""
+  },
+  {
+    "ja": "ベツレヘム",
+    "type": "Place",
+    "id": 1171,
+    "ch": "伯利恒",
+    "ref": ""
+  },
+  {
+    "ja": "アケラオ",
+    "type": "Person",
+    "id": 1172,
+    "ch": "亚基老",
+    "ref": ""
+  },
+  {
+    "ja": "ナザレ",
+    "type": "Place",
+    "id": 1173,
+    "ch": "拿撒勒",
+    "ref": ""
+  },
+  {
+    "ja": "カペナウム",
+    "type": "Place",
+    "id": 1174,
+    "ch": "迦百农",
+    "ref": ""
+  },
+  {
+    "ja": "ペテロ",
+    "type": "Person",
+    "id": 1175,
+    "ch": "彼得",
+    "ref": ""
+  },
+  {
+    "ja": "シモン",
+    "type": "Person",
+    "id": 1176,
+    "ch": "西门",
+    "ref": ""
+  },
+  {
+    "ja": "アンデレ",
+    "type": "Person",
+    "id": 1177,
+    "ch": "安得烈",
+    "ref": ""
+  },
+  {
+    "ja": "ゼベダイ",
+    "type": "Person",
+    "id": 1178,
+    "ch": "西庇太",
+    "ref": ""
+  },
+  {
+    "ja": "シリヤ",
+    "type": "Place",
+    "id": 1179,
+    "ch": "叙利亚",
+    "ref": ""
+  },
+  {
+    "ja": "デカポリス",
+    "type": "Place",
+    "id": 1180,
+    "ch": "低加波利",
+    "ref": ""
+  },
+  {
+    "ja": "ガダラ",
+    "type": "Place",
+    "id": 1181,
+    "ch": "加大拉",
+    "ref": ""
+  },
+  {
+    "ja": "マタイ",
+    "type": "Person",
+    "id": 1182,
+    "ch": "马太",
+    "ref": ""
+  },
+  {
+    "ja": "ピリポ",
+    "type": "Person",
+    "id": 1183,
+    "ch": "腓力",
+    "ref": ""
+  },
+  {
+    "ja": "バルトロマイ",
+    "type": "Person",
+    "id": 1184,
+    "ch": "巴多罗买",
+    "ref": ""
+  },
+  {
+    "ja": "トマス",
+    "type": "Person",
+    "id": 1185,
+    "ch": "多马",
+    "ref": ""
+  },
+  {
+    "ja": "アルパヨ",
+    "type": "Person",
+    "id": 1186,
+    "ch": "亚勒腓",
+    "ref": ""
+  },
+  {
+    "ja": "タダイ",
+    "type": "Person",
+    "id": 1187,
+    "ch": "达太",
+    "ref": ""
+  },
+  {
+    "ja": "イスカリオテ",
+    "type": "Place",
+    "id": 1188,
+    "ch": "加略人",
+    "ref": ""
+  },
+  {
+    "ja": "ヨセ",
+    "type": "Person",
+    "id": 1189,
+    "ch": "约西",
+    "ref": ""
+  },
+  {
+    "ja": "バプテスマのヨハネ",
+    "type": "Person",
+    "id": 1190,
+    "ch": "施洗的约翰",
+    "ref": ""
+  },
+  {
+    "ja": "ヘロデヤ",
+    "type": "Person",
+    "id": 1191,
+    "ch": "希罗底",
+    "ref": ""
+  },
+  {
+    "ja": "ゲネサレ",
+    "type": "Place",
+    "id": 1192,
+    "ch": "革尼撒勒",
+    "ref": ""
+  },
+  {
+    "ja": "イスラエル",
+    "type": "Place",
+    "id": 1193,
+    "ch": "以色列",
+    "ref": ""
+  },
+  {
+    "ja": "マガダン",
+    "type": "Place",
+    "id": 1194,
+    "ch": "马加丹",
+    "ref": ""
+  },
+  {
+    "ja": "ピリポ・カイザリヤ",
+    "type": "Place",
+    "id": 1195,
+    "ch": "该撒利亚腓立比",
+    "ref": ""
+  },
+  {
+    "ja": "エリヤ",
+    "type": "Person",
+    "id": 1196,
+    "ch": "以利亚",
+    "ref": ""
+  },
+  {
+    "ja": "エレミヤ",
+    "type": "Person",
+    "id": 1197,
+    "ch": "耶利米",
+    "ref": ""
+  },
+  {
+    "ja": "シモン・ペテロ",
+    "type": "Person",
+    "id": 1198,
+    "ch": "西门彼得",
+    "ref": ""
+  },
+  {
+    "ja": "バルヨナ・シモン",
+    "type": "Person",
+    "id": 1199,
+    "ch": "西门巴约拿",
+    "ref": ""
+  },
+  {
+    "ja": "サタン",
+    "type": "Person/Deity",
+    "id": 1200,
+    "ch": "撒但",
+    "ref": ""
+  },
+  {
+    "ja": "ベテパゲ",
+    "type": "Place",
+    "id": 1201,
+    "ch": "伯法其",
+    "ref": ""
+  },
+  {
+    "ja": "シオン",
+    "type": "Place",
+    "id": 1202,
+    "ch": "锡安",
+    "ref": ""
+  },
+  {
+    "ja": "ベタニヤ",
+    "type": "Place",
+    "id": 1203,
+    "ch": "伯大尼",
+    "ref": ""
+  },
+  {
+    "ja": "バラキヤ",
+    "type": "Person",
+    "id": 1204,
+    "ch": "巴拉加",
+    "ref": ""
+  },
+  {
+    "ja": "カヤパ",
+    "type": "Person",
+    "id": 1205,
+    "ch": "该亚法",
+    "ref": ""
+  },
+  {
+    "ja": "ゲツセマネ",
+    "type": "Place",
+    "id": 1206,
+    "ch": "客西马尼",
+    "ref": ""
+  },
+  {
+    "ja": "ピラト",
+    "type": "Person",
+    "id": 1207,
+    "ch": "彼拉多",
+    "ref": ""
+  },
+  {
+    "ja": "バラバ",
+    "type": "Person",
+    "id": 1208,
+    "ch": "巴拉巴",
+    "ref": ""
+  },
+  {
+    "ja": "クレネ",
+    "type": "Place",
+    "id": 1209,
+    "ch": "古利奈",
+    "ref": ""
+  },
+  {
+    "ja": "ゴルゴダ",
+    "type": "Place",
+    "id": 1210,
+    "ch": "各各他",
+    "ref": ""
+  },
+  {
+    "ja": "マグダラ",
+    "type": "Place",
+    "id": 1211,
+    "ch": "抹大拉",
+    "ref": ""
+  },
+  {
+    "ja": "アリマタヤ",
+    "type": "Place",
+    "id": 1212,
+    "ch": "亚利马太",
+    "ref": ""
+  },
+  {
+    "ja": "イドマヤ",
+    "type": "Place",
+    "id": 1213,
+    "ch": "以土买",
+    "ref": ""
+  },
+  {
+    "ja": "ボアネルゲ",
+    "type": "Person",
+    "id": 1214,
+    "ch": "半尼其",
+    "ref": ""
+  },
+  {
+    "ja": "ベルゼブル",
+    "type": "Deity",
+    "id": 1215,
+    "ch": "别西卜",
+    "ref": ""
+  },
+  {
+    "ja": "ゲラサ",
+    "type": "Place",
+    "id": 1216,
+    "ch": "格拉森",
+    "ref": ""
+  },
+  {
+    "ja": "ヤイロ",
+    "type": "Person",
+    "id": 1217,
+    "ch": "睚鲁",
+    "ref": ""
+  },
+  {
+    "ja": "ベツサイダ",
+    "type": "Place",
+    "id": 1218,
+    "ch": "伯赛大",
+    "ref": ""
+  },
+  {
+    "ja": "スロ・フェニキヤ",
+    "type": "Place",
+    "id": 1219,
+    "ch": "叙利腓尼基",
+    "ref": ""
+  },
+  {
+    "ja": "アビアタル",
+    "type": "Person",
+    "id": 1220,
+    "ch": "亚比亚他",
+    "ref": ""
+  },
+  {
+    "ja": "テマイ",
+    "type": "Person",
+    "id": 1221,
+    "ch": "底买",
+    "ref": ""
+  },
+  {
+    "ja": "バルテマイ",
+    "type": "Person",
+    "id": 1222,
+    "ch": "巴底买",
+    "ref": ""
+  },
+  {
+    "ja": "ナルド",
+    "type": "Plant",
+    "id": 1223,
+    "ch": "哪哒",
+    "ref": ""
+  },
+  {
+    "ja": "アレキサンデル",
+    "type": "Person",
+    "id": 1224,
+    "ch": "亚历山大",
+    "ref": ""
+  },
+  {
+    "ja": "ルポス",
+    "type": "Person",
+    "id": 1225,
+    "ch": "鲁孚",
+    "ref": ""
+  },
+  {
+    "ja": "サロメ",
+    "type": "Person",
+    "id": 1226,
+    "ch": "撒罗米",
+    "ref": ""
+  },
+  {
+    "ja": "テオピロ",
+    "type": "Person",
+    "id": 1227,
+    "ch": "提阿非罗",
+    "ref": ""
+  },
+  {
+    "ja": "エリサベツ",
+    "type": "Person",
+    "id": 1228,
+    "ch": "伊利莎白",
+    "ref": ""
+  },
+  {
+    "ja": "ガブリエル",
+    "type": "Person",
+    "id": 1229,
+    "ch": "加百列",
+    "ref": ""
+  },
+  {
+    "ja": "皇帝アウグスト",
+    "type": "Person",
+    "id": 1230,
+    "ch": "凯撒奥古斯都",
+    "ref": ""
+  },
+  {
+    "ja": "クレニオ",
+    "type": "Person",
+    "id": 1231,
+    "ch": "居里扭",
+    "ref": ""
+  },
+  {
+    "ja": "ヘリ",
+    "type": "Person",
+    "id": 1232,
+    "ch": "希里",
+    "ref": ""
+  },
+  {
+    "ja": "マタテ",
+    "type": "Person",
+    "id": 1233,
+    "ch": "玛塔",
+    "ref": ""
+  },
+  {
+    "ja": "メルキ",
+    "type": "Person",
+    "id": 1234,
+    "ch": "麦基",
+    "ref": ""
+  },
+  {
+    "ja": "ヤンナイ",
+    "type": "Person",
+    "id": 1235,
+    "ch": "雅拿",
+    "ref": ""
+  },
+  {
+    "ja": "マタテヤ",
+    "type": "Person",
+    "id": 1236,
+    "ch": "玛他提亚",
+    "ref": ""
+  },
+  {
+    "ja": "エスリ",
+    "type": "Person",
+    "id": 1237,
+    "ch": "以斯利",
+    "ref": ""
+  },
+  {
+    "ja": "ナンガイ",
+    "type": "Person",
+    "id": 1238,
+    "ch": "拿该",
+    "ref": ""
+  },
+  {
+    "ja": "マハテ",
+    "type": "Person",
+    "id": 1239,
+    "ch": "玛押",
+    "ref": ""
+  },
+  {
+    "ja": "ヨセク",
+    "type": "Person",
+    "id": 1240,
+    "ch": "约瑟",
+    "ref": ""
+  },
+  {
+    "ja": "ヨハナン",
+    "type": "Person",
+    "id": 1241,
+    "ch": "约亚拿",
+    "ref": ""
+  },
+  {
+    "ja": "レサ",
+    "type": "Person",
+    "id": 1242,
+    "ch": "利撒",
+    "ref": ""
+  },
+  {
+    "ja": "ネリ",
+    "type": "Person",
+    "id": 1243,
+    "ch": "尼利",
+    "ref": ""
+  },
+  {
+    "ja": "アデイ",
+    "type": "Person",
+    "id": 1244,
+    "ch": "亚底",
+    "ref": ""
+  },
+  {
+    "ja": "コサム",
+    "type": "Person",
+    "id": 1245,
+    "ch": "哥桑",
+    "ref": ""
+  },
+  {
+    "ja": "エルマダム",
+    "type": "Person",
+    "id": 1246,
+    "ch": "以摩当",
+    "ref": ""
+  },
+  {
+    "ja": "エル",
+    "type": "Person",
+    "id": 1247,
+    "ch": "珥",
+    "ref": ""
+  },
+  {
+    "ja": "エリエゼル",
+    "type": "Person",
+    "id": 1248,
+    "ch": "以利以谢",
+    "ref": ""
+  },
+  {
+    "ja": "ヨリム",
+    "type": "Person",
+    "id": 1249,
+    "ch": "约令",
+    "ref": ""
+  },
+  {
+    "ja": "ヨナム",
+    "type": "Person",
+    "id": 1250,
+    "ch": "约南",
+    "ref": ""
+  },
+  {
+    "ja": "メレヤ",
+    "type": "Person",
+    "id": 1251,
+    "ch": "米利亚",
+    "ref": ""
+  },
+  {
+    "ja": "メナ",
+    "type": "Person",
+    "id": 1252,
+    "ch": "买南",
+    "ref": ""
+  },
+  {
+    "ja": "マタタ",
+    "type": "Person",
+    "id": 1253,
+    "ch": "玛达他",
+    "ref": ""
+  },
+  {
+    "ja": "アデミン",
+    "type": "Person",
+    "id": 1254,
+    "ch": "亚兰",
+    "ref": ""
+  },
+  {
+    "ja": "テラ",
+    "type": "Person",
+    "id": 1255,
+    "ch": "他拉",
+    "ref": ""
+  },
+  {
+    "ja": "ナホル",
+    "type": "Person",
+    "id": 1256,
+    "ch": "拿鹤",
+    "ref": ""
+  },
+  {
+    "ja": "セルグ",
+    "type": "Person",
+    "id": 1257,
+    "ch": "西鹿",
+    "ref": ""
+  },
+  {
+    "ja": "レウ",
+    "type": "Person",
+    "id": 1258,
+    "ch": "拉吴",
+    "ref": ""
+  },
+  {
+    "ja": "ペレグ",
+    "type": "Person",
+    "id": 1259,
+    "ch": "法勒",
+    "ref": ""
+  },
+  {
+    "ja": "エベル",
+    "type": "Person",
+    "id": 1260,
+    "ch": "希伯",
+    "ref": ""
+  },
+  {
+    "ja": "カイナン",
+    "type": "Person",
+    "id": 1261,
+    "ch": "该南",
+    "ref": ""
+  },
+  {
+    "ja": "アルパクサデ",
+    "type": "Person",
+    "id": 1262,
+    "ch": "亚法撒",
+    "ref": ""
+  },
+  {
+    "ja": "ラメク",
+    "type": "Person",
+    "id": 1263,
+    "ch": "拉麦",
+    "ref": ""
+  },
+  {
+    "ja": "ヤレデ",
+    "type": "Person",
+    "id": 1264,
+    "ch": "雅列",
+    "ref": ""
+  },
+  {
+    "ja": "マハラレル",
+    "type": "Person",
+    "id": 1265,
+    "ch": "玛勒列",
+    "ref": ""
+  },
+  {
+    "ja": "エノス",
+    "type": "Person",
+    "id": 1266,
+    "ch": "以挪士",
+    "ref": ""
+  },
+  {
+    "ja": "セツ",
+    "type": "Person",
+    "id": 1267,
+    "ch": "塞特",
+    "ref": ""
+  },
+  {
+    "ja": "サレプタ",
+    "type": "Place",
+    "id": 1268,
+    "ch": "撒勒法",
+    "ref": ""
+  },
+  {
+    "ja": "ナアマン",
+    "type": "Person",
+    "id": 1269,
+    "ch": "乃缦",
+    "ref": ""
+  },
+  {
+    "ja": "ナイン",
+    "type": "Place",
+    "id": 1270,
+    "ch": "拿因",
+    "ref": ""
+  },
+  {
+    "ja": "クーザ",
+    "type": "Person",
+    "id": 1271,
+    "ch": "苦撒",
+    "ref": ""
+  },
+  {
+    "ja": "スザンナ",
+    "type": "Person",
+    "id": 1272,
+    "ch": "苏撒拿",
+    "ref": ""
+  },
+  {
+    "ja": "コラジン",
+    "type": "Place",
+    "id": 1273,
+    "ch": "哥拉汛",
+    "ref": ""
+  },
+  {
+    "ja": "マルタ",
+    "type": "Person",
+    "id": 1274,
+    "ch": "马大",
+    "ref": ""
+  },
+  {
+    "ja": "はっか",
+    "type": "Plant",
+    "id": 1275,
+    "ch": "薄荷",
+    "ref": ""
+  },
+  {
+    "ja": "うん香",
+    "type": "Plant",
+    "id": 1276,
+    "ch": "芸香",
+    "ref": ""
+  },
+  {
+    "ja": "ラザロ",
+    "type": "Person",
+    "id": 1277,
+    "ch": "拉撒路",
+    "ref": ""
+  },
+  {
+    "ja": "いなご豆",
+    "type": "Plant",
+    "id": 1278,
+    "ch": "豆荚",
+    "ref": ""
+  },
+  {
+    "ja": "ロト",
+    "type": "Person",
+    "id": 1279,
+    "ch": "罗得",
+    "ref": ""
+  },
+  {
+    "ja": "ザアカイ",
+    "type": "Person",
+    "id": 1280,
+    "ch": "撒该",
+    "ref": ""
+  },
+  {
+    "ja": "いちじく桑",
+    "type": "Plant",
+    "id": 1281,
+    "ch": "桑树",
+    "ref": ""
+  },
+  {
+    "ja": "カイザル",
+    "type": "Person",
+    "id": 1282,
+    "ch": "凯撒",
+    "ref": ""
+  },
+  {
+    "ja": "サドカイ",
+    "type": "Person",
+    "id": 1283,
+    "ch": "撒都该人",
+    "ref": ""
+  },
+  {
+    "ja": "されこうべ",
+    "type": "Place",
+    "id": 1284,
+    "ch": "髑髅地",
+    "ref": ""
+  },
+  {
+    "ja": "エマオ",
+    "type": "Place",
+    "id": 1285,
+    "ch": "以马忤斯",
+    "ref": ""
+  },
+  {
+    "ja": "レビ人",
+    "type": "Person",
+    "id": 1286,
+    "ch": "利未人",
+    "ref": ""
+  },
+  {
+    "ja": "メシヤ",
+    "type": "Person",
+    "id": 1287,
+    "ch": "弥赛亚",
+    "ref": ""
+  },
+  {
+    "ja": "ナタナエル",
+    "type": "Person",
+    "id": 1288,
+    "ch": "拿但业",
+    "ref": ""
+  },
+  {
+    "ja": "ケパ",
+    "type": "Person",
+    "id": 1289,
+    "ch": "矶法",
+    "ref": ""
+  },
+  {
+    "ja": "カナ",
+    "type": "Place",
+    "id": 1290,
+    "ch": "迦拿",
+    "ref": ""
+  },
+  {
+    "ja": "ニコデモ",
+    "type": "Person",
+    "id": 1291,
+    "ch": "尼哥底母",
+    "ref": ""
+  },
+  {
+    "ja": "サリム",
+    "type": "Place",
+    "id": 1292,
+    "ch": "撒冷",
+    "ref": ""
+  },
+  {
+    "ja": "アイノン",
+    "type": "Place",
+    "id": 1293,
+    "ch": "哀嫩",
+    "ref": ""
+  },
+  {
+    "ja": "スカル",
+    "type": "Place",
+    "id": 1294,
+    "ch": "叙加",
+    "ref": ""
+  },
+  {
+    "ja": "ベテスダ",
+    "type": "Place",
+    "id": 1295,
+    "ch": "毕士大",
+    "ref": ""
+  },
+  {
+    "ja": "ガリラヤの海",
+    "type": "Place",
+    "id": 1296,
+    "ch": "加利利海",
+    "ref": ""
+  },
+  {
+    "ja": "テベリヤ湖",
+    "type": "Place",
+    "id": 1297,
+    "ch": "提比哩亚海",
+    "ref": ""
+  },
+  {
+    "ja": "マナ",
+    "type": "Plant",
+    "id": 1298,
+    "ch": "吗哪",
+    "ref": ""
+  },
+  {
+    "ja": "宮きよめの祭",
+    "type": "Other",
+    "id": 1299,
+    "ch": "修殿节",
+    "ref": ""
+  },
+  {
+    "ja": "デドモ",
+    "type": "Person",
+    "id": 1300,
+    "ch": "低土马",
+    "ref": ""
+  },
+  {
+    "ja": "しゅろ",
+    "type": "Plant",
+    "id": 1301,
+    "ch": "棕树",
+    "ref": ""
+  },
+  {
+    "ja": "ケデロンの谷",
+    "type": "Place",
+    "id": 1302,
+    "ch": "汲沦溪",
+    "ref": ""
+  },
+  {
+    "ja": "マルコス",
+    "type": "Person",
+    "id": 1303,
+    "ch": "马勒古",
+    "ref": ""
+  },
+  {
+    "ja": "アンナス",
+    "type": "Person",
+    "id": 1304,
+    "ch": "亚那",
+    "ref": ""
+  },
+  {
+    "ja": "敷石",
+    "type": "Place",
+    "id": 1305,
+    "ch": "铺华石处",
+    "ref": ""
+  },
+  {
+    "ja": "ガバタ",
+    "type": "Place",
+    "id": 1306,
+    "ch": "厄巴大",
+    "ref": ""
+  },
+  {
+    "ja": "クロパ",
+    "type": "Person",
+    "id": 1307,
+    "ch": "革罗罢",
+    "ref": ""
+  },
+  {
+    "ja": "ヒソプ",
+    "type": "Plant",
+    "id": 1308,
+    "ch": "牛膝草",
+    "ref": ""
+  },
+  {
+    "ja": "没薬",
+    "type": "Plant",
+    "id": 1309,
+    "ch": "没药",
+    "ref": ""
+  },
+  {
+    "ja": "沈香",
+    "type": "Plant",
+    "id": 1310,
+    "ch": "沉香",
+    "ref": ""
+  },
+  {
+    "ja": "ラボニ",
+    "type": "Other",
+    "id": 1311,
+    "ch": "拉波尼",
+    "ref": ""
+  },
+  {
+    "ja": "アケルダマ",
+    "type": "Place",
+    "id": 1312,
+    "ch": "亚革大马",
+    "ref": ""
+  },
+  {
+    "ja": "バルサバ",
+    "type": "Person",
+    "id": 1313,
+    "ch": "巴撒巴",
+    "ref": ""
+  },
+  {
+    "ja": "ユスト",
+    "type": "Person",
+    "id": 1314,
+    "ch": "犹士都",
+    "ref": ""
+  },
+  {
+    "ja": "マッテヤ",
+    "type": "Person",
+    "id": 1315,
+    "ch": "马提亚",
+    "ref": ""
+  },
+  {
+    "ja": "五旬節",
+    "type": "Other",
+    "id": 1316,
+    "ch": "五旬节",
+    "ref": ""
+  },
+  {
+    "ja": "パルテヤ",
+    "type": "Place",
+    "id": 1317,
+    "ch": "帕提亚",
+    "ref": ""
+  },
+  {
+    "ja": "メソポタミヤ",
+    "type": "Place",
+    "id": 1318,
+    "ch": "米所波大米",
+    "ref": ""
+  },
+  {
+    "ja": "カパドキヤ",
+    "type": "Place",
+    "id": 1319,
+    "ch": "加帕多家",
+    "ref": ""
+  },
+  {
+    "ja": "ポント",
+    "type": "Place",
+    "id": 1320,
+    "ch": "本都",
+    "ref": ""
+  },
+  {
+    "ja": "アジヤ",
+    "type": "Place",
+    "id": 1321,
+    "ch": "亚细亚",
+    "ref": ""
+  },
+  {
+    "ja": "フルギヤ",
+    "type": "Place",
+    "id": 1322,
+    "ch": "弗吕家",
+    "ref": ""
+  },
+  {
+    "ja": "パンフリヤ",
+    "type": "Place",
+    "id": 1323,
+    "ch": "旁非利亚",
+    "ref": ""
+  },
+  {
+    "ja": "ローマ",
+    "type": "Place",
+    "id": 1324,
+    "ch": "罗马",
+    "ref": ""
+  },
+  {
+    "ja": "クレテ",
+    "type": "Place",
+    "id": 1325,
+    "ch": "克里特",
+    "ref": ""
+  },
+  {
+    "ja": "ポンテオ・ピラト",
+    "type": "Person",
+    "id": 1326,
+    "ch": "本丢彼拉多",
+    "ref": ""
+  },
+  {
+    "ja": "アナニヤ",
+    "type": "Person",
+    "id": 1327,
+    "ch": "亚拿尼亚",
+    "ref": ""
+  },
+  {
+    "ja": "サッピラ",
+    "type": "Person",
+    "id": 1328,
+    "ch": "撒非喇",
+    "ref": ""
+  },
+  {
+    "ja": "チゥダ",
+    "type": "Person",
+    "id": 1329,
+    "ch": "丢大",
+    "ref": ""
+  },
+  {
+    "ja": "ステパノ",
+    "type": "Person",
+    "id": 1330,
+    "ch": "司提反",
+    "ref": ""
+  },
+  {
+    "ja": "プロコロ",
+    "type": "Person",
+    "id": 1331,
+    "ch": "伯罗哥罗",
+    "ref": ""
+  },
+  {
+    "ja": "ニカノル",
+    "type": "Person",
+    "id": 1332,
+    "ch": "尼迦挪",
+    "ref": ""
+  },
+  {
+    "ja": "テモン",
+    "type": "Person",
+    "id": 1333,
+    "ch": "提门",
+    "ref": ""
+  },
+  {
+    "ja": "パルメナ",
+    "type": "Person",
+    "id": 1334,
+    "ch": "巴米拿",
+    "ref": ""
+  },
+  {
+    "ja": "アンテオケ",
+    "type": "Place",
+    "id": 1335,
+    "ch": "安提阿",
+    "ref": ""
+  },
+  {
+    "ja": "ニコラオ",
+    "type": "Person",
+    "id": 1336,
+    "ch": "尼哥拉",
+    "ref": ""
+  },
+  {
+    "ja": "リベルテン",
+    "type": "Other",
+    "id": 1337,
+    "ch": "利百地拿",
+    "ref": ""
+  },
+  {
+    "ja": "キリキヤ",
+    "type": "Place",
+    "id": 1338,
+    "ch": "基利家",
+    "ref": ""
+  },
+  {
+    "ja": "カラン",
+    "type": "Place",
+    "id": 1339,
+    "ch": "哈兰",
+    "ref": ""
+  },
+  {
+    "ja": "ハモル",
+    "type": "Person",
+    "id": 1340,
+    "ch": "哈抹",
+    "ref": ""
+  },
+  {
+    "ja": "モロク",
+    "type": "Person",
+    "id": 1341,
+    "ch": "摩洛",
+    "ref": ""
+  },
+  {
+    "ja": "ロンパ",
+    "type": "Person",
+    "id": 1342,
+    "ch": "理番",
+    "ref": ""
+  },
+  {
+    "ja": "サウロ",
+    "type": "Person",
+    "id": 1343,
+    "ch": "扫罗",
+    "ref": ""
+  },
+  {
+    "ja": "カンダケ",
+    "type": "Person",
+    "id": 1344,
+    "ch": "干大基",
+    "ref": ""
+  },
+  {
+    "ja": "アゾト",
+    "type": "Place",
+    "id": 1345,
+    "ch": "亚锁都",
+    "ref": ""
+  },
+  {
+    "ja": "カイザリヤ",
+    "type": "Place",
+    "id": 1346,
+    "ch": "凯撒利亚",
+    "ref": ""
+  },
+  {
+    "ja": "タルソ",
+    "type": "Place",
+    "id": 1347,
+    "ch": "大数",
+    "ref": ""
+  },
+  {
+    "ja": "ルダ",
+    "type": "Place",
+    "id": 1348,
+    "ch": "吕大",
+    "ref": ""
+  },
+  {
+    "ja": "アイネヤ",
+    "type": "Person",
+    "id": 1349,
+    "ch": "以尼雅",
+    "ref": ""
+  },
+  {
+    "ja": "ヨッパ",
+    "type": "Place",
+    "id": 1350,
+    "ch": "约帕",
+    "ref": ""
+  },
+  {
+    "ja": "タビタ",
+    "type": "Person",
+    "id": 1351,
+    "ch": "大比大",
+    "ref": ""
+  },
+  {
+    "ja": "ドルカス",
+    "type": "Person",
+    "id": 1352,
+    "ch": "多加",
+    "ref": ""
+  },
+  {
+    "ja": "コルネリオ",
+    "type": "Person",
+    "id": 1353,
+    "ch": "哥尼流",
+    "ref": ""
+  },
+  {
+    "ja": "イタリヤ",
+    "type": "Place",
+    "id": 1354,
+    "ch": "意大利",
+    "ref": ""
+  },
+  {
+    "ja": "ピニケ",
+    "type": "Place",
+    "id": 1355,
+    "ch": "腓尼基",
+    "ref": ""
+  },
+  {
+    "ja": "アガボ",
+    "type": "Person",
+    "id": 1356,
+    "ch": "亚迦布",
+    "ref": ""
+  },
+  {
+    "ja": "クラウデオ",
+    "type": "Person",
+    "id": 1357,
+    "ch": "革老丢",
+    "ref": ""
+  },
+  {
+    "ja": "ロダ",
+    "type": "Person",
+    "id": 1358,
+    "ch": "罗大",
+    "ref": ""
+  },
+  {
+    "ja": "ブラスト",
+    "type": "Person",
+    "id": 1359,
+    "ch": "伯拉斯都",
+    "ref": ""
+  },
+  {
+    "ja": "ニゲル",
+    "type": "Other",
+    "id": 1360,
+    "ch": "尼结",
+    "ref": ""
+  },
+  {
+    "ja": "ルキオ",
+    "type": "Person",
+    "id": 1361,
+    "ch": "路求",
+    "ref": ""
+  },
+  {
+    "ja": "マナエン",
+    "type": "Person",
+    "id": 1362,
+    "ch": "马念",
+    "ref": ""
+  },
+  {
+    "ja": "セルキヤ",
+    "type": "Place",
+    "id": 1363,
+    "ch": "西流基",
+    "ref": ""
+  },
+  {
+    "ja": "サラミス",
+    "type": "Place",
+    "id": 1364,
+    "ch": "撒拉米",
+    "ref": ""
+  },
+  {
+    "ja": "パポス",
+    "type": "Place",
+    "id": 1365,
+    "ch": "帕弗",
+    "ref": ""
+  },
+  {
+    "ja": "バルイエス",
+    "type": "Person",
+    "id": 1366,
+    "ch": "巴耶稣",
+    "ref": ""
+  },
+  {
+    "ja": "セルギオ・パウロ",
+    "type": "Person",
+    "id": 1367,
+    "ch": "士求保罗",
+    "ref": ""
+  },
+  {
+    "ja": "エルマ",
+    "type": "Person",
+    "id": 1368,
+    "ch": "以吕马",
+    "ref": ""
+  },
+  {
+    "ja": "ペルガ",
+    "type": "Place",
+    "id": 1369,
+    "ch": "别加",
+    "ref": ""
+  },
+  {
+    "ja": "ピシデヤ",
+    "type": "Place",
+    "id": 1370,
+    "ch": "彼西底",
+    "ref": ""
+  },
+  {
+    "ja": "キス",
+    "type": "Person",
+    "id": 1371,
+    "ch": "基士",
+    "ref": ""
+  },
+  {
+    "ja": "イコニオム",
+    "type": "Place",
+    "id": 1372,
+    "ch": "以哥念",
+    "ref": ""
+  },
+  {
+    "ja": "シラス",
+    "type": "Person",
+    "id": 1373,
+    "ch": "西拉",
+    "ref": ""
+  },
+  {
+    "ja": "ルデヤ",
+    "type": "Person",
+    "id": 1374,
+    "ch": "吕底亚",
+    "ref": ""
+  },
+  {
+    "ja": "アムピポリス",
+    "type": "Place",
+    "id": 1375,
+    "ch": "暗妃波里",
+    "ref": ""
+  },
+  {
+    "ja": "アポロニヤ",
+    "type": "Place",
+    "id": 1376,
+    "ch": "亚波罗尼亚",
+    "ref": ""
+  },
+  {
+    "ja": "テサロニケ",
+    "type": "Place",
+    "id": 1377,
+    "ch": "帖撒罗尼迦",
+    "ref": ""
+  },
+  {
+    "ja": "ヤソン",
+    "type": "Person",
+    "id": 1378,
+    "ch": "耶孙",
+    "ref": ""
+  },
+  {
+    "ja": "ベレヤ",
+    "type": "Place",
+    "id": 1379,
+    "ch": "庇哩亚",
+    "ref": ""
+  },
+  {
+    "ja": "テモテ",
+    "type": "Person",
+    "id": 1380,
+    "ch": "提摩太",
+    "ref": ""
+  },
+  {
+    "ja": "アテネ",
+    "type": "Place",
+    "id": 1381,
+    "ch": "雅典",
+    "ref": ""
+  },
+  {
+    "ja": "エピクロス",
+    "type": "Other",
+    "id": 1382,
+    "ch": "以彼古罗",
+    "ref": ""
+  },
+  {
+    "ja": "ストア",
+    "type": "Other",
+    "id": 1383,
+    "ch": "斯多亚",
+    "ref": ""
+  },
+  {
+    "ja": "アレオパゴス",
+    "type": "Place",
+    "id": 1384,
+    "ch": "亚略巴古",
+    "ref": ""
+  },
+  {
+    "ja": "デオヌシオ",
+    "type": "Person",
+    "id": 1385,
+    "ch": "丢尼修",
+    "ref": ""
+  },
+  {
+    "ja": "ダマリス",
+    "type": "Person",
+    "id": 1386,
+    "ch": "大马哩",
+    "ref": ""
+  },
+  {
+    "ja": "コリント",
+    "type": "Place",
+    "id": 1387,
+    "ch": "哥林多",
+    "ref": ""
+  },
+  {
+    "ja": "アクラ",
+    "type": "Person",
+    "id": 1388,
+    "ch": "亚居拉",
+    "ref": ""
+  },
+  {
+    "ja": "プリスキラ",
+    "type": "Person",
+    "id": 1389,
+    "ch": "百基拉",
+    "ref": ""
+  },
+  {
+    "ja": "マケドニヤ",
+    "type": "Place",
+    "id": 1390,
+    "ch": "马其顿",
+    "ref": ""
+  },
+  {
+    "ja": "テテオ・ユスト",
+    "type": "Person",
+    "id": 1391,
+    "ch": "提多犹士都",
+    "ref": ""
+  },
+  {
+    "ja": "クリスポ",
+    "type": "Person",
+    "id": 1392,
+    "ch": "基利司布",
+    "ref": ""
+  },
+  {
+    "ja": "ガリオ",
+    "type": "Person",
+    "id": 1393,
+    "ch": "迦流",
+    "ref": ""
+  },
+  {
+    "ja": "アカヤ",
+    "type": "Place",
+    "id": 1394,
+    "ch": "亚该亚",
+    "ref": ""
+  },
+  {
+    "ja": "ソステネ",
+    "type": "Person",
+    "id": 1395,
+    "ch": "所提尼",
+    "ref": ""
+  },
+  {
+    "ja": "ケンクレヤ",
+    "type": "Place",
+    "id": 1396,
+    "ch": "坚革哩",
+    "ref": ""
+  },
+  {
+    "ja": "エペソ",
+    "type": "Place",
+    "id": 1397,
+    "ch": "以弗所",
+    "ref": ""
+  },
+  {
+    "ja": "ガラテヤ",
+    "type": "Place",
+    "id": 1398,
+    "ch": "加拉太",
+    "ref": ""
+  },
+  {
+    "ja": "アポロ",
+    "type": "Person",
+    "id": 1399,
+    "ch": "亚波罗",
+    "ref": ""
+  },
+  {
+    "ja": "ツラノ",
+    "type": "Person",
+    "id": 1400,
+    "ch": "推喇奴",
+    "ref": ""
+  },
+  {
+    "ja": "スケワ",
+    "type": "Person",
+    "id": 1401,
+    "ch": "士基瓦",
+    "ref": ""
+  },
+  {
+    "ja": "デメテリオ",
+    "type": "Person",
+    "id": 1402,
+    "ch": "底米丢",
+    "ref": ""
+  },
+  {
+    "ja": "アルテミス",
+    "type": "Other",
+    "id": 1403,
+    "ch": "亚底米",
+    "ref": ""
+  },
+  {
+    "ja": "ガイオ",
+    "type": "Person",
+    "id": 1404,
+    "ch": "该犹",
+    "ref": ""
+  },
+  {
+    "ja": "アリスタルコ",
+    "type": "Person",
+    "id": 1405,
+    "ch": "亚里达古",
+    "ref": ""
+  },
+  {
+    "ja": "プロ",
+    "type": "Person",
+    "id": 1406,
+    "ch": "毕罗斯",
+    "ref": ""
+  },
+  {
+    "ja": "ソパテロ",
+    "type": "Person",
+    "id": 1407,
+    "ch": "所巴特",
+    "ref": ""
+  },
+  {
+    "ja": "セクンド",
+    "type": "Person",
+    "id": 1408,
+    "ch": "西公都",
+    "ref": ""
+  },
+  {
+    "ja": "デルベ",
+    "type": "Place",
+    "id": 1409,
+    "ch": "特庇",
+    "ref": ""
+  },
+  {
+    "ja": "テキコ",
+    "type": "Person",
+    "id": 1410,
+    "ch": "推基古",
+    "ref": ""
+  },
+  {
+    "ja": "トロピモ",
+    "type": "Person",
+    "id": 1411,
+    "ch": "特罗非摩",
+    "ref": ""
+  },
+  {
+    "ja": "トロアス",
+    "type": "Place",
+    "id": 1412,
+    "ch": "特罗亚",
+    "ref": ""
+  },
+  {
+    "ja": "ピリピ",
+    "type": "Place",
+    "id": 1413,
+    "ch": "腓立比",
+    "ref": ""
+  },
+  {
+    "ja": "ユテコ",
+    "type": "Person",
+    "id": 1414,
+    "ch": "犹推古",
+    "ref": ""
+  },
+  {
+    "ja": "アソス",
+    "type": "Place",
+    "id": 1415,
+    "ch": "亚朔",
+    "ref": ""
+  },
+  {
+    "ja": "ミテレネ",
+    "type": "Place",
+    "id": 1416,
+    "ch": "米推利尼",
+    "ref": ""
+  },
+  {
+    "ja": "キヨス",
+    "type": "Place",
+    "id": 1417,
+    "ch": "基阿",
+    "ref": ""
+  },
+  {
+    "ja": "サモス",
+    "type": "Place",
+    "id": 1418,
+    "ch": "撒摩",
+    "ref": ""
+  },
+  {
+    "ja": "ミレト",
+    "type": "Place",
+    "id": 1419,
+    "ch": "米利都",
+    "ref": ""
+  },
+  {
+    "ja": "コス",
+    "type": "Place",
+    "id": 1420,
+    "ch": "哥士",
+    "ref": ""
+  },
+  {
+    "ja": "ロドス",
+    "type": "Place",
+    "id": 1421,
+    "ch": "罗底",
+    "ref": ""
+  },
+  {
+    "ja": "パタラ",
+    "type": "Place",
+    "id": 1422,
+    "ch": "帕大喇",
+    "ref": ""
+  },
+  {
+    "ja": "トレマイ",
+    "type": "Place",
+    "id": 1423,
+    "ch": "多利买",
+    "ref": ""
+  },
+  {
+    "ja": "マナソン",
+    "type": "Person",
+    "id": 1424,
+    "ch": "拿孙",
+    "ref": ""
+  },
+  {
+    "ja": "クラウデオ・ルシヤ",
+    "type": "Person",
+    "id": 1425,
+    "ch": "革老丢吕西亚",
+    "ref": ""
+  },
+  {
+    "ja": "ペリクス",
+    "type": "Person",
+    "id": 1426,
+    "ch": "腓力斯",
+    "ref": ""
+  },
+  {
+    "ja": "アンテパトリス",
+    "type": "Place",
+    "id": 1427,
+    "ch": "安提帕底",
+    "ref": ""
+  },
+  {
+    "ja": "テルトロ",
+    "type": "Person",
+    "id": 1428,
+    "ch": "帖土罗",
+    "ref": ""
+  },
+  {
+    "ja": "ドルシラ",
+    "type": "Person",
+    "id": 1429,
+    "ch": "土西拉",
+    "ref": ""
+  },
+  {
+    "ja": "ポルキオ・フェスト",
+    "type": "Person",
+    "id": 1430,
+    "ch": "波求非斯都",
+    "ref": ""
+  },
+  {
+    "ja": "アグリッパ",
+    "type": "Person",
+    "id": 1431,
+    "ch": "亚基帕",
+    "ref": ""
+  },
+  {
+    "ja": "ベルニケ",
+    "type": "Person",
+    "id": 1432,
+    "ch": "百尼基",
+    "ref": ""
+  },
+  {
+    "ja": "ユリアス",
+    "type": "Person",
+    "id": 1433,
+    "ch": "犹流",
+    "ref": ""
+  },
+  {
+    "ja": "アドラミテオ",
+    "type": "Place",
+    "id": 1434,
+    "ch": "亚大米田",
+    "ref": ""
+  },
+  {
+    "ja": "ルキヤ",
+    "type": "Place",
+    "id": 1435,
+    "ch": "吕家",
+    "ref": ""
+  },
+  {
+    "ja": "ミラ",
+    "type": "Place",
+    "id": 1436,
+    "ch": "每拉",
+    "ref": ""
+  },
+  {
+    "ja": "クニド",
+    "type": "Place",
+    "id": 1437,
+    "ch": "革尼土",
+    "ref": ""
+  },
+  {
+    "ja": "サルモネ",
+    "type": "Place",
+    "id": 1438,
+    "ch": "撒摩尼",
+    "ref": ""
+  },
+  {
+    "ja": "良き港",
+    "type": "Place",
+    "id": 1439,
+    "ch": "佳澳",
+    "ref": ""
+  },
+  {
+    "ja": "ラサヤ",
+    "type": "Place",
+    "id": 1440,
+    "ch": "拉西亚",
+    "ref": ""
+  },
+  {
+    "ja": "ピニクス",
+    "type": "Place",
+    "id": 1441,
+    "ch": "非尼基",
+    "ref": ""
+  },
+  {
+    "ja": "ユーラクロン",
+    "type": "Other",
+    "id": 1442,
+    "ch": "友拉革罗",
+    "ref": ""
+  },
+  {
+    "ja": "クラウダ",
+    "type": "Place",
+    "id": 1443,
+    "ch": "高大",
+    "ref": ""
+  },
+  {
+    "ja": "スルテス",
+    "type": "Place",
+    "id": 1444,
+    "ch": "赛耳底",
+    "ref": ""
+  },
+  {
+    "ja": "アドリヤ",
+    "type": "Place",
+    "id": 1445,
+    "ch": "亚得里亚",
+    "ref": ""
+  },
+  {
+    "ja": "バアル",
+    "type": "Person",
+    "id": 1446,
+    "ch": "巴力",
+    "ref": ""
+  },
+  {
+    "ja": "イルリコ",
+    "type": "Place",
+    "id": 1447,
+    "ch": "以利哩古",
+    "ref": ""
+  },
+  {
+    "ja": "イスパニヤ",
+    "type": "Place",
+    "id": 1448,
+    "ch": "西班牙",
+    "ref": ""
+  },
+  {
+    "ja": "フィベ",
+    "type": "Person",
+    "id": 1449,
+    "ch": "非比",
+    "ref": ""
+  },
+  {
+    "ja": "エパネト",
+    "type": "Person",
+    "id": 1450,
+    "ch": "以拜尼土",
+    "ref": ""
+  },
+  {
+    "ja": "アンデロニコ",
+    "type": "Person",
+    "id": 1451,
+    "ch": "安多尼古",
+    "ref": ""
+  },
+  {
+    "ja": "ユニアス",
+    "type": "Person",
+    "id": 1452,
+    "ch": "犹尼亚",
+    "ref": ""
+  },
+  {
+    "ja": "アムプリアト",
+    "type": "Person",
+    "id": 1453,
+    "ch": "暗伯利",
+    "ref": ""
+  },
+  {
+    "ja": "ウルバノ",
+    "type": "Person",
+    "id": 1454,
+    "ch": "耳巴奴",
+    "ref": ""
+  },
+  {
+    "ja": "スタキス",
+    "type": "Person",
+    "id": 1455,
+    "ch": "士大古",
+    "ref": ""
+  },
+  {
+    "ja": "アペレ",
+    "type": "Person",
+    "id": 1456,
+    "ch": "亚比利",
+    "ref": ""
+  },
+  {
+    "ja": "アリストブロ",
+    "type": "Person",
+    "id": 1457,
+    "ch": "亚利多布",
+    "ref": ""
+  },
+  {
+    "ja": "ヘロデオン",
+    "type": "Person",
+    "id": 1458,
+    "ch": "希罗天",
+    "ref": ""
+  },
+  {
+    "ja": "ナルキソ",
+    "type": "Person",
+    "id": 1459,
+    "ch": "拿其数",
+    "ref": ""
+  },
+  {
+    "ja": "ツルパナ",
+    "type": "Person",
+    "id": 1460,
+    "ch": "土非拿",
+    "ref": ""
+  },
+  {
+    "ja": "ツルポサ",
+    "type": "Person",
+    "id": 1461,
+    "ch": "土富撒",
+    "ref": ""
+  },
+  {
+    "ja": "ペルシス",
+    "type": "Person",
+    "id": 1462,
+    "ch": "彼息氏",
+    "ref": ""
+  },
+  {
+    "ja": "アスンクリト",
+    "type": "Person",
+    "id": 1463,
+    "ch": "亚逊其土",
+    "ref": ""
+  },
+  {
+    "ja": "フレゴン",
+    "type": "Person",
+    "id": 1464,
+    "ch": "弗勒干",
+    "ref": ""
+  },
+  {
+    "ja": "ヘルメス",
+    "type": "Person",
+    "id": 1465,
+    "ch": "黑米",
+    "ref": ""
+  },
+  {
+    "ja": "パトロバ",
+    "type": "Person",
+    "id": 1466,
+    "ch": "八罗巴",
+    "ref": ""
+  },
+  {
+    "ja": "ヘルマス",
+    "type": "Person",
+    "id": 1467,
+    "ch": "黑马",
+    "ref": ""
+  },
+  {
+    "ja": "ピロロゴ",
+    "type": "Person",
+    "id": 1468,
+    "ch": "非罗罗古",
+    "ref": ""
+  },
+  {
+    "ja": "ユリヤ",
+    "type": "Person",
+    "id": 1469,
+    "ch": "犹利亚",
+    "ref": ""
+  },
+  {
+    "ja": "ネレオ",
+    "type": "Person",
+    "id": 1470,
+    "ch": "尼利亚",
+    "ref": ""
+  },
+  {
+    "ja": "オルンパ",
+    "type": "Person",
+    "id": 1471,
+    "ch": "阿林巴",
+    "ref": ""
+  },
+  {
+    "ja": "ソシパテロ",
+    "type": "Person",
+    "id": 1472,
+    "ch": "所西巴德",
+    "ref": ""
+  },
+  {
+    "ja": "テルテオ",
+    "type": "Person",
+    "id": 1473,
+    "ch": "德丢",
+    "ref": ""
+  },
+  {
+    "ja": "エラスト",
+    "type": "Person",
+    "id": 1474,
+    "ch": "以拉都",
+    "ref": ""
+  },
+  {
+    "ja": "クワルト",
+    "type": "Person",
+    "id": 1475,
+    "ch": "括土",
+    "ref": ""
+  },
+  {
+    "ja": "クロエ",
+    "type": "Person",
+    "id": 1476,
+    "ch": "革来",
+    "ref": ""
+  },
+  {
+    "ja": "コロサイ",
+    "type": "Place",
+    "id": 1477,
+    "ch": "歌罗西",
+    "ref": ""
+  },
+  {
+    "ja": "エパフラス",
+    "type": "Person",
+    "id": 1478,
+    "ch": "以巴弗",
+    "ref": ""
+  },
+  {
+    "ja": "ラオデキヤ",
+    "type": "Place",
+    "id": 1479,
+    "ch": "老底嘉",
+    "ref": ""
+  },
+  {
+    "ja": "スクテヤ人",
+    "type": "Person",
+    "id": 1480,
+    "ch": "西古提人",
+    "ref": ""
+  },
+  {
+    "ja": "オネシモ",
+    "type": "Person",
+    "id": 1481,
+    "ch": "阿尼西母",
+    "ref": ""
+  },
+  {
+    "ja": "バルナバ",
+    "type": "Person",
+    "id": 1482,
+    "ch": "巴拿巴",
+    "ref": ""
+  },
+  {
+    "ja": "マルコ",
+    "type": "Person",
+    "id": 1483,
+    "ch": "马可",
+    "ref": ""
+  },
+  {
+    "ja": "ヒエラポリス",
+    "type": "Place",
+    "id": 1484,
+    "ch": "希拉波立",
+    "ref": ""
+  },
+  {
+    "ja": "ルカ",
+    "type": "Person",
+    "id": 1485,
+    "ch": "路加",
+    "ref": ""
+  },
+  {
+    "ja": "デマス",
+    "type": "Person",
+    "id": 1486,
+    "ch": "底马",
+    "ref": ""
+  },
+  {
+    "ja": "ヌンパ",
+    "type": "Person",
+    "id": 1487,
+    "ch": "宁法",
+    "ref": ""
+  },
+  {
+    "ja": "アルキポ",
+    "type": "Person",
+    "id": 1488,
+    "ch": "亚基布",
+    "ref": ""
+  },
+  {
+    "ja": "ロイス",
+    "type": "Person",
+    "id": 1489,
+    "ch": "罗以",
+    "ref": ""
+  },
+  {
+    "ja": "ユニケ",
+    "type": "Person",
+    "id": 1490,
+    "ch": "友尼基",
+    "ref": ""
+  },
+  {
+    "ja": "フゲロ",
+    "type": "Person",
+    "id": 1491,
+    "ch": "腓吉路",
+    "ref": ""
+  },
+  {
+    "ja": "ヘルモゲネ",
+    "type": "Person",
+    "id": 1492,
+    "ch": "黑摩其尼",
+    "ref": ""
+  },
+  {
+    "ja": "オネシポロ",
+    "type": "Person",
+    "id": 1493,
+    "ch": "阿尼色弗",
+    "ref": ""
+  },
+  {
+    "ja": "ヒメナオ",
+    "type": "Person",
+    "id": 1494,
+    "ch": "许米乃",
+    "ref": ""
+  },
+  {
+    "ja": "ピレト",
+    "type": "Person",
+    "id": 1495,
+    "ch": "腓理徒",
+    "ref": ""
+  },
+  {
+    "ja": "ヤンネ",
+    "type": "Person",
+    "id": 1496,
+    "ch": "雅尼",
+    "ref": ""
+  },
+  {
+    "ja": "ヤンブレ",
+    "type": "Person",
+    "id": 1497,
+    "ch": "佯庇",
+    "ref": ""
+  },
+  {
+    "ja": "ルステラ",
+    "type": "Place",
+    "id": 1498,
+    "ch": "路司得",
+    "ref": ""
+  },
+  {
+    "ja": "クレスケンス",
+    "type": "Person",
+    "id": 1499,
+    "ch": "革勒士",
+    "ref": ""
+  },
+  {
+    "ja": "ダルマテヤ",
+    "type": "Place",
+    "id": 1500,
+    "ch": "挞马太",
+    "ref": ""
+  },
+  {
+    "ja": "カルポ",
+    "type": "Person",
+    "id": 1501,
+    "ch": "加布",
+    "ref": ""
+  },
+  {
+    "ja": "ユブロ",
+    "type": "Person",
+    "id": 1502,
+    "ch": "友布罗",
+    "ref": ""
+  },
+  {
+    "ja": "プデス",
+    "type": "Person",
+    "id": 1503,
+    "ch": "布田",
+    "ref": ""
+  },
+  {
+    "ja": "リノス",
+    "type": "Person",
+    "id": 1504,
+    "ch": "利奴",
+    "ref": ""
+  },
+  {
+    "ja": "クラウデヤ",
+    "type": "Person",
+    "id": 1505,
+    "ch": "革老底亚",
+    "ref": ""
+  },
+  {
+    "ja": "ゼナス",
+    "type": "Person",
+    "id": 1506,
+    "ch": "西纳",
+    "ref": ""
+  },
+  {
+    "ja": "アルテマス",
+    "type": "Person",
+    "id": 1507,
+    "ch": "亚提马",
+    "ref": ""
+  },
+  {
+    "ja": "ニコポリ",
+    "type": "Place",
+    "id": 1508,
+    "ch": "尼哥波立",
+    "ref": ""
+  },
+  {
+    "ja": "テトス",
+    "type": "Person",
+    "id": 1509,
+    "ch": "提多",
+    "ref": ""
+  },
+  {
+    "ja": "クレテ人",
+    "type": "Person",
+    "id": 1510,
+    "ch": "克里特人",
+    "ref": ""
+  },
+  {
+    "ja": "ピレモン",
+    "type": "Person",
+    "id": 1511,
+    "ch": "腓利门",
+    "ref": ""
+  },
+  {
+    "ja": "アピヤ",
+    "type": "Person",
+    "id": 1512,
+    "ch": "亚腓亚",
+    "ref": ""
+  },
+  {
+    "category": "人名",
+    "ja": "エジプト人",
+    "ch": "埃及人",
+    "ref": "",
+    "id": 1513
+  },
+  {
+    "category": "人名",
+    "ja": "ラハブ",
+    "ch": "喇合",
+    "ref": "",
+    "id": 1514
+  },
+  {
+    "category": "人名",
+    "ja": "ギデオン",
+    "ch": "基甸",
+    "ref": "",
+    "id": 1515
+  },
+  {
+    "category": "人名",
+    "ja": "バラク",
+    "ch": "巴拉",
+    "ref": "",
+    "id": 1516
+  },
+  {
+    "category": "人名",
+    "ja": "サムソン",
+    "ch": "参孙",
+    "ref": "",
+    "id": 1517
+  },
+  {
+    "category": "人名",
+    "ja": "エフタ",
+    "ch": "耶弗他",
+    "ref": "",
+    "id": 1518
+  },
+  {
+    "category": "人名",
+    "ja": "ダビデ",
+    "ch": "大卫",
+    "ref": "",
+    "id": 1519
+  },
+  {
+    "category": "人名",
+    "ja": "サムエル",
+    "ch": "撒母耳",
+    "ref": "",
+    "id": 1520
+  },
+  {
+    "category": "人名",
+    "ja": "エサウ",
+    "ch": "以扫",
+    "ref": "",
+    "id": 1521
+  },
+  {
+    "category": "人名",
+    "ja": "モーセ",
+    "ch": "摩西",
+    "ref": "",
+    "id": 1522
+  },
+  {
+    "category": "人名",
+    "ja": "アベル",
+    "ch": "亚伯",
+    "ref": "",
+    "id": 1523
+  },
+  {
+    "category": "人名",
+    "ja": "テモテ",
+    "ch": "提摩太",
+    "ref": "",
+    "id": 1524
+  },
+  {
+    "category": "地名",
+    "ja": "エリコ",
+    "ch": "耶利哥",
+    "ref": "",
+    "id": 1525
+  },
+  {
+    "category": "地名",
+    "ja": "シオン",
+    "ch": "锡安",
+    "ref": "",
+    "id": 1526
+  },
+  {
+    "category": "地名",
+    "ja": "エルサレム",
+    "ch": "耶路撒冷",
+    "ref": "",
+    "id": 1527
+  },
+  {
+    "category": "地名",
+    "ja": "イタリヤ",
+    "ch": "意大利",
+    "ref": "",
+    "id": 1528
+  },
+  {
+    "category": "人名",
+    "ja": "ヤコブ",
+    "ch": "雅各",
+    "ref": "",
+    "id": 1529
+  },
+  {
+    "category": "人名",
+    "ja": "アブラハム",
+    "ch": "亚伯拉罕",
+    "ref": "",
+    "id": 1530
+  },
+  {
+    "category": "人名",
+    "ja": "イサク",
+    "ch": "以撒",
+    "ref": "",
+    "id": 1531
+  },
+  {
+    "category": "人名",
+    "ja": "ヨブ",
+    "ch": "约伯",
+    "ref": "",
+    "id": 1532
+  },
+  {
+    "category": "人名",
+    "ja": "エリヤ",
+    "ch": "以利亚",
+    "ref": "",
+    "id": 1533
+  },
+  {
+    "category": "人名",
+    "ja": "ペテロ",
+    "ch": "彼得",
+    "ref": "",
+    "id": 1534
+  },
+  {
+    "category": "人名",
+    "ja": "サラ",
+    "ch": "撒拉",
+    "ref": "",
+    "id": 1535
+  },
+  {
+    "category": "人名",
+    "ja": "ノア",
+    "ch": "挪亚",
+    "ref": "",
+    "id": 1536
+  },
+  {
+    "category": "人名",
+    "ja": "シルワノ",
+    "ch": "西拉",
+    "ref": "",
+    "id": 1537
+  },
+  {
+    "category": "人名",
+    "ja": "マルコ",
+    "ch": "马可",
+    "ref": "",
+    "id": 1538
+  },
+  {
+    "category": "地名",
+    "ja": "ポント",
+    "ch": "本都",
+    "ref": "",
+    "id": 1539
+  },
+  {
+    "category": "地名",
+    "ja": "ガラテヤ",
+    "ch": "加拉太",
+    "ref": "",
+    "id": 1540
+  },
+  {
+    "category": "地名",
+    "ja": "カパドキヤ",
+    "ch": "加帕多家",
+    "ref": "",
+    "id": 1541
+  },
+  {
+    "category": "地名",
+    "ja": "アジヤ",
+    "ch": "亚细亚",
+    "ref": "",
+    "id": 1542
+  },
+  {
+    "category": "地名",
+    "ja": "ビテニヤ",
+    "ch": "庇推尼",
+    "ref": "",
+    "id": 1543
+  },
+  {
+    "category": "地名",
+    "ja": "バビロン",
+    "ch": "巴比伦",
+    "ref": "",
+    "id": 1544
+  },
+  {
+    "category": "人名",
+    "ja": "シメオン・ペテロ",
+    "ch": "西门彼得",
+    "ref": "",
+    "id": 1545
+  },
+  {
+    "category": "人名",
+    "ja": "ロト",
+    "ch": "罗得",
+    "ref": "",
+    "id": 1546
+  },
+  {
+    "category": "人名",
+    "ja": "ベオル",
+    "ch": "比珥",
+    "ref": "",
+    "id": 1547
+  },
+  {
+    "category": "人名",
+    "ja": "バラム",
+    "ch": "巴兰",
+    "ref": "",
+    "id": 1548
+  },
+  {
+    "category": "人名",
+    "ja": "パウロ",
+    "ch": "保罗",
+    "ref": "",
+    "id": 1549
+  },
+  {
+    "category": "地名",
+    "ja": "ソドム",
+    "ch": "所多玛",
+    "ref": "",
+    "id": 1550
+  },
+  {
+    "category": "地名",
+    "ja": "ゴモラ",
+    "ch": "蛾摩拉",
+    "ref": "",
+    "id": 1551
+  },
+  {
+    "category": "人名",
+    "ja": "カイン",
+    "ch": "该隐",
+    "ref": "",
+    "id": 1552
+  },
+  {
+    "category": "人名",
+    "ja": "ガイオ",
+    "ch": "该犹",
+    "ref": "",
+    "id": 1553
+  },
+  {
+    "category": "人名",
+    "ja": "デオテレペス",
+    "ch": "丢特腓",
+    "ref": "",
+    "id": 1554
+  },
+  {
+    "category": "人名",
+    "ja": "デメテリオ",
+    "ch": "低米丢",
+    "ref": "",
+    "id": 1555
+  },
+  {
+    "category": "人名",
+    "ja": "ユダ",
+    "ch": "犹大",
+    "ref": "",
+    "id": 1556
+  },
+  {
+    "category": "人名",
+    "ja": "ミカエル",
+    "ch": "米迦勒",
+    "ref": "",
+    "id": 1557
+  },
+  {
+    "category": "人名",
+    "ja": "コラ",
+    "ch": "可拉",
+    "ref": "",
+    "id": 1558
+  },
+  {
+    "category": "人名",
+    "ja": "アダム",
+    "ch": "亚当",
+    "ref": "",
+    "id": 1559
+  },
+  {
+    "category": "人名",
+    "ja": "エノク",
+    "ch": "以诺",
+    "ref": "",
+    "id": 1560
+  },
+  {
+    "category": "地名",
+    "ja": "エジプト",
+    "ch": "埃及",
+    "ref": "",
+    "id": 1561
+  },
+  {
+    "category": "人名",
+    "ja": "ヨハネ",
+    "ch": "约翰",
+    "ref": "",
+    "id": 1562
+  },
+  {
+    "category": "人名",
+    "ja": "ニコライ",
+    "ch": "尼哥拉",
+    "ref": "",
+    "id": 1563
+  },
+  {
+    "category": "人名",
+    "ja": "アンテパス",
+    "ch": "安提帕",
+    "ref": "",
+    "id": 1564
+  },
+  {
+    "category": "人名",
+    "ja": "イスラエル",
+    "ch": "以色列",
+    "ref": "",
+    "id": 1565
+  },
+  {
+    "category": "人名",
+    "ja": "イゼベル",
+    "ch": "耶洗别",
+    "ref": "",
+    "id": 1566
+  },
+  {
+    "category": "人名",
+    "ja": "アバドン",
+    "ch": "亚巴顿",
+    "ref": "",
+    "id": 1567
+  },
+  {
+    "category": "人名",
+    "ja": "アポルオン",
+    "ch": "亚玻伦",
+    "ref": "",
+    "id": 1568
+  },
+  {
+    "category": "地名",
+    "ja": "パトモス",
+    "ch": "拔摩",
+    "ref": "",
+    "id": 1569
+  },
+  {
+    "category": "地名",
+    "ja": "エペソ",
+    "ch": "以弗所",
+    "ref": "",
+    "id": 1570
+  },
+  {
+    "category": "地名",
+    "ja": "スミルナ",
+    "ch": "士每拿",
+    "ref": "",
+    "id": 1571
+  },
+  {
+    "category": "地名",
+    "ja": "ペルガモ",
+    "ch": "别迦摩",
+    "ref": "",
+    "id": 1572
+  },
+  {
+    "category": "地名",
+    "ja": "テアテラ",
+    "ch": "推雅推喇",
+    "ref": "",
+    "id": 1573
+  },
+  {
+    "category": "地名",
+    "ja": "サルデス",
+    "ch": "撒狄",
+    "ref": "",
+    "id": 1574
+  },
+  {
+    "category": "地名",
+    "ja": "ヒラデルヒヤ",
+    "ch": "非拉铁非",
+    "ref": "",
+    "id": 1575
+  },
+  {
+    "category": "地名",
+    "ja": "ラオデキヤ",
+    "ch": "老底嘉",
+    "ref": "",
+    "id": 1576
+  },
+  {
+    "category": "地名",
+    "ja": "ユウフラテ",
+    "ch": "幼发拉底",
+    "ref": "",
+    "id": 1577
+  },
+  {
+    "category": "地名",
+    "ja": "ハルマゲドン",
+    "ch": "哈米吉多顿",
+    "ref": "",
+    "id": 1578
+  }
+]
